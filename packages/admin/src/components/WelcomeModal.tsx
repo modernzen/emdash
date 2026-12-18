@@ -99,16 +99,10 @@ export function WelcomeModal({ open, onClose, userName, userRole }: WelcomeModal
 	const isAdmin = userRole >= 50;
 
 	const firstName = userName?.split(" ")?.[0]?.trim() ?? "";
-	let titleDescriptor: MessageDescriptor;
-	if (siteName) {
-		titleDescriptor =
-			firstName.length > 0
-				? msg`Welcome to ${siteName}, ${firstName}!`
-				: msg`Welcome to ${siteName}!`;
-	} else {
-		titleDescriptor =
-			firstName.length > 0 ? msg`Welcome to EmDash, ${firstName}!` : msg`Welcome to EmDash!`;
-	}
+	const titleDescriptor: MessageDescriptor =
+		firstName.length > 0
+			? msg`Welcome to ${siteName}, ${firstName}!`
+			: msg`Welcome to ${siteName}!`;
 
 	return (
 		<LayerDialog.Root

@@ -439,12 +439,12 @@ msgid "{0, plural, one {field} other {fields}}"
 msgstr "{0, plural, one {字段} other {字段}}"
 
 #. placeholder {0}: stats.mediaCount
-#: packages/admin/src/components/Dashboard.tsx:524
+#: packages/admin/src/components/Dashboard.tsx:528
 msgid "{0, plural, one {Media file} other {Media files}}"
 msgstr "{0, plural, one {媒体文件} other {媒体文件}}"
 
 #. placeholder {0}: policyRejected - policyRejections.length
-#: packages/admin/src/components/Dashboard.tsx:300
+#: packages/admin/src/components/Dashboard.tsx:304
 msgid "{0, plural, one {One more entry is not shown.} other {# more entries are not shown.}}"
 msgstr "{0, plural, one {还有 # 个条目未显示。} other {还有 # 个条目未显示。}}"
 
@@ -469,7 +469,7 @@ msgid "{0, plural, one {Show the # person here} other {Show the # people here}}"
 msgstr "{0, plural, one {显示在此的 # 人} other {显示在此的 # 人}}"
 
 #. placeholder {0}: stats.userCount
-#: packages/admin/src/components/Dashboard.tsx:532
+#: packages/admin/src/components/Dashboard.tsx:536
 msgid "{0, plural, one {User} other {Users}}"
 msgstr "{0, plural, one {用户} other {用户}}"
 
@@ -741,7 +741,7 @@ msgstr "{hidden, plural, one {{date} 还有 # 个条目} other {{date} 还有 # 
 msgid "{hidden, plural, one {+# more} other {+# more}}"
 msgstr "{hidden, plural, one {还有 # 项} other {还有 # 项}}"
 
-#: packages/admin/src/components/Dashboard.tsx:677
+#: packages/admin/src/components/Dashboard.tsx:681
 msgid "{hiddenCount, plural, one {Show # more collection} other {Show # more collections}}"
 msgstr ""
 
@@ -749,7 +749,7 @@ msgstr ""
 msgid "{hiddenCount, plural, one {Show # more} other {Show # more}}"
 msgstr "{hiddenCount, plural, one {再显示 # 个} other {再显示 # 个}}"
 
-#: packages/admin/src/components/Dashboard.tsx:287
+#: packages/admin/src/components/Dashboard.tsx:291
 msgid "{hiddenRejectionCount, plural, one {Show # more entry} other {Show # more entries}}"
 msgstr ""
 
@@ -973,11 +973,11 @@ msgstr "{origin} 重定向到 {target}。请改为输入该地址。"
 msgid "{others, plural, one {# other person} other {# other people}}"
 msgstr "{others, plural, one {另外 # 人} other {另外 # 人}}"
 
-#: packages/admin/src/components/Dashboard.tsx:221
+#: packages/admin/src/components/Dashboard.tsx:225
 msgid "{overdueCount, plural, one {One scheduled item is overdue and the scheduler heartbeat is stale. Run `npx emdash doctor` and verify the deployed Cron Trigger.} other {# scheduled items are overdue and the scheduler heartbeat is stale. Run `npx emdash doctor` and verify the deployed Cron Trigger.}}"
 msgstr "{overdueCount, plural, one {有 1 个定时项已过期，且调度器心跳已过期。请运行 `npx emdash doctor` 并验证已部署的 Cron 触发器。} other {有 # 个定时项已过期，且调度器心跳已过期。请运行 `npx emdash doctor` 并验证已部署的 Cron 触发器。}}"
 
-#: packages/admin/src/components/Dashboard.tsx:216
+#: packages/admin/src/components/Dashboard.tsx:220
 msgid "{overdueCount, plural, one {One scheduled item is overdue, but no scheduler run has completed. Run `npx emdash doctor` and verify the deployed Cron Trigger.} other {# scheduled items are overdue, but no scheduler run has completed. Run `npx emdash doctor` and verify the deployed Cron Trigger.}}"
 msgstr "{overdueCount, plural, one {有 1 个定时项已过期，但调度器尚未完成任何运行。请运行 `npx emdash doctor` 并验证已部署的 Cron 触发器。} other {有 # 个定时项已过期，但调度器尚未完成任何运行。请运行 `npx emdash doctor` 并验证已部署的 Cron 触发器。}}"
 
@@ -1003,7 +1003,7 @@ msgstr "{pluginName} 设置"
 msgid "{plural} go live now; draft edits stay unpublished."
 msgstr "{plural} 现在上线；草稿编辑内容保持未发布。"
 
-#: packages/admin/src/components/Dashboard.tsx:235
+#: packages/admin/src/components/Dashboard.tsx:239
 msgid "{policyRejected, plural, one {Open the affected entry, fix the reason shown, and schedule it again. A successful schedule or publish clears this notice.} other {Open the affected entries, fix the reasons shown, and schedule them again. A successful schedule or publish clears each notice.}}"
 msgstr "{policyRejected, plural, one {打开受影响的条目，修复所显示的原因，然后重新定时发布。定时发布或发布成功后，此提示会消失。} other {打开受影响的条目，修复所显示的原因，然后重新定时发布。定时发布或发布成功后，各条提示会消失。}}"
 
@@ -1085,13 +1085,13 @@ msgstr "{selectedCount, plural, one {再次发布前将对访客不可见。} ot
 msgid "{sent, plural, one {Emailed # user} other {Emailed # users}}"
 msgstr "{sent, plural, one {已向 # 个用户发送邮件} other {已向 # 个用户发送邮件}}"
 
-#: packages/admin/src/locales/emails.ts:71
+#: packages/admin/src/locales/emails.ts:80
 msgid "{siteName} has moved to {siteHost}"
 msgstr "{siteName} 已迁移到 {siteHost}"
 
-#: packages/admin/src/locales/emails.ts:72
-msgid "{siteName} is now at {siteHost}. Sign in there from now on."
-msgstr "{siteName} 现已位于 {siteHost}。请从今往后在那里登录。"
+#: packages/admin/src/locales/emails.ts:81
+msgid "{siteName} is now at {siteHost}. Sign in there from now on. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/calendar/CalendarToolbar.tsx:107
 msgid "{siteZone} · Your time: {viewerZone}"
@@ -1137,11 +1137,11 @@ msgstr "{toFix, plural, one {# 项待修复} other {# 项待修复}}"
 msgid "{total, plural, one {# item} other {# items}}"
 msgstr "{total, plural, one {# 个项目} other {# 个项目}}"
 
-#: packages/admin/src/components/Dashboard.tsx:508
+#: packages/admin/src/components/Dashboard.tsx:512
 msgid "{totalDrafts, plural, one {Draft} other {Drafts}}"
 msgstr "{totalDrafts, plural, one {草稿} other {草稿}}"
 
-#: packages/admin/src/components/Dashboard.tsx:514
+#: packages/admin/src/components/Dashboard.tsx:518
 msgid "{totalScheduled, plural, one {Scheduled} other {Scheduled}}"
 msgstr "{totalScheduled, plural, one {定时发布} other {定时发布}}"
 
@@ -1479,7 +1479,7 @@ msgid "Accept invitation"
 msgstr "接受邀请"
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:245
-#: packages/admin/src/locales/emails.ts:57
+#: packages/admin/src/locales/emails.ts:60
 msgid "Accept Invite"
 msgstr "接受邀请"
 
@@ -1946,12 +1946,12 @@ msgstr "admin"
 msgid "Admin"
 msgstr "管理员"
 
-#: packages/admin/src/components/Sidebar.tsx:461
+#: packages/admin/src/components/Sidebar.tsx:457
 msgctxt "navigation group"
 msgid "Admin"
 msgstr "管理"
 
-#: packages/admin/src/components/Sidebar.tsx:742
+#: packages/admin/src/components/Sidebar.tsx:744
 msgid "Admin navigation"
 msgstr "管理员导航"
 
@@ -2501,7 +2501,7 @@ msgstr "音频"
 msgid "Authentication error: {0}"
 msgstr "认证错误：{0}"
 
-#: packages/admin/src/components/LoginPage.tsx:200
+#: packages/admin/src/components/LoginPage.tsx:203
 msgid "Authentication error: {error}"
 msgstr "认证错误：{error}"
 
@@ -2670,9 +2670,9 @@ msgid "Back to editing."
 msgstr "返回编辑。"
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:177
-#: packages/admin/src/components/LoginPage.tsx:120
-#: packages/admin/src/components/LoginPage.tsx:157
-#: packages/admin/src/components/LoginPage.tsx:332
+#: packages/admin/src/components/LoginPage.tsx:121
+#: packages/admin/src/components/LoginPage.tsx:158
+#: packages/admin/src/components/LoginPage.tsx:338
 #: packages/admin/src/components/MagicLinkConfirmPage.tsx:92
 #: packages/admin/src/components/SignupPage.tsx:307
 msgid "Back to login"
@@ -2912,7 +2912,7 @@ msgstr "署名字段"
 msgid "Byline schema"
 msgstr "署名架构"
 
-#: packages/admin/src/components/Sidebar.tsx:584
+#: packages/admin/src/components/Sidebar.tsx:581
 #: packages/admin/src/router.tsx:3634
 msgid "Byline Schema"
 msgstr "署名架构"
@@ -2926,7 +2926,7 @@ msgstr "署名已更新"
 #: packages/admin/src/components/ContentSettingsPanel.tsx:1219
 #: packages/admin/src/components/settings/transfer/labels.ts:19
 #: packages/admin/src/components/settings/transfer/labels.ts:79
-#: packages/admin/src/components/Sidebar.tsx:550
+#: packages/admin/src/components/Sidebar.tsx:547
 #: packages/admin/src/lib/editor-sections.ts:34
 #: packages/admin/src/router.tsx:3623
 #: packages/admin/src/routes/bylines.tsx:302
@@ -2945,9 +2945,9 @@ msgstr "C#"
 msgid "C++"
 msgstr "C++"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:142
+#: packages/admin/src/components/AdminCommandPalette.tsx:143
 #: packages/admin/src/components/ContentTypeEditor.tsx:586
-#: packages/admin/src/components/Sidebar.tsx:479
+#: packages/admin/src/components/Sidebar.tsx:476
 #: packages/admin/src/router.tsx:610
 #: packages/admin/src/routes/calendar.tsx:286
 msgid "Calendar"
@@ -3084,7 +3084,7 @@ msgstr "字幕 / 对白字幕"
 msgid "Capture is being prepared. Keep editing paused until setup is complete."
 msgstr "正在准备捕获。请保持编辑暂停，直到设置完成。"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:205
+#: packages/admin/src/components/AdminCommandPalette.tsx:206
 #: packages/admin/src/components/Widgets.tsx:151
 msgid "Categories"
 msgstr "分类"
@@ -3301,7 +3301,7 @@ msgstr "检查服务器日志，然后使用媒体用量恢复 API 处理失败�
 msgid "Check your connection and try again."
 msgstr "检查网络连接后重试。"
 
-#: packages/admin/src/components/LoginPage.tsx:102
+#: packages/admin/src/components/LoginPage.tsx:103
 #: packages/admin/src/components/SignupPage.tsx:151
 #: packages/admin/src/components/SignupPage.tsx:427
 msgid "Check your email"
@@ -3549,11 +3549,11 @@ msgstr "清除 {fieldKey} 已存储的值"
 msgid "Cleared {label}"
 msgstr "清除了 {label}"
 
-#: packages/admin/src/locales/emails.ts:56
+#: packages/admin/src/locales/emails.ts:59
 msgid "Click the button below to create your account:"
 msgstr "点击下方按钮创建账户："
 
-#: packages/admin/src/locales/emails.ts:64
+#: packages/admin/src/locales/emails.ts:70
 msgid "Click the button below to sign in:"
 msgstr "点击下方按钮登录："
 
@@ -3561,15 +3561,15 @@ msgstr "点击下方按钮登录："
 msgid "Click the link in the email to continue setting up your account."
 msgstr "点击邮件中的链接以继续设置您的账户。"
 
-#: packages/admin/src/components/LoginPage.tsx:115
+#: packages/admin/src/components/LoginPage.tsx:116
 msgid "Click the link in the email to sign in."
 msgstr "点击邮件中的链接即可登录。"
 
-#: packages/admin/src/locales/emails.ts:55
+#: packages/admin/src/locales/emails.ts:58
 msgid "Click this link to create your account:"
 msgstr "点击此链接创建账户："
 
-#: packages/admin/src/locales/emails.ts:63
+#: packages/admin/src/locales/emails.ts:69
 msgid "Click this link to sign in to {siteName}:"
 msgstr "点击此链接登录 {siteName}："
 
@@ -3830,7 +3830,7 @@ msgstr "批注串"
 #: packages/admin/src/components/editorial/MarginComments.tsx:479
 #: packages/admin/src/components/settings/transfer/labels.ts:34
 #: packages/admin/src/components/settings/transfer/labels.ts:88
-#: packages/admin/src/components/Sidebar.tsx:514
+#: packages/admin/src/components/Sidebar.tsx:511
 #: packages/admin/src/router.tsx:3051
 msgid "Comments"
 msgstr "评论"
@@ -3961,12 +3961,12 @@ msgstr "连接"
 msgid "content"
 msgstr "内容"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:402
+#: packages/admin/src/components/AdminCommandPalette.tsx:407
 #: packages/admin/src/components/comments/CommentDetail.tsx:106
 #: packages/admin/src/components/comments/CommentInbox.tsx:359
-#: packages/admin/src/components/Dashboard.tsx:634
+#: packages/admin/src/components/Dashboard.tsx:638
 #: packages/admin/src/components/SectionEditor.tsx:197
-#: packages/admin/src/components/Sidebar.tsx:459
+#: packages/admin/src/components/Sidebar.tsx:455
 #: packages/admin/src/components/Widgets.tsx:986
 #: packages/admin/src/router.tsx:622
 msgid "Content"
@@ -4050,9 +4050,9 @@ msgstr "要导入的内容"
 msgid "Content types"
 msgstr "内容类型"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:197
+#: packages/admin/src/components/AdminCommandPalette.tsx:198
 #: packages/admin/src/components/ContentTypeList.tsx:148
-#: packages/admin/src/components/Sidebar.tsx:580
+#: packages/admin/src/components/Sidebar.tsx:577
 #: packages/admin/src/router.tsx:3642
 msgid "Content Types"
 msgstr "内容类型"
@@ -4106,7 +4106,7 @@ msgid "Continue to import"
 msgstr "继续导入"
 
 #. placeholder {0}: activeProviderEntry.label
-#: packages/admin/src/components/LoginPage.tsx:225
+#: packages/admin/src/components/LoginPage.tsx:228
 msgid "Continue with {0}."
 msgstr "使用 {0} 继续。"
 
@@ -4216,7 +4216,7 @@ msgstr "无法插入片段"
 msgid "Could not load {pluralLower}."
 msgstr "无法加载{pluralLower}。"
 
-#: packages/admin/src/components/Dashboard.tsx:396
+#: packages/admin/src/components/Dashboard.tsx:400
 msgid "Could not load dashboard data"
 msgstr "无法加载仪表板数据"
 
@@ -4729,7 +4729,7 @@ msgid "Custom Taxonomies"
 msgstr "自定义分类法"
 
 #: packages/admin/src/components/ContentEditor.tsx:3497
-#: packages/admin/src/components/Sidebar.tsx:797
+#: packages/admin/src/components/Sidebar.tsx:807
 msgid "Customize sidebar"
 msgstr "自定义侧栏"
 
@@ -4743,11 +4743,11 @@ msgstr "每日自动备份"
 msgid "Dark mode variant"
 msgstr "深色模式变体"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:135
+#: packages/admin/src/components/AdminCommandPalette.tsx:136
 #: packages/admin/src/components/ContentTypeList.tsx:413
-#: packages/admin/src/components/Dashboard.tsx:81
-#: packages/admin/src/components/Shell.tsx:91
-#: packages/admin/src/components/Sidebar.tsx:476
+#: packages/admin/src/components/Dashboard.tsx:85
+#: packages/admin/src/components/Shell.tsx:96
+#: packages/admin/src/components/Sidebar.tsx:473
 #: packages/admin/src/router.tsx:592
 msgid "Dashboard"
 msgstr "仪表板"
@@ -5340,7 +5340,7 @@ msgid "Discarding..."
 msgstr "正在放弃……"
 
 #: packages/admin/src/components/CoreUpdateBanner.tsx:76
-#: packages/admin/src/components/Dashboard.tsx:279
+#: packages/admin/src/components/Dashboard.tsx:283
 #: packages/admin/src/components/editor/ImageUploadExtension.ts:117
 #: packages/admin/src/components/editorial/MarginComments.tsx:543
 #: packages/admin/src/components/settings/ApiTokenSettings.tsx:282
@@ -5352,7 +5352,7 @@ msgstr "关闭"
 msgid "Dismiss completed {0}"
 msgstr "关闭已完成的 {0}"
 
-#: packages/admin/src/components/Dashboard.tsx:380
+#: packages/admin/src/components/Dashboard.tsx:384
 msgid "Dismiss import suggestion"
 msgstr "关闭导入建议"
 
@@ -5444,7 +5444,7 @@ msgstr "域名已移除"
 msgid "Domain updated"
 msgstr "域名已更新"
 
-#: packages/admin/src/components/LoginPage.tsx:347
+#: packages/admin/src/components/LoginPage.tsx:353
 msgid "Don't have an account? <0>Sign up</0>"
 msgstr "还没有账号？<0>立即注册</0>"
 
@@ -5552,7 +5552,7 @@ msgid "draft, published, or archived"
 msgstr "草稿、已发布或已归档"
 
 #: packages/admin/src/components/ContentTypeEditor.tsx:93
-#: packages/admin/src/components/Dashboard.tsx:666
+#: packages/admin/src/components/Dashboard.tsx:670
 msgid "Drafts"
 msgstr "草稿"
 
@@ -5692,7 +5692,7 @@ msgstr "最早保存的版本"
 #: packages/admin/src/components/Redirects.tsx:530
 #: packages/admin/src/components/RelationList.tsx:230
 #: packages/admin/src/components/Sections.tsx:513
-#: packages/admin/src/components/Shell.tsx:132
+#: packages/admin/src/components/Shell.tsx:137
 #: packages/admin/src/components/TaxonomyManager.tsx:403
 #: packages/admin/src/components/TranslationsPanel.tsx:95
 #: packages/admin/src/routes/byline-schema.tsx:427
@@ -5975,7 +5975,7 @@ msgstr "em1.…"
 msgid "Email"
 msgstr "邮箱"
 
-#: packages/admin/src/components/LoginPage.tsx:130
+#: packages/admin/src/components/LoginPage.tsx:131
 #: packages/admin/src/components/SignupPage.tsx:87
 #: packages/admin/src/components/users/InviteUserModal.tsx:183
 msgid "Email address"
@@ -6881,7 +6881,7 @@ msgstr "禁用用户失败"
 msgid "Failed to discard draft"
 msgstr "放弃草稿失败"
 
-#: packages/admin/src/components/Dashboard.tsx:309
+#: packages/admin/src/components/Dashboard.tsx:313
 #: packages/admin/src/lib/api/dashboard.ts:76
 msgid "Failed to dismiss scheduled publication rejection"
 msgstr "取消定时发布拒绝失败"
@@ -6939,7 +6939,7 @@ msgstr "获取允许的域名失败"
 msgid "Failed to fetch API tokens"
 msgstr "获取 API 令牌失败"
 
-#: packages/admin/src/lib/api/client.ts:410
+#: packages/admin/src/lib/api/client.ts:404
 msgid "Failed to fetch auth mode"
 msgstr "获取认证模式失败"
 
@@ -7013,7 +7013,7 @@ msgstr "获取条目分类项失败"
 msgid "Failed to fetch fields"
 msgstr "获取字段失败"
 
-#: packages/admin/src/lib/api/client.ts:393
+#: packages/admin/src/lib/api/client.ts:387
 msgid "Failed to fetch manifest"
 msgstr "获取清单失败"
 
@@ -7510,8 +7510,8 @@ msgstr "保存侧栏布局失败"
 msgid "Failed to schedule content"
 msgstr "定时发布内容失败"
 
-#: packages/admin/src/components/LoginPage.tsx:71
-#: packages/admin/src/components/LoginPage.tsx:76
+#: packages/admin/src/components/LoginPage.tsx:72
+#: packages/admin/src/components/LoginPage.tsx:77
 msgid "Failed to send magic link"
 msgstr "发送免密登录链接失败"
 
@@ -8061,7 +8061,7 @@ msgstr "常规设置"
 msgid "Genres"
 msgstr "类型"
 
-#: packages/admin/src/components/WelcomeModal.tsx:150
+#: packages/admin/src/components/WelcomeModal.tsx:144
 msgid "Get Started"
 msgstr "开始使用"
 
@@ -8106,7 +8106,7 @@ msgstr "跳转到区块"
 msgid "Go to Dashboard"
 msgstr "前往仪表板"
 
-#: packages/admin/src/locales/emails.ts:74
+#: packages/admin/src/locales/emails.ts:86
 msgid "Go to sign-in"
 msgstr "前往登录"
 
@@ -8259,8 +8259,8 @@ msgstr "主视觉, 横幅, CTA 按钮"
 msgid "Hidden from search engines"
 msgstr "对搜索引擎隐藏"
 
-#: packages/admin/src/components/Header.tsx:70
-#: packages/admin/src/components/Header.tsx:74
+#: packages/admin/src/components/Header.tsx:82
+#: packages/admin/src/components/Header.tsx:86
 msgid "Hidden from search engines until you go live"
 msgstr "上线前对搜索引擎隐藏"
 
@@ -8300,7 +8300,7 @@ msgstr "隐藏令牌"
 msgid "visualEditing.hideToolbar"
 msgstr "隐藏工具栏"
 
-#: packages/admin/src/components/Shell.tsx:132
+#: packages/admin/src/components/Shell.tsx:137
 msgid "Hide toolbar"
 msgstr "隐藏工具栏"
 
@@ -8441,7 +8441,7 @@ msgstr "由于图像审计，图标已模糊"
 msgid "ID"
 msgstr "ID"
 
-#: packages/admin/src/components/LoginPage.tsx:104
+#: packages/admin/src/components/LoginPage.tsx:105
 msgid "If an account exists for <0>{email}</0>, we've sent a sign-in link."
 msgstr "如果存在与 <0>{email}</0> 关联的账号，我们已发送登录链接。"
 
@@ -8449,9 +8449,9 @@ msgstr "如果存在与 <0>{email}</0> 关联的账号，我们已发送登录�
 msgid "If the site can't be reached from the internet yet, for example on localhost or behind a login, you can use the address without the check."
 msgstr "如果站点暂时无法从互联网访问（例如在 localhost 上或位于登录之后），您可以跳过检查直接使用该地址。"
 
-#: packages/admin/src/locales/emails.ts:67
-msgid "If you didn't request this, you can safely ignore this email."
-msgstr "如果这不是您本人发起的请求，可以放心忽略此邮件。"
+#: packages/admin/src/locales/emails.ts:73
+msgid "If you didn't request this, you can safely ignore this email. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/editor/BlockMenu.tsx:51
 #: packages/admin/src/components/PortableTextEditor.tsx:633
@@ -8559,9 +8559,9 @@ msgstr "隐式 TLS"
 msgid "Implicit TLS (port 465)"
 msgstr "隐式 TLS（端口 465）"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:239
+#: packages/admin/src/components/AdminCommandPalette.tsx:240
 #: packages/admin/src/components/settings/transfer/ImportSection.tsx:210
-#: packages/admin/src/components/Sidebar.tsx:606
+#: packages/admin/src/components/Sidebar.tsx:607
 #: packages/admin/src/components/WordPressImport.tsx:793
 msgid "Import"
 msgstr "导入"
@@ -8571,7 +8571,7 @@ msgstr "导入"
 msgid "Import {0}"
 msgstr "导入 {0}"
 
-#: packages/admin/src/components/Dashboard.tsx:372
+#: packages/admin/src/components/Dashboard.tsx:376
 msgid "Import a site package"
 msgstr "导入站点包"
 
@@ -9163,7 +9163,7 @@ msgid "Landscape"
 msgstr "横向"
 
 #: packages/admin/src/components/editor/CodeBlockNode.tsx:286
-#: packages/admin/src/components/LoginPage.tsx:360
+#: packages/admin/src/components/LoginPage.tsx:370
 #: packages/admin/src/components/Settings.tsx:155
 #: packages/admin/src/components/Settings.tsx:169
 msgid "Language"
@@ -9643,7 +9643,7 @@ msgstr "已锁定，因为此字段有存储值。删除这些值（或删除该
 msgid "Log in"
 msgstr "登录"
 
-#: packages/admin/src/components/Header.tsx:136
+#: packages/admin/src/components/Header.tsx:148
 msgid "Log out"
 msgstr "退出登录"
 
@@ -9683,7 +9683,7 @@ msgstr "主库"
 msgid "Main Sidebar"
 msgstr "主侧边栏"
 
-#: packages/admin/src/components/Sidebar.tsx:460
+#: packages/admin/src/components/Sidebar.tsx:456
 msgid "Manage"
 msgstr "管理"
 
@@ -9821,7 +9821,7 @@ msgstr "MDX"
 #: packages/admin/src/components/Settings.tsx:75
 #: packages/admin/src/components/settings/transfer/labels.ts:17
 #: packages/admin/src/components/settings/transfer/labels.ts:84
-#: packages/admin/src/components/Sidebar.tsx:501
+#: packages/admin/src/components/Sidebar.tsx:498
 #: packages/admin/src/components/WordPressImport.tsx:807
 #: packages/admin/src/components/WordPressImport.tsx:1214
 #: packages/admin/src/components/WordPressImport.tsx:1407
@@ -9865,7 +9865,7 @@ msgstr "此文件夹中的媒体将回到主库。不会删除任何文件。"
 msgid "visualEditing.mediaLibrary"
 msgstr "媒体库"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:166
+#: packages/admin/src/components/AdminCommandPalette.tsx:167
 #: packages/admin/src/components/MediaLibrary.tsx:780
 msgid "Media Library"
 msgstr "媒体库"
@@ -9979,10 +9979,10 @@ msgstr "菜单顺序已更新。"
 msgid "Menu renamed"
 msgstr "菜单已重命名"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:173
+#: packages/admin/src/components/AdminCommandPalette.tsx:174
 #: packages/admin/src/components/MenuList.tsx:159
 #: packages/admin/src/components/settings/transfer/labels.ts:28
-#: packages/admin/src/components/Sidebar.tsx:522
+#: packages/admin/src/components/Sidebar.tsx:519
 #: packages/admin/src/components/WordPressImport.tsx:1218
 #: packages/admin/src/router.tsx:3530
 msgid "Menus"
@@ -10083,7 +10083,7 @@ msgstr "每月"
 msgid "Monthly/yearly archives"
 msgstr "月度/年度归档"
 
-#: packages/admin/src/components/Dashboard.tsx:442
+#: packages/admin/src/components/Dashboard.tsx:446
 msgid "More"
 msgstr ""
 
@@ -10315,7 +10315,7 @@ msgstr "正在将 {label} 移到位置 {0}/{1}。"
 msgid "Moving {label} was cancelled."
 msgstr "移动 {label} 已取消。"
 
-#: packages/admin/src/components/Dashboard.tsx:362
+#: packages/admin/src/components/Dashboard.tsx:366
 msgid "Moving from another EmDash site?"
 msgstr "从另一个 EmDash 站点迁移？"
 
@@ -10369,7 +10369,7 @@ msgstr "为片段命名，然后在编辑器中添加其内容。"
 msgid "Navigate"
 msgstr "导航"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:364
+#: packages/admin/src/components/AdminCommandPalette.tsx:369
 #: packages/admin/src/components/ContentTypeEditor.tsx:580
 #: packages/admin/src/components/settings/SidebarsSettings.tsx:109
 msgid "Navigation"
@@ -10378,6 +10378,10 @@ msgstr "导航"
 #: packages/admin/src/components/settings/SidebarsSettings.tsx:64
 msgid "Navigation reset"
 msgstr "导航已重置"
+
+#: packages/admin/src/components/SupportLink.tsx:17
+msgid "Need help? Contact {supportLabel}"
+msgstr ""
 
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:458
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:462
@@ -10443,7 +10447,7 @@ msgstr "新内容类型"
 msgid "New domain"
 msgstr "新域名"
 
-#: packages/admin/src/components/Dashboard.tsx:450
+#: packages/admin/src/components/Dashboard.tsx:454
 msgid "New entry"
 msgstr ""
 
@@ -10482,7 +10486,7 @@ msgstr "新建可复用档案"
 msgid "New section"
 msgstr "新建片段"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:503
+#: packages/admin/src/components/AdminCommandPalette.tsx:508
 msgid "new tab"
 msgstr "新标签页"
 
@@ -10628,7 +10632,7 @@ msgstr "暂无署名"
 msgid "No changes"
 msgstr "无更改"
 
-#: packages/admin/src/components/Dashboard.tsx:639
+#: packages/admin/src/components/Dashboard.tsx:643
 msgid "No collections configured"
 msgstr "未配置任何合集"
 
@@ -10692,7 +10696,7 @@ msgstr "未配置邮件提供商。请手动分享此链接。"
 msgid "No EmDash users found"
 msgstr "未找到 EmDash 用户"
 
-#: packages/admin/src/components/Dashboard.tsx:658
+#: packages/admin/src/components/Dashboard.tsx:662
 msgid "No entries"
 msgstr ""
 
@@ -10893,7 +10897,7 @@ msgstr "没有匹配“{debouncedQuery}”的插件。"
 msgid "No public URL available"
 msgstr "无可用的公开 URL"
 
-#: packages/admin/src/components/Dashboard.tsx:733
+#: packages/admin/src/components/Dashboard.tsx:737
 msgid "No recent activity"
 msgstr "暂无最近活动"
 
@@ -10932,7 +10936,7 @@ msgstr "没有“{activeSearch}”的搜索结果"
 msgid "No results for \"{debouncedQuery}\". Try a different search term."
 msgstr "没有找到“{debouncedQuery}”的结果。请尝试其他搜索词。"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:489
+#: packages/admin/src/components/AdminCommandPalette.tsx:494
 #: packages/admin/src/components/Settings.tsx:179
 msgid "No results found"
 msgstr "未找到结果"
@@ -11222,7 +11226,7 @@ msgstr "打开设置"
 msgid "Open the dashboard"
 msgstr "打开仪表板"
 
-#: packages/admin/src/locales/emails.ts:73
+#: packages/admin/src/locales/emails.ts:85
 msgid "Open the sign-in page at the new address:"
 msgstr "在新地址打开登录页面："
 
@@ -11289,7 +11293,7 @@ msgid "or connect by URL"
 msgstr "或通过 URL 连接"
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:102
-#: packages/admin/src/components/LoginPage.tsx:282
+#: packages/admin/src/components/LoginPage.tsx:288
 #: packages/admin/src/components/SetupWizard.tsx:370
 msgid "Or continue with"
 msgstr "或继续使用"
@@ -11366,7 +11370,7 @@ msgstr "已逾期 · {lateness}"
 msgid "Overrides the page title in search engine results"
 msgstr "覆盖搜索引擎结果中的页面标题"
 
-#: packages/admin/src/components/Dashboard.tsx:541
+#: packages/admin/src/components/Dashboard.tsx:545
 msgid "Overview"
 msgstr ""
 
@@ -11486,7 +11490,7 @@ msgstr "通行密钥（{0}）"
 msgid "Passkeys are a secure, passwordless way to sign in to your account. You can register multiple passkeys for different devices."
 msgstr "通行密钥是一种安全的无密码登录方式。您可以为不同设备注册多个通行密钥。"
 
-#: packages/admin/src/locales/emails.ts:75
+#: packages/admin/src/locales/emails.ts:87
 msgid "Passkeys from the old address don't work there. Sign in with an email link, then add a passkey in Security settings."
 msgstr "旧地址的通行密钥在那里无法使用。请使用邮件链接登录，然后在“安全”设置中添加通行密钥。"
 
@@ -11697,7 +11701,7 @@ msgstr "在市场中未找到插件“{id}”"
 msgid "Plugin \"{pluginId}\" not found"
 msgstr "插件“{pluginId}”未找到"
 
-#: packages/admin/src/lib/api/client.ts:93
+#: packages/admin/src/lib/api/client.ts:94
 msgid "Plugin {pluginId} rejected the save: {reason}"
 msgstr "插件 {pluginId} 拒绝了保存：{reason}"
 
@@ -11748,6 +11752,10 @@ msgstr "插件错误（{0}）"
 #: packages/admin/src/lib/api/marketplace.ts:120
 msgid "Plugin installation requires explicit consent"
 msgstr "安装插件需要明确同意"
+
+#: packages/admin/src/components/Shell.tsx:217
+msgid "Plugin installs and the developer registry are turned off for this site."
+msgstr ""
 
 #: packages/admin/src/router.tsx:3444
 msgid "Plugin Marketplace"
@@ -11836,11 +11844,11 @@ msgstr "插件已更新"
 msgid "Plugin widget error"
 msgstr "插件组件错误"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:231
+#: packages/admin/src/components/AdminCommandPalette.tsx:232
 #: packages/admin/src/components/PluginManager.tsx:186
 #: packages/admin/src/components/PluginManager.tsx:195
 #: packages/admin/src/components/PluginManager.tsx:205
-#: packages/admin/src/components/Sidebar.tsx:462
+#: packages/admin/src/components/Sidebar.tsx:458
 #: packages/admin/src/components/Sidebar.tsx:588
 #: packages/admin/src/router.tsx:3386
 msgid "Plugins"
@@ -12092,7 +12100,7 @@ msgstr "已发布"
 #: packages/admin/src/components/ContentList.tsx:1086
 #: packages/admin/src/components/ContentStatusBadge.tsx:59
 #: packages/admin/src/components/ContentTypeEditor.tsx:666
-#: packages/admin/src/components/Dashboard.tsx:664
+#: packages/admin/src/components/Dashboard.tsx:668
 #: packages/admin/src/components/revisions/RevisionList.tsx:268
 #: packages/admin/src/components/revisions/RevisionViewBar.tsx:164
 #: packages/admin/src/router.tsx:1992
@@ -12284,7 +12292,7 @@ msgstr "正在重建搜索和缓存"
 msgid "Receipt digest"
 msgstr "收据摘要"
 
-#: packages/admin/src/components/Dashboard.tsx:728
+#: packages/admin/src/components/Dashboard.tsx:732
 msgid "Recent Activity"
 msgstr "最近活动"
 
@@ -12338,7 +12346,7 @@ msgstr "正在重定向到登录……"
 #: packages/admin/src/components/Redirects.tsx:747
 #: packages/admin/src/components/settings/transfer/labels.ts:33
 #: packages/admin/src/components/settings/transfer/labels.ts:90
-#: packages/admin/src/components/Sidebar.tsx:529
+#: packages/admin/src/components/Sidebar.tsx:526
 #: packages/admin/src/router.tsx:3572
 msgid "Redirects"
 msgstr "重定向"
@@ -12382,7 +12390,7 @@ msgstr "刷新状态"
 msgid "Refresh status before continuing."
 msgstr "继续前请先刷新状态。"
 
-#: packages/admin/src/components/Dashboard.tsx:397
+#: packages/admin/src/components/Dashboard.tsx:401
 msgid "Refresh the page or try again."
 msgstr "请刷新页面或重试。"
 
@@ -12409,7 +12417,7 @@ msgstr "注册已取消或超时。请重试。"
 
 #: packages/admin/src/components/PluginManager.tsx:223
 #: packages/admin/src/components/PluginManager.tsx:477
-#: packages/admin/src/components/Sidebar.tsx:597
+#: packages/admin/src/components/Sidebar.tsx:598
 #: packages/admin/src/router.tsx:3401
 msgid "Registry"
 msgstr "插件仓库"
@@ -12867,7 +12875,7 @@ msgstr "仓库"
 msgid "Request a new link"
 msgstr "请求新链接"
 
-#: packages/admin/src/lib/api/client.ts:381
+#: packages/admin/src/lib/api/client.ts:375
 msgid "Request failed"
 msgstr "请求失败"
 
@@ -13495,7 +13503,7 @@ msgstr "已定时"
 msgid "Scheduled changes"
 msgstr "已定时更改"
 
-#: packages/admin/src/components/Dashboard.tsx:234
+#: packages/admin/src/components/Dashboard.tsx:238
 msgid "Scheduled content was not published"
 msgstr "定时内容未发布"
 
@@ -13513,7 +13521,7 @@ msgstr "定于 {0} 发布"
 msgid "Scheduled publication"
 msgstr "定时发布"
 
-#: packages/admin/src/components/Dashboard.tsx:317
+#: packages/admin/src/components/Dashboard.tsx:321
 msgid "Scheduled publishing needs attention"
 msgstr "定时发布需要处理"
 
@@ -13704,7 +13712,7 @@ msgstr "搜索或创建{label}……"
 msgid "Search or type a URL"
 msgstr "搜索或输入 URL"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:462
+#: packages/admin/src/components/AdminCommandPalette.tsx:467
 msgid "Search pages and content..."
 msgstr "搜索页面和内容……"
 
@@ -13806,11 +13814,11 @@ msgstr "未找到片段"
 msgid "Section title"
 msgstr "片段标题"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:189
+#: packages/admin/src/components/AdminCommandPalette.tsx:190
 #: packages/admin/src/components/Sections.tsx:218
 #: packages/admin/src/components/settings/transfer/labels.ts:32
 #: packages/admin/src/components/settings/transfer/labels.ts:93
-#: packages/admin/src/components/Sidebar.tsx:543
+#: packages/admin/src/components/Sidebar.tsx:540
 #: packages/admin/src/router.tsx:3579
 msgid "Sections"
 msgstr "片段"
@@ -13864,8 +13872,8 @@ msgstr "安全联系方式"
 msgid "Security error. Make sure you're on a secure connection."
 msgstr "安全错误。请确保您使用的是安全连接。"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:263
-#: packages/admin/src/components/Header.tsx:120
+#: packages/admin/src/components/AdminCommandPalette.tsx:264
+#: packages/admin/src/components/Header.tsx:132
 #: packages/admin/src/components/Settings.tsx:86
 #: packages/admin/src/components/settings/SecuritySettings.tsx:93
 #: packages/admin/src/components/settings/SecuritySettings.tsx:115
@@ -14107,7 +14115,7 @@ msgstr "发送邮件"
 msgid "Send Invite"
 msgstr "发送邀请"
 
-#: packages/admin/src/components/LoginPage.tsx:153
+#: packages/admin/src/components/LoginPage.tsx:154
 msgid "Send magic link"
 msgstr "发送免密登录链接"
 
@@ -14135,7 +14143,7 @@ msgstr "发件邮箱（可选）"
 msgid "Sender name (optional)"
 msgstr "发件人名称（可选）"
 
-#: packages/admin/src/components/LoginPage.tsx:153
+#: packages/admin/src/components/LoginPage.tsx:154
 #: packages/admin/src/components/settings/EmailSettings.tsx:410
 #: packages/admin/src/components/settings/GeneralSettings.tsx:662
 #: packages/admin/src/components/SignupPage.tsx:109
@@ -14235,13 +14243,13 @@ msgstr "正在设置"
 msgid "Setting up..."
 msgstr "正在设置……"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:247
+#: packages/admin/src/components/AdminCommandPalette.tsx:248
 #: packages/admin/src/components/ContentEditor.tsx:3394
 #: packages/admin/src/components/ContentTypeEditor.tsx:485
-#: packages/admin/src/components/Header.tsx:128
+#: packages/admin/src/components/Header.tsx:140
 #: packages/admin/src/components/PluginManager.tsx:560
 #: packages/admin/src/components/Settings.tsx:47
-#: packages/admin/src/components/Sidebar.tsx:611
+#: packages/admin/src/components/Sidebar.tsx:612
 #: packages/admin/src/components/WordPressImport.tsx:1878
 #: packages/admin/src/router.tsx:3221
 msgid "Settings"
@@ -14379,8 +14387,9 @@ msgstr "显示用于创建新条目的按钮"
 msgid "Sidebars"
 msgstr "侧栏"
 
+#: packages/admin/src/components/LoginPage.tsx:256
 #: packages/admin/src/components/SignupPage.tsx:466
-#: packages/admin/src/locales/emails.ts:65
+#: packages/admin/src/locales/emails.ts:71
 #: packages/auth-atproto/src/admin.tsx:112
 #: packages/auth-atproto/src/admin.tsx:201
 msgid "Sign in"
@@ -14395,32 +14404,28 @@ msgstr "登录"
 msgid "Sign in instead"
 msgstr "改为登录"
 
-#: packages/admin/src/locales/emails.ts:62
+#: packages/admin/src/locales/emails.ts:68
 msgid "Sign in to {siteName}"
 msgstr "登录 {siteName}"
 
-#: packages/admin/src/components/LoginPage.tsx:253
-msgid "Sign in to your site"
-msgstr "登录到您的网站"
-
 #. placeholder {0}: activeProviderEntry.label ?? activeProvider
 #. placeholder {0}: provider.label
-#: packages/admin/src/components/LoginPage.tsx:252
+#: packages/admin/src/components/LoginPage.tsx:255
 #: packages/admin/src/components/SetupWizard.tsx:328
 msgid "Sign in with {0}"
 msgstr "使用 {0} 登录"
 
-#: packages/admin/src/components/LoginPage.tsx:250
+#: packages/admin/src/components/LoginPage.tsx:253
 #: packages/admin/src/components/MagicLinkConfirmPage.tsx:63
 msgid "Sign in with email"
 msgstr "使用邮箱登录"
 
-#: packages/admin/src/components/LoginPage.tsx:311
+#: packages/admin/src/components/LoginPage.tsx:317
 msgid "Sign in with email link"
 msgstr "使用邮箱链接登录"
 
 #: packages/admin/src/components/auth/PasskeyLogin.tsx:134
-#: packages/admin/src/components/LoginPage.tsx:273
+#: packages/admin/src/components/LoginPage.tsx:279
 msgid "Sign in with Passkey"
 msgstr "使用通行密钥登录"
 
@@ -14534,7 +14539,7 @@ msgstr "站点标题和副标题"
 msgid "Site title is required"
 msgstr "站点标题为必填项"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:255
+#: packages/admin/src/components/AdminCommandPalette.tsx:256
 msgid "Site Transfer"
 msgstr "站点转移"
 
@@ -14806,7 +14811,7 @@ msgstr "正方形（1:1）"
 msgid "Stable identifier for your site, such as primary or footer."
 msgstr "站点的稳定标识，例如 primary 或 footer。"
 
-#: packages/admin/src/components/Header.tsx:52
+#: packages/admin/src/components/Header.tsx:55
 #: packages/admin/src/components/settings/GeneralSettings.tsx:114
 msgid "Staging"
 msgstr "预发布"
@@ -14887,7 +14892,7 @@ msgstr "状态"
 msgid "Status code"
 msgstr "状态码"
 
-#: packages/admin/src/components/Dashboard.tsx:800
+#: packages/admin/src/components/Dashboard.tsx:804
 msgid "Status: {status}"
 msgstr "状态：{status}"
 
@@ -15038,7 +15043,7 @@ msgstr "表格不能粘贴到列表或引用中。请将表格粘贴到独立段
 msgid "Tagline"
 msgstr "副标题"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:214
+#: packages/admin/src/components/AdminCommandPalette.tsx:215
 #: packages/admin/src/components/Widgets.tsx:159
 msgid "Tags"
 msgstr "标签"
@@ -15381,7 +15386,7 @@ msgstr "上次导出失败"
 msgid "The latest media request failed. Showing the previous page."
 msgstr "最新媒体请求失败。正在显示上一页。"
 
-#: packages/admin/src/components/LoginPage.tsx:116
+#: packages/admin/src/components/LoginPage.tsx:117
 #: packages/admin/src/components/SignupPage.tsx:159
 msgid "The link will expire in 15 minutes."
 msgstr "链接将在 15 分钟后过期。"
@@ -15942,7 +15947,7 @@ msgstr "这是该批注串中唯一的批注，删除它也会删除整个批注
 msgid "This link can't be used. Enter a web address, such as https://example.com."
 msgstr "此链接不可用。请输入网址，例如 https://example.com。"
 
-#: packages/admin/src/locales/emails.ts:66
+#: packages/admin/src/locales/emails.ts:72
 msgid "This link expires in 15 minutes."
 msgstr "此链接将在 15 分钟后过期。"
 
@@ -15950,9 +15955,9 @@ msgstr "此链接将在 15 分钟后过期。"
 msgid "This link expires in 7 days and can only be used once."
 msgstr "此链接将在 7 天后过期，且只能使用一次。"
 
-#: packages/admin/src/locales/emails.ts:58
-msgid "This link expires in 7 days."
-msgstr "此链接将在 7 天后过期。"
+#: packages/admin/src/locales/emails.ts:61
+msgid "This link expires in 7 days. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/WordPressImport.tsx:987
 msgid "This may take a while for large exports."
@@ -15982,6 +15987,10 @@ msgstr "此包需要此版本 EmDash 不支持的功能。"
 #: packages/admin/src/components/settings/transfer/labels.ts:189
 msgid "This package was made by a newer or different version of EmDash."
 msgstr "此包由更新或不同版本的 EmDash 创建。"
+
+#: packages/admin/src/components/Shell.tsx:215
+msgid "This page is hidden"
+msgstr ""
 
 #: packages/admin/src/components/auth/PasskeyRegistration.tsx:429
 msgid "This passkey is already registered on this device."
@@ -16106,7 +16115,7 @@ msgstr "此站点无法接收导入"
 msgid "This site has no content yet, so it can receive an import. Choose a .emdash package file. It is checked in your browser and uploaded in parts; nothing on this site changes until you review and confirm the import."
 msgstr "此站点尚无内容，因此可以接收导入。请选择 .emdash 包文件。它将在您的浏览器中进行检查并分块上传；在您检查并确认导入之前，此站点不会发生任何更改。"
 
-#: packages/admin/src/components/Dashboard.tsx:363
+#: packages/admin/src/components/Dashboard.tsx:367
 msgid "This site has no content yet, so you can import a .emdash package exported from another EmDash site."
 msgstr "此站点尚无内容，因此您可以导入从另一个 EmDash 站点导出的 .emdash 包。"
 
@@ -16227,7 +16236,7 @@ msgstr "标题（工具提示）"
 msgid "Title Separator"
 msgstr "标题分隔符"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:507
+#: packages/admin/src/components/AdminCommandPalette.tsx:512
 msgid "to close"
 msgstr "关闭"
 
@@ -16239,7 +16248,7 @@ msgstr "要将站点迁移到另一个 EmDash 安装，请使用 <0>迁移</0>�
 msgid "To pick up an item, press Space or Enter. Use the up and down arrow keys to move it, then press Space or Enter to drop it, or Escape to cancel. Alt with the up or down arrow moves it one place right away."
 msgstr "按空格键或回车键拿起项目。用上、下方向键移动，再按空格键或回车键放下，或按 Esc 取消。按住 Alt 加上、下方向键可立即移动一位。"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:497
+#: packages/admin/src/components/AdminCommandPalette.tsx:502
 msgid "to select"
 msgstr "选择"
 
@@ -16715,7 +16724,7 @@ msgid "Until {0}"
 msgstr "直到 {0}"
 
 #: packages/admin/src/components/BlockListField.tsx:401
-#: packages/admin/src/components/Dashboard.tsx:742
+#: packages/admin/src/components/Dashboard.tsx:746
 #: packages/admin/src/components/MediaUsedIn.tsx:320
 msgid "Untitled"
 msgstr "无标题"
@@ -16887,7 +16896,7 @@ msgstr "在此上传文件，或从“媒体详情”将媒体移到此处。"
 msgid "Upload images, videos, and documents to keep reusable assets in one place."
 msgstr "上传图片、视频和文档，将可复用的素材集中存放。"
 
-#: packages/admin/src/components/Dashboard.tsx:479
+#: packages/admin/src/components/Dashboard.tsx:483
 msgid "Upload Media"
 msgstr "上传媒体"
 
@@ -17089,7 +17098,7 @@ msgstr "使用 URL"
 msgid "Use your device's biometric authentication, security key, or PIN to sign in."
 msgstr "使用设备的生物识别认证、安全密钥或 PIN 码登录。"
 
-#: packages/admin/src/components/LoginPage.tsx:227
+#: packages/admin/src/components/LoginPage.tsx:230
 msgid "Use your registered passkey to sign in securely."
 msgstr "使用您注册的通行密钥安全登录。"
 
@@ -17124,8 +17133,8 @@ msgid "Used to identify this section. Lowercase letters, numbers, and hyphens on
 msgstr "用于标识此片段。仅限小写字母、数字和连字符。"
 
 #: packages/admin/src/components/DeviceAuthorizePage.tsx:331
-#: packages/admin/src/components/Header.tsx:47
-#: packages/admin/src/components/Header.tsx:108
+#: packages/admin/src/components/Header.tsx:50
+#: packages/admin/src/components/Header.tsx:120
 #: packages/admin/src/components/users/UserList.tsx:97
 msgid "User"
 msgstr "用户"
@@ -17160,8 +17169,8 @@ msgstr "未找到用户：{id}"
 msgid "Username"
 msgstr "用户名"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:223
-#: packages/admin/src/components/Sidebar.tsx:585
+#: packages/admin/src/components/AdminCommandPalette.tsx:224
+#: packages/admin/src/components/Sidebar.tsx:582
 #: packages/admin/src/components/users/UserList.tsx:64
 #: packages/admin/src/router.tsx:3601
 msgid "Users"
@@ -17304,8 +17313,8 @@ msgstr "查看已发布版本"
 msgid "View setup"
 msgstr "查看设置"
 
-#: packages/admin/src/components/Header.tsx:83
-#: packages/admin/src/components/Header.tsx:86
+#: packages/admin/src/components/Header.tsx:95
+#: packages/admin/src/components/Header.tsx:98
 msgid "View Site"
 msgstr "查看站点"
 
@@ -17401,7 +17410,7 @@ msgstr "我们无法连接到位于 {0} 的 WordPress 站点。这可能意味�
 msgid "We'll check what import options are available for your site."
 msgstr "我们将检查您的站点有哪些导入选项可用。"
 
-#: packages/admin/src/components/LoginPage.tsx:220
+#: packages/admin/src/components/LoginPage.tsx:223
 msgid "We'll send you a link to sign in without a password."
 msgstr "我们将向您发送一个无需密码即可登录的链接。"
 
@@ -17428,21 +17437,13 @@ msgstr "网站"
 msgid "Website URL"
 msgstr "网站 URL"
 
-#: packages/admin/src/components/WelcomeModal.tsx:106
+#: packages/admin/src/components/WelcomeModal.tsx:104
 msgid "Welcome to {siteName}, {firstName}!"
 msgstr "欢迎来到 {siteName}，{firstName}！"
 
-#: packages/admin/src/components/WelcomeModal.tsx:107
+#: packages/admin/src/components/WelcomeModal.tsx:105
 msgid "Welcome to {siteName}!"
 msgstr "欢迎来到 {siteName}！"
-
-#: packages/admin/src/components/WelcomeModal.tsx:110
-msgid "Welcome to EmDash, {firstName}!"
-msgstr "欢迎使用 EmDash，{firstName}！"
-
-#: packages/admin/src/components/WelcomeModal.tsx:110
-msgid "Welcome to EmDash!"
-msgstr "欢迎使用 EmDash！"
 
 #: packages/admin/src/components/RelationForm.tsx:362
 msgid "What each side is called. These name the fields bound to this relationship."
@@ -17594,11 +17595,11 @@ msgstr "小部件标题"
 msgid "Widget updated"
 msgstr "小部件已更新"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:181
+#: packages/admin/src/components/AdminCommandPalette.tsx:182
 #: packages/admin/src/components/PluginManager.tsx:508
 #: packages/admin/src/components/settings/transfer/labels.ts:31
 #: packages/admin/src/components/settings/transfer/labels.ts:91
-#: packages/admin/src/components/Sidebar.tsx:536
+#: packages/admin/src/components/Sidebar.tsx:533
 #: packages/admin/src/components/Widgets.tsx:456
 #: packages/admin/src/components/WordPressImport.tsx:1226
 #: packages/admin/src/router.tsx:3564
@@ -17850,8 +17851,8 @@ msgid "You've been invited to {siteName}"
 msgstr "您已被邀请到 {siteName}"
 
 #: packages/admin/src/locales/emails.ts:54
-msgid "You've been invited to join {siteName}."
-msgstr "您已被邀请加入 {siteName}。"
+msgid "You've been invited to join {siteName}. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:54
 msgid "You've been invited!"

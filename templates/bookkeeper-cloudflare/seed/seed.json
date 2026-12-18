@@ -1,0 +1,286 @@
+{
+	"$schema": "https://emdashcms.com/seed.schema.json",
+	"version": "1",
+	"meta": {
+		"name": "Harbor Ledger",
+		"description": "Bookkeeper site seed for Harbor Ledger",
+		"author": "Modern Zen"
+	},
+	"settings": {
+		"title": "Harbor Ledger",
+		"tagline": "Monthly bookkeeping for small businesses that want the books closed, explained, and on time."
+	},
+	"collections": [
+		{
+			"slug": "practice",
+			"label": "Practice profile",
+			"labelSingular": "Practice profile",
+			"description": "Home, about, and the scope note. Keep a single published entry with the slug profile.",
+			"supports": ["drafts", "revisions", "preview"],
+			"fields": [
+				{
+					"slug": "business_name",
+					"label": "Business name",
+					"type": "string",
+					"required": true,
+					"searchable": true
+				},
+				{
+					"slug": "tagline",
+					"label": "Tagline",
+					"type": "text"
+				},
+				{
+					"slug": "hero_headline",
+					"label": "Hero headline",
+					"type": "string",
+					"required": true,
+					"searchable": true
+				},
+				{
+					"slug": "hero_subheadline",
+					"label": "Hero subheadline",
+					"type": "text"
+				},
+				{
+					"slug": "trust_points",
+					"label": "Trust points (one per line)",
+					"type": "text"
+				},
+				{
+					"slug": "steps",
+					"label": "How it works (one per line: Title | Description)",
+					"type": "text"
+				},
+				{
+					"slug": "cta_headline",
+					"label": "Closing headline",
+					"type": "string",
+					"searchable": true
+				},
+				{
+					"slug": "cta_body",
+					"label": "Closing text",
+					"type": "text"
+				},
+				{
+					"slug": "exclusions",
+					"label": "Scope and exclusions",
+					"type": "text"
+				},
+				{
+					"slug": "founder_name",
+					"label": "Founder name",
+					"type": "string",
+					"searchable": true
+				},
+				{
+					"slug": "founder_story",
+					"label": "Founder story",
+					"type": "text"
+				},
+				{
+					"slug": "pillars",
+					"label": "Brand pillars (one per line: Title | Description)",
+					"type": "text"
+				},
+				{
+					"slug": "portrait",
+					"label": "Portrait",
+					"type": "image"
+				}
+			]
+		},
+		{
+			"slug": "services",
+			"label": "Services",
+			"labelSingular": "Service",
+			"description": "Services shown on the home page and the services page.",
+			"supports": ["drafts", "revisions", "preview"],
+			"fields": [
+				{
+					"slug": "title",
+					"label": "Title",
+					"type": "string",
+					"required": true,
+					"searchable": true
+				},
+				{
+					"slug": "summary",
+					"label": "Summary",
+					"type": "text"
+				},
+				{
+					"slug": "details",
+					"label": "Details",
+					"type": "text"
+				},
+				{
+					"slug": "sort_order",
+					"label": "Sort order",
+					"type": "integer"
+				}
+			]
+		},
+		{
+			"slug": "faqs",
+			"label": "FAQs",
+			"labelSingular": "FAQ",
+			"description": "Questions and answers for the FAQ page.",
+			"supports": ["drafts", "revisions", "preview"],
+			"fields": [
+				{
+					"slug": "question",
+					"label": "Question",
+					"type": "string",
+					"required": true,
+					"searchable": true
+				},
+				{
+					"slug": "answer",
+					"label": "Answer",
+					"type": "text"
+				},
+				{
+					"slug": "sort_order",
+					"label": "Sort order",
+					"type": "integer"
+				}
+			]
+		}
+	],
+	"menus": [
+		{
+			"name": "primary",
+			"label": "Primary",
+			"items": [
+				{
+					"type": "custom",
+					"label": "Home",
+					"url": "/"
+				},
+				{
+					"type": "custom",
+					"label": "Services",
+					"url": "/services"
+				},
+				{
+					"type": "custom",
+					"label": "About",
+					"url": "/about"
+				},
+				{
+					"type": "custom",
+					"label": "FAQ",
+					"url": "/faq"
+				},
+				{
+					"type": "custom",
+					"label": "Request a quote",
+					"url": "/request-a-quote",
+					"cssClasses": "button"
+				}
+			]
+		}
+	],
+	"content": {
+		"practice": [
+			{
+				"id": "profile",
+				"slug": "profile",
+				"status": "published",
+				"data": {
+					"business_name": "Harbor Ledger",
+					"tagline": "Monthly bookkeeping for small businesses that want the books closed, explained, and on time.",
+					"hero_headline": "Books you can read without a translator.",
+					"hero_subheadline": "Harbor Ledger sets up, catches up, and keeps the monthly close for service businesses. You get a short note with the numbers, not a folder of mystery files.",
+					"trust_points": "Monthly close you can read\nQuickBooks Online and Xero\nA real person on the account",
+					"steps": "Tell us about the books | Share the software, the accounts, and how far behind things are. A short call is enough to see the shape of the work.\nWe tidy the backlog | Setup and catch-up come first. We reconcile what is there, list what is missing, and leave you a clean starting month.\nYou get a monthly close | Each month we close the books and send a plain-language note: what changed, what to watch, and what can wait.",
+					"cta_headline": "Ready for a calm month-end?",
+					"cta_body": "Tell us about the business. We will reply with what the work includes, what it does not, and a quote.",
+					"exclusions": "Harbor Ledger does not prepare sales tax returns and does not file seller's permit paperwork. If a return or a permit is part of what you need, we will say so before you hire us and point you to a tax preparer for that piece.",
+					"founder_name": "Rowan Hale",
+					"founder_story": "Rowan Hale started Harbor Ledger after a decade closing the books for shops, studios, and consultancies. The practice is small on purpose. Every client gets a named bookkeeper, a monthly close, and an answer in plain language. The example portrait is empty so you can add your own photo in the admin.",
+					"pillars": "Close the month | The books are finished on a date you can put on a calendar, with reconciliations done and questions written down.\nSay what it means | The numbers come with a short note. Profit, cash, and the one thing to look at before the next month.\nStay in scope | Bookkeeping is the work. Sales tax returns and seller's permits are not. That line is written down so nobody is surprised."
+				}
+			}
+		],
+		"services": [
+			{
+				"id": "bookkeeping-setup",
+				"slug": "bookkeeping-setup",
+				"status": "published",
+				"data": {
+					"title": "Bookkeeping setup",
+					"summary": "A clean chart of accounts, connected bank feeds, and a first month you can trust.",
+					"details": "We set up QuickBooks Online or Xero, connect the accounts you actually use, and agree the categories before the first close. You leave with a starting month and a short list of what we still need from you.",
+					"sort_order": 1
+				}
+			},
+			{
+				"id": "cleanup-catch-up",
+				"slug": "cleanup-catch-up",
+				"status": "published",
+				"data": {
+					"title": "Cleanup and catch-up",
+					"summary": "A backlog of months, put back in order, with a written list of what was wrong.",
+					"details": "Catch-up covers the months that never got closed. We reconcile what the bank shows, recategorize the obvious mistakes, and write down anything that still needs a receipt or a decision. The quote depends on how many months and how many accounts.",
+					"sort_order": 2
+				}
+			},
+			{
+				"id": "monthly-bookkeeping",
+				"slug": "monthly-bookkeeping",
+				"status": "published",
+				"data": {
+					"title": "Monthly bookkeeping",
+					"summary": "A close every month, with reports and a note you can forward to your tax preparer.",
+					"details": "Each month we categorize transactions, reconcile bank and credit card accounts, and send a profit and loss, a balance sheet, and a short note. Questions that need you are listed in one place.",
+					"sort_order": 3
+				}
+			}
+		],
+		"faqs": [
+			{
+				"id": "what-do-you-need",
+				"slug": "what-do-you-need",
+				"status": "published",
+				"data": {
+					"question": "What do you need to get started?",
+					"answer": "Access to the bookkeeping file, or a decision to start a new one, plus the bank and credit card accounts that should be in the books. A list of loans and sales channels helps. You do not need everything tidy first.",
+					"sort_order": 1
+				}
+			},
+			{
+				"id": "which-software",
+				"slug": "which-software",
+				"status": "published",
+				"data": {
+					"question": "Which software do you work in?",
+					"answer": "QuickBooks Online and Xero are the usual files. Spreadsheets can be the source for a catch-up, and we will say if a move into one of those two is the cleaner path.",
+					"sort_order": 2
+				}
+			},
+			{
+				"id": "sales-tax",
+				"slug": "sales-tax",
+				"status": "published",
+				"data": {
+					"question": "Do you file sales tax or a seller's permit?",
+					"answer": "No. Harbor Ledger does not prepare sales tax returns and does not file seller's permit paperwork. We can keep the books those filings rely on, and we will tell you when a tax preparer should take that part.",
+					"sort_order": 3
+				}
+			},
+			{
+				"id": "how-pricing-works",
+				"slug": "how-pricing-works",
+				"status": "published",
+				"data": {
+					"question": "How do you price the work?",
+					"answer": "The quote follows the services you need, how many accounts we reconcile, and the monthly transaction volume. Catch-up is priced by the size of the backlog. Monthly bookkeeping is a flat month once the file is clean.",
+					"sort_order": 4
+				}
+			}
+		]
+	}
+}

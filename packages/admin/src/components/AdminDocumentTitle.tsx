@@ -23,8 +23,8 @@ export function AdminDocumentTitle({
 	pageKey: string;
 	pageTitle: string;
 }) {
-	const { siteName: brandName } = useAdminBranding();
-	const siteLabel = siteName?.trim() || brandName?.trim() || "EmDash";
+	const branding = useAdminBranding();
+	const siteLabel = siteName?.trim() || branding.siteName;
 	const [override, setOverride] = React.useState<PageTitleOverride | null>(null);
 	const context = React.useMemo(() => ({ pageKey, setOverride }), [pageKey]);
 	const title = override?.pageKey === pageKey ? override.title : pageTitle;

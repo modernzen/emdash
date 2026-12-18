@@ -47,6 +47,7 @@ const TEMPLATES = [
 	"portfolio-cloudflare",
 	"starter",
 	"starter-cloudflare",
+	"bookkeeper-cloudflare",
 ];
 
 const EXCLUDE = new Set([

@@ -439,12 +439,12 @@ msgid "{0, plural, one {field} other {fields}}"
 msgstr "{0, plural, one {alan} other {alan}}"
 
 #. placeholder {0}: stats.mediaCount
-#: packages/admin/src/components/Dashboard.tsx:524
+#: packages/admin/src/components/Dashboard.tsx:528
 msgid "{0, plural, one {Media file} other {Media files}}"
 msgstr "{0, plural, one {Medya dosyası} other {Medya dosyası}}"
 
 #. placeholder {0}: policyRejected - policyRejections.length
-#: packages/admin/src/components/Dashboard.tsx:300
+#: packages/admin/src/components/Dashboard.tsx:304
 msgid "{0, plural, one {One more entry is not shown.} other {# more entries are not shown.}}"
 msgstr ""
 
@@ -469,7 +469,7 @@ msgid "{0, plural, one {Show the # person here} other {Show the # people here}}"
 msgstr ""
 
 #. placeholder {0}: stats.userCount
-#: packages/admin/src/components/Dashboard.tsx:532
+#: packages/admin/src/components/Dashboard.tsx:536
 msgid "{0, plural, one {User} other {Users}}"
 msgstr "{0, plural, one {Kullanıcı} other {Kullanıcı}}"
 
@@ -741,7 +741,7 @@ msgstr "{hidden, plural, one {{date} tarihinde # kayıt daha} other {{date} tari
 msgid "{hidden, plural, one {+# more} other {+# more}}"
 msgstr "{hidden, plural, one {+# daha} other {+# daha}}"
 
-#: packages/admin/src/components/Dashboard.tsx:677
+#: packages/admin/src/components/Dashboard.tsx:681
 msgid "{hiddenCount, plural, one {Show # more collection} other {Show # more collections}}"
 msgstr ""
 
@@ -749,7 +749,7 @@ msgstr ""
 msgid "{hiddenCount, plural, one {Show # more} other {Show # more}}"
 msgstr "{hiddenCount, plural, one {# tane daha göster} other {# tane daha göster}}"
 
-#: packages/admin/src/components/Dashboard.tsx:287
+#: packages/admin/src/components/Dashboard.tsx:291
 msgid "{hiddenRejectionCount, plural, one {Show # more entry} other {Show # more entries}}"
 msgstr ""
 
@@ -973,11 +973,11 @@ msgstr "{origin}, {target} adresine yönlendiriyor. Bunun yerine o adresi girin.
 msgid "{others, plural, one {# other person} other {# other people}}"
 msgstr ""
 
-#: packages/admin/src/components/Dashboard.tsx:221
+#: packages/admin/src/components/Dashboard.tsx:225
 msgid "{overdueCount, plural, one {One scheduled item is overdue and the scheduler heartbeat is stale. Run `npx emdash doctor` and verify the deployed Cron Trigger.} other {# scheduled items are overdue and the scheduler heartbeat is stale. Run `npx emdash doctor` and verify the deployed Cron Trigger.}}"
 msgstr "{overdueCount, plural, one {Zamanlanan bir öğenin yayın zamanı geçti ve zamanlayıcının son çalışma sinyali güncel değil. `npx emdash doctor` komutunu çalıştırın ve dağıtılmış Cron Trigger yapılandırmasını doğrulayın.} other {Zamanlanan # öğenin yayın zamanı geçti ve zamanlayıcının son çalışma sinyali güncel değil. `npx emdash doctor` komutunu çalıştırın ve dağıtılmış Cron Trigger yapılandırmasını doğrulayın.}}"
 
-#: packages/admin/src/components/Dashboard.tsx:216
+#: packages/admin/src/components/Dashboard.tsx:220
 msgid "{overdueCount, plural, one {One scheduled item is overdue, but no scheduler run has completed. Run `npx emdash doctor` and verify the deployed Cron Trigger.} other {# scheduled items are overdue, but no scheduler run has completed. Run `npx emdash doctor` and verify the deployed Cron Trigger.}}"
 msgstr "{overdueCount, plural, one {Zamanlanan bir öğenin yayın zamanı geçti, ancak zamanlayıcının hiçbir çalışması tamamlanmadı. `npx emdash doctor` komutunu çalıştırın ve dağıtılmış Cron Trigger yapılandırmasını doğrulayın.} other {Zamanlanan # öğenin yayın zamanı geçti, ancak zamanlayıcının hiçbir çalışması tamamlanmadı. `npx emdash doctor` komutunu çalıştırın ve dağıtılmış Cron Trigger yapılandırmasını doğrulayın.}}"
 
@@ -1003,7 +1003,7 @@ msgstr "{pluginName} Ayarları"
 msgid "{plural} go live now; draft edits stay unpublished."
 msgstr "{plural} şimdi yayımlanır; taslak düzenlemeler yayımlanmaz."
 
-#: packages/admin/src/components/Dashboard.tsx:235
+#: packages/admin/src/components/Dashboard.tsx:239
 msgid "{policyRejected, plural, one {Open the affected entry, fix the reason shown, and schedule it again. A successful schedule or publish clears this notice.} other {Open the affected entries, fix the reasons shown, and schedule them again. A successful schedule or publish clears each notice.}}"
 msgstr ""
 
@@ -1085,13 +1085,13 @@ msgstr ""
 msgid "{sent, plural, one {Emailed # user} other {Emailed # users}}"
 msgstr "{sent, plural, one {# kullanıcıya e-posta gönderildi} other {# kullanıcıya e-posta gönderildi}}"
 
-#: packages/admin/src/locales/emails.ts:71
+#: packages/admin/src/locales/emails.ts:80
 msgid "{siteName} has moved to {siteHost}"
 msgstr "{siteName}, {siteHost} adresine taşındı"
 
-#: packages/admin/src/locales/emails.ts:72
-msgid "{siteName} is now at {siteHost}. Sign in there from now on."
-msgstr "{siteName} artık {siteHost} adresinde. Bundan sonra o adreste oturum açın."
+#: packages/admin/src/locales/emails.ts:81
+msgid "{siteName} is now at {siteHost}. Sign in there from now on. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/calendar/CalendarToolbar.tsx:107
 msgid "{siteZone} · Your time: {viewerZone}"
@@ -1137,11 +1137,11 @@ msgstr ""
 msgid "{total, plural, one {# item} other {# items}}"
 msgstr "{total, plural, one {# öğe} other {# öğe}}"
 
-#: packages/admin/src/components/Dashboard.tsx:508
+#: packages/admin/src/components/Dashboard.tsx:512
 msgid "{totalDrafts, plural, one {Draft} other {Drafts}}"
 msgstr "{totalDrafts, plural, one {Taslak} other {Taslaklar}}"
 
-#: packages/admin/src/components/Dashboard.tsx:514
+#: packages/admin/src/components/Dashboard.tsx:518
 msgid "{totalScheduled, plural, one {Scheduled} other {Scheduled}}"
 msgstr "{totalScheduled, plural, one {Zamanlandı} other {Zamanlandı}}"
 
@@ -1479,7 +1479,7 @@ msgid "Accept invitation"
 msgstr ""
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:245
-#: packages/admin/src/locales/emails.ts:57
+#: packages/admin/src/locales/emails.ts:60
 msgid "Accept Invite"
 msgstr "Daveti Kabul Et"
 
@@ -1946,12 +1946,12 @@ msgstr "yönetici"
 msgid "Admin"
 msgstr "Yönetici"
 
-#: packages/admin/src/components/Sidebar.tsx:461
+#: packages/admin/src/components/Sidebar.tsx:457
 msgctxt "navigation group"
 msgid "Admin"
 msgstr ""
 
-#: packages/admin/src/components/Sidebar.tsx:742
+#: packages/admin/src/components/Sidebar.tsx:744
 msgid "Admin navigation"
 msgstr "Yönetici gezinmesi"
 
@@ -2501,7 +2501,7 @@ msgstr "Ses"
 msgid "Authentication error: {0}"
 msgstr "Kimlik doğrulama hatası: {0}"
 
-#: packages/admin/src/components/LoginPage.tsx:200
+#: packages/admin/src/components/LoginPage.tsx:203
 msgid "Authentication error: {error}"
 msgstr "Kimlik doğrulama hatası: {error}"
 
@@ -2670,9 +2670,9 @@ msgid "Back to editing."
 msgstr "Düzenlemeye dönüldü."
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:177
-#: packages/admin/src/components/LoginPage.tsx:120
-#: packages/admin/src/components/LoginPage.tsx:157
-#: packages/admin/src/components/LoginPage.tsx:332
+#: packages/admin/src/components/LoginPage.tsx:121
+#: packages/admin/src/components/LoginPage.tsx:158
+#: packages/admin/src/components/LoginPage.tsx:338
 #: packages/admin/src/components/MagicLinkConfirmPage.tsx:92
 #: packages/admin/src/components/SignupPage.tsx:307
 msgid "Back to login"
@@ -2912,7 +2912,7 @@ msgstr "Yazar bilgisi alanları"
 msgid "Byline schema"
 msgstr "Yazar bilgisi şeması"
 
-#: packages/admin/src/components/Sidebar.tsx:584
+#: packages/admin/src/components/Sidebar.tsx:581
 #: packages/admin/src/router.tsx:3634
 msgid "Byline Schema"
 msgstr "Yazar bilgisi şeması"
@@ -2926,7 +2926,7 @@ msgstr "Yazar bilgisi güncellendi"
 #: packages/admin/src/components/ContentSettingsPanel.tsx:1219
 #: packages/admin/src/components/settings/transfer/labels.ts:19
 #: packages/admin/src/components/settings/transfer/labels.ts:79
-#: packages/admin/src/components/Sidebar.tsx:550
+#: packages/admin/src/components/Sidebar.tsx:547
 #: packages/admin/src/lib/editor-sections.ts:34
 #: packages/admin/src/router.tsx:3623
 #: packages/admin/src/routes/bylines.tsx:302
@@ -2945,9 +2945,9 @@ msgstr "C#"
 msgid "C++"
 msgstr "C++"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:142
+#: packages/admin/src/components/AdminCommandPalette.tsx:143
 #: packages/admin/src/components/ContentTypeEditor.tsx:586
-#: packages/admin/src/components/Sidebar.tsx:479
+#: packages/admin/src/components/Sidebar.tsx:476
 #: packages/admin/src/router.tsx:610
 #: packages/admin/src/routes/calendar.tsx:286
 msgid "Calendar"
@@ -3084,7 +3084,7 @@ msgstr "Alt yazılar"
 msgid "Capture is being prepared. Keep editing paused until setup is complete."
 msgstr "İçerik değişikliklerinin takibi hazırlanıyor. Kurulum tamamlanana kadar düzenlemeye yeniden başlamayın."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:205
+#: packages/admin/src/components/AdminCommandPalette.tsx:206
 #: packages/admin/src/components/Widgets.tsx:151
 msgid "Categories"
 msgstr "Kategoriler"
@@ -3301,7 +3301,7 @@ msgstr "Sunucu günlüklerini kontrol edin, ardından başarısız işler için 
 msgid "Check your connection and try again."
 msgstr "Bağlantınızı kontrol edip tekrar deneyin."
 
-#: packages/admin/src/components/LoginPage.tsx:102
+#: packages/admin/src/components/LoginPage.tsx:103
 #: packages/admin/src/components/SignupPage.tsx:151
 #: packages/admin/src/components/SignupPage.tsx:427
 msgid "Check your email"
@@ -3549,11 +3549,11 @@ msgstr "{fieldKey} için saklanan değeri temizle"
 msgid "Cleared {label}"
 msgstr "{label} temizlendi"
 
-#: packages/admin/src/locales/emails.ts:56
+#: packages/admin/src/locales/emails.ts:59
 msgid "Click the button below to create your account:"
 msgstr "Hesabınızı oluşturmak için aşağıdaki düğmeye tıklayın:"
 
-#: packages/admin/src/locales/emails.ts:64
+#: packages/admin/src/locales/emails.ts:70
 msgid "Click the button below to sign in:"
 msgstr "Oturum açmak için aşağıdaki düğmeye tıklayın:"
 
@@ -3561,15 +3561,15 @@ msgstr "Oturum açmak için aşağıdaki düğmeye tıklayın:"
 msgid "Click the link in the email to continue setting up your account."
 msgstr "Hesabınızı kurmaya devam etmek için e-postadaki bağlantıya tıklayın."
 
-#: packages/admin/src/components/LoginPage.tsx:115
+#: packages/admin/src/components/LoginPage.tsx:116
 msgid "Click the link in the email to sign in."
 msgstr "Oturum açmak için e-postadaki bağlantıya tıklayın."
 
-#: packages/admin/src/locales/emails.ts:55
+#: packages/admin/src/locales/emails.ts:58
 msgid "Click this link to create your account:"
 msgstr "Hesabınızı oluşturmak için bu bağlantıya tıklayın:"
 
-#: packages/admin/src/locales/emails.ts:63
+#: packages/admin/src/locales/emails.ts:69
 msgid "Click this link to sign in to {siteName}:"
 msgstr "{siteName} sitesinde oturum açmak için bu bağlantıya tıklayın:"
 
@@ -3830,7 +3830,7 @@ msgstr ""
 #: packages/admin/src/components/editorial/MarginComments.tsx:479
 #: packages/admin/src/components/settings/transfer/labels.ts:34
 #: packages/admin/src/components/settings/transfer/labels.ts:88
-#: packages/admin/src/components/Sidebar.tsx:514
+#: packages/admin/src/components/Sidebar.tsx:511
 #: packages/admin/src/router.tsx:3051
 msgid "Comments"
 msgstr "Yorumlar"
@@ -3961,12 +3961,12 @@ msgstr "Bağladığı türler"
 msgid "content"
 msgstr "içerik"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:402
+#: packages/admin/src/components/AdminCommandPalette.tsx:407
 #: packages/admin/src/components/comments/CommentDetail.tsx:106
 #: packages/admin/src/components/comments/CommentInbox.tsx:359
-#: packages/admin/src/components/Dashboard.tsx:634
+#: packages/admin/src/components/Dashboard.tsx:638
 #: packages/admin/src/components/SectionEditor.tsx:197
-#: packages/admin/src/components/Sidebar.tsx:459
+#: packages/admin/src/components/Sidebar.tsx:455
 #: packages/admin/src/components/Widgets.tsx:986
 #: packages/admin/src/router.tsx:622
 msgid "Content"
@@ -4050,9 +4050,9 @@ msgstr "İçe Aktarılacak İçerik"
 msgid "Content types"
 msgstr "İçerik türleri"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:197
+#: packages/admin/src/components/AdminCommandPalette.tsx:198
 #: packages/admin/src/components/ContentTypeList.tsx:148
-#: packages/admin/src/components/Sidebar.tsx:580
+#: packages/admin/src/components/Sidebar.tsx:577
 #: packages/admin/src/router.tsx:3642
 msgid "Content Types"
 msgstr "İçerik Türleri"
@@ -4106,7 +4106,7 @@ msgid "Continue to import"
 msgstr "İçe aktarmaya devam et"
 
 #. placeholder {0}: activeProviderEntry.label
-#: packages/admin/src/components/LoginPage.tsx:225
+#: packages/admin/src/components/LoginPage.tsx:228
 msgid "Continue with {0}."
 msgstr "{0} ile devam edin."
 
@@ -4216,7 +4216,7 @@ msgstr "Bölüm eklenemedi"
 msgid "Could not load {pluralLower}."
 msgstr "{pluralLower} yüklenemedi."
 
-#: packages/admin/src/components/Dashboard.tsx:396
+#: packages/admin/src/components/Dashboard.tsx:400
 msgid "Could not load dashboard data"
 msgstr "Pano verileri yüklenemedi"
 
@@ -4729,7 +4729,7 @@ msgid "Custom Taxonomies"
 msgstr "Özel Sınıflandırmalar"
 
 #: packages/admin/src/components/ContentEditor.tsx:3497
-#: packages/admin/src/components/Sidebar.tsx:797
+#: packages/admin/src/components/Sidebar.tsx:807
 msgid "Customize sidebar"
 msgstr ""
 
@@ -4743,11 +4743,11 @@ msgstr "Günlük otomatik yedeklemeler"
 msgid "Dark mode variant"
 msgstr "Koyu mod varyantı"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:135
+#: packages/admin/src/components/AdminCommandPalette.tsx:136
 #: packages/admin/src/components/ContentTypeList.tsx:413
-#: packages/admin/src/components/Dashboard.tsx:81
-#: packages/admin/src/components/Shell.tsx:91
-#: packages/admin/src/components/Sidebar.tsx:476
+#: packages/admin/src/components/Dashboard.tsx:85
+#: packages/admin/src/components/Shell.tsx:96
+#: packages/admin/src/components/Sidebar.tsx:473
 #: packages/admin/src/router.tsx:592
 msgid "Dashboard"
 msgstr "Kontrol Paneli"
@@ -5340,7 +5340,7 @@ msgid "Discarding..."
 msgstr "Değişikliklerden vazgeçiliyor..."
 
 #: packages/admin/src/components/CoreUpdateBanner.tsx:76
-#: packages/admin/src/components/Dashboard.tsx:279
+#: packages/admin/src/components/Dashboard.tsx:283
 #: packages/admin/src/components/editor/ImageUploadExtension.ts:117
 #: packages/admin/src/components/editorial/MarginComments.tsx:543
 #: packages/admin/src/components/settings/ApiTokenSettings.tsx:282
@@ -5352,7 +5352,7 @@ msgstr "Kapat"
 msgid "Dismiss completed {0}"
 msgstr "Tamamlanan {0} yüklemesini kapat"
 
-#: packages/admin/src/components/Dashboard.tsx:380
+#: packages/admin/src/components/Dashboard.tsx:384
 msgid "Dismiss import suggestion"
 msgstr "İçe aktarma önerisini kapat"
 
@@ -5444,7 +5444,7 @@ msgstr "Alan adı kaldırıldı"
 msgid "Domain updated"
 msgstr "Alan adı güncellendi"
 
-#: packages/admin/src/components/LoginPage.tsx:347
+#: packages/admin/src/components/LoginPage.tsx:353
 msgid "Don't have an account? <0>Sign up</0>"
 msgstr "Hesabınız yok mu? <0>Kaydolun</0>"
 
@@ -5552,7 +5552,7 @@ msgid "draft, published, or archived"
 msgstr "taslak, yayınlanmış veya arşivlenmiş"
 
 #: packages/admin/src/components/ContentTypeEditor.tsx:93
-#: packages/admin/src/components/Dashboard.tsx:666
+#: packages/admin/src/components/Dashboard.tsx:670
 msgid "Drafts"
 msgstr "Taslaklar"
 
@@ -5692,7 +5692,7 @@ msgstr "Kaydedilen en eski sürüm"
 #: packages/admin/src/components/Redirects.tsx:530
 #: packages/admin/src/components/RelationList.tsx:230
 #: packages/admin/src/components/Sections.tsx:513
-#: packages/admin/src/components/Shell.tsx:132
+#: packages/admin/src/components/Shell.tsx:137
 #: packages/admin/src/components/TaxonomyManager.tsx:403
 #: packages/admin/src/components/TranslationsPanel.tsx:95
 #: packages/admin/src/routes/byline-schema.tsx:427
@@ -5975,7 +5975,7 @@ msgstr "em1.…"
 msgid "Email"
 msgstr "E-posta"
 
-#: packages/admin/src/components/LoginPage.tsx:130
+#: packages/admin/src/components/LoginPage.tsx:131
 #: packages/admin/src/components/SignupPage.tsx:87
 #: packages/admin/src/components/users/InviteUserModal.tsx:183
 msgid "Email address"
@@ -6881,7 +6881,7 @@ msgstr "Kullanıcı devre dışı bırakılamadı"
 msgid "Failed to discard draft"
 msgstr "Taslak değişikliklerinden vazgeçilemedi"
 
-#: packages/admin/src/components/Dashboard.tsx:309
+#: packages/admin/src/components/Dashboard.tsx:313
 #: packages/admin/src/lib/api/dashboard.ts:76
 msgid "Failed to dismiss scheduled publication rejection"
 msgstr "Zamanlanmış yayın engeli bildirimi kapatılamadı"
@@ -6939,7 +6939,7 @@ msgstr "İzin verilen alan adları alınamadı"
 msgid "Failed to fetch API tokens"
 msgstr "API belirteçleri alınamadı"
 
-#: packages/admin/src/lib/api/client.ts:410
+#: packages/admin/src/lib/api/client.ts:404
 msgid "Failed to fetch auth mode"
 msgstr "Kimlik doğrulama modu getirilemedi"
 
@@ -7013,7 +7013,7 @@ msgstr "Kayıt terimleri getirilemedi"
 msgid "Failed to fetch fields"
 msgstr "Alanlar alınamadı"
 
-#: packages/admin/src/lib/api/client.ts:393
+#: packages/admin/src/lib/api/client.ts:387
 msgid "Failed to fetch manifest"
 msgstr "Manifest getirilemedi"
 
@@ -7510,8 +7510,8 @@ msgstr ""
 msgid "Failed to schedule content"
 msgstr "İçerik zamanlanamadı"
 
-#: packages/admin/src/components/LoginPage.tsx:71
-#: packages/admin/src/components/LoginPage.tsx:76
+#: packages/admin/src/components/LoginPage.tsx:72
+#: packages/admin/src/components/LoginPage.tsx:77
 msgid "Failed to send magic link"
 msgstr "Sihirli bağlantı gönderilemedi"
 
@@ -8061,7 +8061,7 @@ msgstr "Genel Ayarlar"
 msgid "Genres"
 msgstr "Türler"
 
-#: packages/admin/src/components/WelcomeModal.tsx:150
+#: packages/admin/src/components/WelcomeModal.tsx:144
 msgid "Get Started"
 msgstr "Başlayın"
 
@@ -8106,7 +8106,7 @@ msgstr ""
 msgid "Go to Dashboard"
 msgstr "Kontrol Paneline Git"
 
-#: packages/admin/src/locales/emails.ts:74
+#: packages/admin/src/locales/emails.ts:86
 msgid "Go to sign-in"
 msgstr "Oturum açma sayfasına git"
 
@@ -8259,8 +8259,8 @@ msgstr "kahraman, afiş, cta"
 msgid "Hidden from search engines"
 msgstr ""
 
-#: packages/admin/src/components/Header.tsx:70
-#: packages/admin/src/components/Header.tsx:74
+#: packages/admin/src/components/Header.tsx:82
+#: packages/admin/src/components/Header.tsx:86
 msgid "Hidden from search engines until you go live"
 msgstr ""
 
@@ -8300,7 +8300,7 @@ msgstr "Belirteci gizle"
 msgid "visualEditing.hideToolbar"
 msgstr "Araç çubuğunu gizle"
 
-#: packages/admin/src/components/Shell.tsx:132
+#: packages/admin/src/components/Shell.tsx:137
 msgid "Hide toolbar"
 msgstr "Araç çubuğunu gizle"
 
@@ -8441,7 +8441,7 @@ msgstr "Resim denetimi nedeniyle simge bulanıklaştı"
 msgid "ID"
 msgstr "İD"
 
-#: packages/admin/src/components/LoginPage.tsx:104
+#: packages/admin/src/components/LoginPage.tsx:105
 msgid "If an account exists for <0>{email}</0>, we've sent a sign-in link."
 msgstr "<0>{email}</0> için bir hesap mevcutsa, bir oturum açma bağlantısı gönderdik."
 
@@ -8449,9 +8449,9 @@ msgstr "<0>{email}</0> için bir hesap mevcutsa, bir oturum açma bağlantısı 
 msgid "If the site can't be reached from the internet yet, for example on localhost or behind a login, you can use the address without the check."
 msgstr "Siteye henüz internetten erişilemiyorsa (örneğin site localhost üzerindeyse veya oturum açmayı gerektiriyorsa) bu adresi kontrol etmeden kullanabilirsiniz."
 
-#: packages/admin/src/locales/emails.ts:67
-msgid "If you didn't request this, you can safely ignore this email."
-msgstr "Bunu siz istemediyseniz bu e-postayı güvenle yok sayabilirsiniz."
+#: packages/admin/src/locales/emails.ts:73
+msgid "If you didn't request this, you can safely ignore this email. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/editor/BlockMenu.tsx:51
 #: packages/admin/src/components/PortableTextEditor.tsx:633
@@ -8559,9 +8559,9 @@ msgstr ""
 msgid "Implicit TLS (port 465)"
 msgstr ""
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:239
+#: packages/admin/src/components/AdminCommandPalette.tsx:240
 #: packages/admin/src/components/settings/transfer/ImportSection.tsx:210
-#: packages/admin/src/components/Sidebar.tsx:606
+#: packages/admin/src/components/Sidebar.tsx:607
 #: packages/admin/src/components/WordPressImport.tsx:793
 msgid "Import"
 msgstr "İçe aktar"
@@ -8571,7 +8571,7 @@ msgstr "İçe aktar"
 msgid "Import {0}"
 msgstr "{0}'i içe aktar"
 
-#: packages/admin/src/components/Dashboard.tsx:372
+#: packages/admin/src/components/Dashboard.tsx:376
 msgid "Import a site package"
 msgstr "Site paketi içe aktar"
 
@@ -9163,7 +9163,7 @@ msgid "Landscape"
 msgstr "Yatay"
 
 #: packages/admin/src/components/editor/CodeBlockNode.tsx:286
-#: packages/admin/src/components/LoginPage.tsx:360
+#: packages/admin/src/components/LoginPage.tsx:370
 #: packages/admin/src/components/Settings.tsx:155
 #: packages/admin/src/components/Settings.tsx:169
 msgid "Language"
@@ -9643,7 +9643,7 @@ msgstr "Bu alanda kayıtlı değerler olduğundan kilitlendi. Bunu değiştirmek
 msgid "Log in"
 msgstr ""
 
-#: packages/admin/src/components/Header.tsx:136
+#: packages/admin/src/components/Header.tsx:148
 msgid "Log out"
 msgstr "Oturumu kapat"
 
@@ -9683,7 +9683,7 @@ msgstr "Ana kitaplık"
 msgid "Main Sidebar"
 msgstr "Ana Kenar Çubuğu"
 
-#: packages/admin/src/components/Sidebar.tsx:460
+#: packages/admin/src/components/Sidebar.tsx:456
 msgid "Manage"
 msgstr "Yönetim"
 
@@ -9821,7 +9821,7 @@ msgstr "MDX"
 #: packages/admin/src/components/Settings.tsx:75
 #: packages/admin/src/components/settings/transfer/labels.ts:17
 #: packages/admin/src/components/settings/transfer/labels.ts:84
-#: packages/admin/src/components/Sidebar.tsx:501
+#: packages/admin/src/components/Sidebar.tsx:498
 #: packages/admin/src/components/WordPressImport.tsx:807
 #: packages/admin/src/components/WordPressImport.tsx:1214
 #: packages/admin/src/components/WordPressImport.tsx:1407
@@ -9865,7 +9865,7 @@ msgstr "Bu klasördeki medya Ana kitaplığa geri dönecek. Hiçbir dosya silinm
 msgid "visualEditing.mediaLibrary"
 msgstr "Medya kitaplığı"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:166
+#: packages/admin/src/components/AdminCommandPalette.tsx:167
 #: packages/admin/src/components/MediaLibrary.tsx:780
 msgid "Media Library"
 msgstr "Medya Kitaplığı"
@@ -9979,10 +9979,10 @@ msgstr "Menü sırası güncellendi."
 msgid "Menu renamed"
 msgstr "Menü yeniden adlandırıldı"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:173
+#: packages/admin/src/components/AdminCommandPalette.tsx:174
 #: packages/admin/src/components/MenuList.tsx:159
 #: packages/admin/src/components/settings/transfer/labels.ts:28
-#: packages/admin/src/components/Sidebar.tsx:522
+#: packages/admin/src/components/Sidebar.tsx:519
 #: packages/admin/src/components/WordPressImport.tsx:1218
 #: packages/admin/src/router.tsx:3530
 msgid "Menus"
@@ -10083,7 +10083,7 @@ msgstr "Aylık"
 msgid "Monthly/yearly archives"
 msgstr "Aylık/yıllık arşivler"
 
-#: packages/admin/src/components/Dashboard.tsx:442
+#: packages/admin/src/components/Dashboard.tsx:446
 msgid "More"
 msgstr ""
 
@@ -10315,7 +10315,7 @@ msgstr "{label}, {1} görsel arasında {0}. konuma taşınıyor."
 msgid "Moving {label} was cancelled."
 msgstr "{label} için taşıma işlemi iptal edildi."
 
-#: packages/admin/src/components/Dashboard.tsx:362
+#: packages/admin/src/components/Dashboard.tsx:366
 msgid "Moving from another EmDash site?"
 msgstr "Başka bir EmDash sitesinden mi taşınıyorsunuz?"
 
@@ -10369,7 +10369,7 @@ msgstr "Bölümünüze ad verin, ardından içeriğini düzenleyicide ekleyin."
 msgid "Navigate"
 msgstr "Gezin"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:364
+#: packages/admin/src/components/AdminCommandPalette.tsx:369
 #: packages/admin/src/components/ContentTypeEditor.tsx:580
 #: packages/admin/src/components/settings/SidebarsSettings.tsx:109
 msgid "Navigation"
@@ -10377,6 +10377,10 @@ msgstr "Gezinme"
 
 #: packages/admin/src/components/settings/SidebarsSettings.tsx:64
 msgid "Navigation reset"
+msgstr ""
+
+#: packages/admin/src/components/SupportLink.tsx:17
+msgid "Need help? Contact {supportLabel}"
 msgstr ""
 
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:458
@@ -10443,7 +10447,7 @@ msgstr "Yeni İçerik Türü"
 msgid "New domain"
 msgstr "Yeni alan adı"
 
-#: packages/admin/src/components/Dashboard.tsx:450
+#: packages/admin/src/components/Dashboard.tsx:454
 msgid "New entry"
 msgstr ""
 
@@ -10482,7 +10486,7 @@ msgstr "Yeniden kullanılabilir yeni profil"
 msgid "New section"
 msgstr "Yeni bölüm"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:503
+#: packages/admin/src/components/AdminCommandPalette.tsx:508
 msgid "new tab"
 msgstr "yeni sekme"
 
@@ -10628,7 +10632,7 @@ msgstr "Henüz yazar bilgisi yok"
 msgid "No changes"
 msgstr "Değişiklik yok"
 
-#: packages/admin/src/components/Dashboard.tsx:639
+#: packages/admin/src/components/Dashboard.tsx:643
 msgid "No collections configured"
 msgstr "Yapılandırılmış koleksiyon yok"
 
@@ -10692,7 +10696,7 @@ msgstr "Hiçbir e-posta sağlayıcısı yapılandırılmadı. Bu bağlantıyı m
 msgid "No EmDash users found"
 msgstr "EmDash kullanıcısı bulunamadı"
 
-#: packages/admin/src/components/Dashboard.tsx:658
+#: packages/admin/src/components/Dashboard.tsx:662
 msgid "No entries"
 msgstr ""
 
@@ -10893,7 +10897,7 @@ msgstr "\"{debouncedQuery}\" ile eşleşen eklenti yok."
 msgid "No public URL available"
 msgstr "Herkese açık URL yok"
 
-#: packages/admin/src/components/Dashboard.tsx:733
+#: packages/admin/src/components/Dashboard.tsx:737
 msgid "No recent activity"
 msgstr "Yakın zamanda etkinlik yok"
 
@@ -10932,7 +10936,7 @@ msgstr "\"{activeSearch}\" için sonuç yok"
 msgid "No results for \"{debouncedQuery}\". Try a different search term."
 msgstr "\"{debouncedQuery}\" için sonuç bulunamadı. Farklı bir arama terimi deneyin."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:489
+#: packages/admin/src/components/AdminCommandPalette.tsx:494
 #: packages/admin/src/components/Settings.tsx:179
 msgid "No results found"
 msgstr "Sonuç bulunamadı"
@@ -11222,7 +11226,7 @@ msgstr "Kurulumu aç"
 msgid "Open the dashboard"
 msgstr "Yönetim panelini aç"
 
-#: packages/admin/src/locales/emails.ts:73
+#: packages/admin/src/locales/emails.ts:85
 msgid "Open the sign-in page at the new address:"
 msgstr "Yeni adresteki oturum açma sayfasını açın:"
 
@@ -11289,7 +11293,7 @@ msgid "or connect by URL"
 msgstr "veya URL ile bağlanın"
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:102
-#: packages/admin/src/components/LoginPage.tsx:282
+#: packages/admin/src/components/LoginPage.tsx:288
 #: packages/admin/src/components/SetupWizard.tsx:370
 msgid "Or continue with"
 msgstr "Veya şununla devam edin"
@@ -11366,7 +11370,7 @@ msgstr "Gecikmiş · {lateness}"
 msgid "Overrides the page title in search engine results"
 msgstr "Arama motoru sonuçlarındaki sayfa başlığını geçersiz kılar"
 
-#: packages/admin/src/components/Dashboard.tsx:541
+#: packages/admin/src/components/Dashboard.tsx:545
 msgid "Overview"
 msgstr ""
 
@@ -11486,7 +11490,7 @@ msgstr "Geçiş anahtarları ({0})"
 msgid "Passkeys are a secure, passwordless way to sign in to your account. You can register multiple passkeys for different devices."
 msgstr "Geçiş anahtarları, hesabınızda oturum açmanın güvenli ve parolasız bir yoludur. Farklı cihazlar için birden fazla geçiş anahtarı kaydedebilirsiniz."
 
-#: packages/admin/src/locales/emails.ts:75
+#: packages/admin/src/locales/emails.ts:87
 msgid "Passkeys from the old address don't work there. Sign in with an email link, then add a passkey in Security settings."
 msgstr "Eski adreste oluşturulan geçiş anahtarları burada çalışmaz. E-posta bağlantısıyla oturum açın, ardından Güvenlik ayarlarından geçiş anahtarı ekleyin."
 
@@ -11697,7 +11701,7 @@ msgstr ""
 msgid "Plugin \"{pluginId}\" not found"
 msgstr "\"{pluginId}\" eklentisi bulunamadı"
 
-#: packages/admin/src/lib/api/client.ts:93
+#: packages/admin/src/lib/api/client.ts:94
 msgid "Plugin {pluginId} rejected the save: {reason}"
 msgstr "{pluginId} eklentisi kaydetme işlemini reddetti: {reason}"
 
@@ -11748,6 +11752,10 @@ msgstr "Eklenti hatası ({0})"
 #: packages/admin/src/lib/api/marketplace.ts:120
 msgid "Plugin installation requires explicit consent"
 msgstr "Eklenti yüklemek için açık onay gerekir"
+
+#: packages/admin/src/components/Shell.tsx:217
+msgid "Plugin installs and the developer registry are turned off for this site."
+msgstr ""
 
 #: packages/admin/src/router.tsx:3444
 msgid "Plugin Marketplace"
@@ -11836,11 +11844,11 @@ msgstr "Eklenti güncellendi"
 msgid "Plugin widget error"
 msgstr "Eklenti widget'ı hatası"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:231
+#: packages/admin/src/components/AdminCommandPalette.tsx:232
 #: packages/admin/src/components/PluginManager.tsx:186
 #: packages/admin/src/components/PluginManager.tsx:195
 #: packages/admin/src/components/PluginManager.tsx:205
-#: packages/admin/src/components/Sidebar.tsx:462
+#: packages/admin/src/components/Sidebar.tsx:458
 #: packages/admin/src/components/Sidebar.tsx:588
 #: packages/admin/src/router.tsx:3386
 msgid "Plugins"
@@ -12092,7 +12100,7 @@ msgstr "Yayınlandı"
 #: packages/admin/src/components/ContentList.tsx:1086
 #: packages/admin/src/components/ContentStatusBadge.tsx:59
 #: packages/admin/src/components/ContentTypeEditor.tsx:666
-#: packages/admin/src/components/Dashboard.tsx:664
+#: packages/admin/src/components/Dashboard.tsx:668
 #: packages/admin/src/components/revisions/RevisionList.tsx:268
 #: packages/admin/src/components/revisions/RevisionViewBar.tsx:164
 #: packages/admin/src/router.tsx:1992
@@ -12284,7 +12292,7 @@ msgstr "Arama ve önbellekler yeniden oluşturuluyor"
 msgid "Receipt digest"
 msgstr "Doğrulama kaydının karma değeri"
 
-#: packages/admin/src/components/Dashboard.tsx:728
+#: packages/admin/src/components/Dashboard.tsx:732
 msgid "Recent Activity"
 msgstr "Son Etkinlik"
 
@@ -12338,7 +12346,7 @@ msgstr "Giriş yapmaya yönlendiriliyorsunuz..."
 #: packages/admin/src/components/Redirects.tsx:747
 #: packages/admin/src/components/settings/transfer/labels.ts:33
 #: packages/admin/src/components/settings/transfer/labels.ts:90
-#: packages/admin/src/components/Sidebar.tsx:529
+#: packages/admin/src/components/Sidebar.tsx:526
 #: packages/admin/src/router.tsx:3572
 msgid "Redirects"
 msgstr "Yönlendirmeler"
@@ -12382,7 +12390,7 @@ msgstr "Durumu yenile"
 msgid "Refresh status before continuing."
 msgstr "Devam etmeden önce durumu yenileyin."
 
-#: packages/admin/src/components/Dashboard.tsx:397
+#: packages/admin/src/components/Dashboard.tsx:401
 msgid "Refresh the page or try again."
 msgstr "Sayfayı yenileyin veya yeniden deneyin."
 
@@ -12409,7 +12417,7 @@ msgstr "Kayıt iptal edildi veya zaman aşımına uğradı. Lütfen tekrar deney
 
 #: packages/admin/src/components/PluginManager.tsx:223
 #: packages/admin/src/components/PluginManager.tsx:477
-#: packages/admin/src/components/Sidebar.tsx:597
+#: packages/admin/src/components/Sidebar.tsx:598
 #: packages/admin/src/router.tsx:3401
 msgid "Registry"
 msgstr "Eklenti kataloğu"
@@ -12867,7 +12875,7 @@ msgstr "Depo"
 msgid "Request a new link"
 msgstr "Yeni bir bağlantı isteyin"
 
-#: packages/admin/src/lib/api/client.ts:381
+#: packages/admin/src/lib/api/client.ts:375
 msgid "Request failed"
 msgstr "İstek başarısız oldu"
 
@@ -13495,7 +13503,7 @@ msgstr "Zamanlandı"
 msgid "Scheduled changes"
 msgstr "Zamanlanmış değişiklikler"
 
-#: packages/admin/src/components/Dashboard.tsx:234
+#: packages/admin/src/components/Dashboard.tsx:238
 msgid "Scheduled content was not published"
 msgstr ""
 
@@ -13513,7 +13521,7 @@ msgstr "Zamanlanan yayın: {0}"
 msgid "Scheduled publication"
 msgstr "Zamanlanmış yayın"
 
-#: packages/admin/src/components/Dashboard.tsx:317
+#: packages/admin/src/components/Dashboard.tsx:321
 msgid "Scheduled publishing needs attention"
 msgstr "Zamanlanmış yayınlarla ilgilenmeniz gerekiyor"
 
@@ -13704,7 +13712,7 @@ msgstr ""
 msgid "Search or type a URL"
 msgstr "Ara veya URL yaz"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:462
+#: packages/admin/src/components/AdminCommandPalette.tsx:467
 msgid "Search pages and content..."
 msgstr "Sayfalarda ve içerikte arama yapın..."
 
@@ -13806,11 +13814,11 @@ msgstr "Bölüm Bulunamadı"
 msgid "Section title"
 msgstr "Bölüm başlığı"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:189
+#: packages/admin/src/components/AdminCommandPalette.tsx:190
 #: packages/admin/src/components/Sections.tsx:218
 #: packages/admin/src/components/settings/transfer/labels.ts:32
 #: packages/admin/src/components/settings/transfer/labels.ts:93
-#: packages/admin/src/components/Sidebar.tsx:543
+#: packages/admin/src/components/Sidebar.tsx:540
 #: packages/admin/src/router.tsx:3579
 msgid "Sections"
 msgstr "Bölümler"
@@ -13864,8 +13872,8 @@ msgstr "Güvenlik kişileri"
 msgid "Security error. Make sure you're on a secure connection."
 msgstr "Güvenlik hatası. Güvenli bir bağlantıda olduğunuzdan emin olun."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:263
-#: packages/admin/src/components/Header.tsx:120
+#: packages/admin/src/components/AdminCommandPalette.tsx:264
+#: packages/admin/src/components/Header.tsx:132
 #: packages/admin/src/components/Settings.tsx:86
 #: packages/admin/src/components/settings/SecuritySettings.tsx:93
 #: packages/admin/src/components/settings/SecuritySettings.tsx:115
@@ -14107,7 +14115,7 @@ msgstr "E-postaları gönder"
 msgid "Send Invite"
 msgstr "Davet Gönder"
 
-#: packages/admin/src/components/LoginPage.tsx:153
+#: packages/admin/src/components/LoginPage.tsx:154
 msgid "Send magic link"
 msgstr "Sihirli bağlantı gönder"
 
@@ -14135,7 +14143,7 @@ msgstr ""
 msgid "Sender name (optional)"
 msgstr ""
 
-#: packages/admin/src/components/LoginPage.tsx:153
+#: packages/admin/src/components/LoginPage.tsx:154
 #: packages/admin/src/components/settings/EmailSettings.tsx:410
 #: packages/admin/src/components/settings/GeneralSettings.tsx:662
 #: packages/admin/src/components/SignupPage.tsx:109
@@ -14235,13 +14243,13 @@ msgstr "Kuruluyor"
 msgid "Setting up..."
 msgstr "Kurulum..."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:247
+#: packages/admin/src/components/AdminCommandPalette.tsx:248
 #: packages/admin/src/components/ContentEditor.tsx:3394
 #: packages/admin/src/components/ContentTypeEditor.tsx:485
-#: packages/admin/src/components/Header.tsx:128
+#: packages/admin/src/components/Header.tsx:140
 #: packages/admin/src/components/PluginManager.tsx:560
 #: packages/admin/src/components/Settings.tsx:47
-#: packages/admin/src/components/Sidebar.tsx:611
+#: packages/admin/src/components/Sidebar.tsx:612
 #: packages/admin/src/components/WordPressImport.tsx:1878
 #: packages/admin/src/router.tsx:3221
 msgid "Settings"
@@ -14379,8 +14387,9 @@ msgstr "Yeni kayıt oluşturmak için bir düğme gösterir"
 msgid "Sidebars"
 msgstr ""
 
+#: packages/admin/src/components/LoginPage.tsx:256
 #: packages/admin/src/components/SignupPage.tsx:466
-#: packages/admin/src/locales/emails.ts:65
+#: packages/admin/src/locales/emails.ts:71
 #: packages/auth-atproto/src/admin.tsx:112
 #: packages/auth-atproto/src/admin.tsx:201
 msgid "Sign in"
@@ -14395,32 +14404,28 @@ msgstr "Oturum aç"
 msgid "Sign in instead"
 msgstr "Bunun yerine oturum açın"
 
-#: packages/admin/src/locales/emails.ts:62
+#: packages/admin/src/locales/emails.ts:68
 msgid "Sign in to {siteName}"
 msgstr "{siteName} sitesinde oturum açın"
 
-#: packages/admin/src/components/LoginPage.tsx:253
-msgid "Sign in to your site"
-msgstr "Sitenizde oturum açın"
-
 #. placeholder {0}: activeProviderEntry.label ?? activeProvider
 #. placeholder {0}: provider.label
-#: packages/admin/src/components/LoginPage.tsx:252
+#: packages/admin/src/components/LoginPage.tsx:255
 #: packages/admin/src/components/SetupWizard.tsx:328
 msgid "Sign in with {0}"
 msgstr "{0} ile oturum açın"
 
-#: packages/admin/src/components/LoginPage.tsx:250
+#: packages/admin/src/components/LoginPage.tsx:253
 #: packages/admin/src/components/MagicLinkConfirmPage.tsx:63
 msgid "Sign in with email"
 msgstr "E-postayla oturum açın"
 
-#: packages/admin/src/components/LoginPage.tsx:311
+#: packages/admin/src/components/LoginPage.tsx:317
 msgid "Sign in with email link"
 msgstr "E-posta bağlantısıyla oturum açın"
 
 #: packages/admin/src/components/auth/PasskeyLogin.tsx:134
-#: packages/admin/src/components/LoginPage.tsx:273
+#: packages/admin/src/components/LoginPage.tsx:279
 msgid "Sign in with Passkey"
 msgstr "Geçiş Anahtarı ile oturum açın"
 
@@ -14534,7 +14539,7 @@ msgstr "Site başlığı ve sloganı"
 msgid "Site title is required"
 msgstr "Site başlığı gerekli"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:255
+#: packages/admin/src/components/AdminCommandPalette.tsx:256
 msgid "Site Transfer"
 msgstr "Site Aktarımı"
 
@@ -14806,7 +14811,7 @@ msgstr "Kare (1:1)"
 msgid "Stable identifier for your site, such as primary or footer."
 msgstr "Siteniz için primary veya footer gibi sabit bir tanımlayıcı."
 
-#: packages/admin/src/components/Header.tsx:52
+#: packages/admin/src/components/Header.tsx:55
 #: packages/admin/src/components/settings/GeneralSettings.tsx:114
 msgid "Staging"
 msgstr ""
@@ -14887,7 +14892,7 @@ msgstr "Durum"
 msgid "Status code"
 msgstr "Durum kodu"
 
-#: packages/admin/src/components/Dashboard.tsx:800
+#: packages/admin/src/components/Dashboard.tsx:804
 msgid "Status: {status}"
 msgstr "Durum: {status}"
 
@@ -15038,7 +15043,7 @@ msgstr "Tablolar listelerin veya alıntıların içine yapıştırılamaz. Tablo
 msgid "Tagline"
 msgstr "Slogan"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:214
+#: packages/admin/src/components/AdminCommandPalette.tsx:215
 #: packages/admin/src/components/Widgets.tsx:159
 msgid "Tags"
 msgstr "Etiketler"
@@ -15381,7 +15386,7 @@ msgstr "Son dışa aktarma başarısız oldu"
 msgid "The latest media request failed. Showing the previous page."
 msgstr "Son medya isteği başarısız oldu. Önceki sayfa gösteriliyor."
 
-#: packages/admin/src/components/LoginPage.tsx:116
+#: packages/admin/src/components/LoginPage.tsx:117
 #: packages/admin/src/components/SignupPage.tsx:159
 msgid "The link will expire in 15 minutes."
 msgstr "Bağlantının süresi 15 dakika içinde dolacaktır."
@@ -15942,7 +15947,7 @@ msgstr ""
 msgid "This link can't be used. Enter a web address, such as https://example.com."
 msgstr "Bu bağlantı kullanılamıyor. https://example.com gibi bir web adresi girin."
 
-#: packages/admin/src/locales/emails.ts:66
+#: packages/admin/src/locales/emails.ts:72
 msgid "This link expires in 15 minutes."
 msgstr "Bu bağlantının süresi 15 dakika içinde dolacaktır."
 
@@ -15950,9 +15955,9 @@ msgstr "Bu bağlantının süresi 15 dakika içinde dolacaktır."
 msgid "This link expires in 7 days and can only be used once."
 msgstr "Bu bağlantının süresi 7 gün içinde dolar ve yalnızca bir kez kullanılabilir."
 
-#: packages/admin/src/locales/emails.ts:58
-msgid "This link expires in 7 days."
-msgstr "Bu bağlantının süresi 7 gün içinde dolacaktır."
+#: packages/admin/src/locales/emails.ts:61
+msgid "This link expires in 7 days. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/WordPressImport.tsx:987
 msgid "This may take a while for large exports."
@@ -15982,6 +15987,10 @@ msgstr "Bu paket, bu EmDash sürümünün desteklemediği özellikler gerektiriy
 #: packages/admin/src/components/settings/transfer/labels.ts:189
 msgid "This package was made by a newer or different version of EmDash."
 msgstr "Bu paket, daha yeni veya farklı bir EmDash sürümüyle oluşturulmuş."
+
+#: packages/admin/src/components/Shell.tsx:215
+msgid "This page is hidden"
+msgstr ""
 
 #: packages/admin/src/components/auth/PasskeyRegistration.tsx:429
 msgid "This passkey is already registered on this device."
@@ -16106,7 +16115,7 @@ msgstr "Bu siteye içe aktarma yapılamaz"
 msgid "This site has no content yet, so it can receive an import. Choose a .emdash package file. It is checked in your browser and uploaded in parts; nothing on this site changes until you review and confirm the import."
 msgstr "Bu sitede henüz içerik yok, bu nedenle siteye içe aktarma yapılabilir. Bir .emdash paket dosyası seçin. Dosya tarayıcınızda kontrol edilir ve parçalar halinde yüklenir; siz içe aktarmayı inceleyip onaylayana kadar bu sitede hiçbir şey değişmez."
 
-#: packages/admin/src/components/Dashboard.tsx:363
+#: packages/admin/src/components/Dashboard.tsx:367
 msgid "This site has no content yet, so you can import a .emdash package exported from another EmDash site."
 msgstr "Bu sitede henüz içerik yok. Bu nedenle başka bir EmDash sitesinden dışa aktarılan bir .emdash paketini içe aktarabilirsiniz."
 
@@ -16227,7 +16236,7 @@ msgstr "Başlık (İpucu)"
 msgid "Title Separator"
 msgstr "Başlık Ayırıcı"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:507
+#: packages/admin/src/components/AdminCommandPalette.tsx:512
 msgid "to close"
 msgstr "kapatmak için"
 
@@ -16239,7 +16248,7 @@ msgstr "Bir siteyi başka bir EmDash kurulumuna taşımak için <0>Aktarım</0> 
 msgid "To pick up an item, press Space or Enter. Use the up and down arrow keys to move it, then press Space or Enter to drop it, or Escape to cancel. Alt with the up or down arrow moves it one place right away."
 msgstr ""
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:497
+#: packages/admin/src/components/AdminCommandPalette.tsx:502
 msgid "to select"
 msgstr "seçmek için"
 
@@ -16715,7 +16724,7 @@ msgid "Until {0}"
 msgstr "{0} tarihine kadar"
 
 #: packages/admin/src/components/BlockListField.tsx:401
-#: packages/admin/src/components/Dashboard.tsx:742
+#: packages/admin/src/components/Dashboard.tsx:746
 #: packages/admin/src/components/MediaUsedIn.tsx:320
 msgid "Untitled"
 msgstr "İsimsiz"
@@ -16887,7 +16896,7 @@ msgstr ""
 msgid "Upload images, videos, and documents to keep reusable assets in one place."
 msgstr "Yeniden kullanılabilir varlıkları tek bir yerde tutmak için görsel, video ve belge yükleyin."
 
-#: packages/admin/src/components/Dashboard.tsx:479
+#: packages/admin/src/components/Dashboard.tsx:483
 msgid "Upload Media"
 msgstr "Medya Yükle"
 
@@ -17089,7 +17098,7 @@ msgstr "URL'yi kullan"
 msgid "Use your device's biometric authentication, security key, or PIN to sign in."
 msgstr "Oturum açmak için cihazınızın biyometrik kimlik doğrulamasını, güvenlik anahtarını veya PIN'ini kullanın."
 
-#: packages/admin/src/components/LoginPage.tsx:227
+#: packages/admin/src/components/LoginPage.tsx:230
 msgid "Use your registered passkey to sign in securely."
 msgstr "Güvenli oturum açmak için kayıtlı geçiş anahtarınızı kullanın."
 
@@ -17124,8 +17133,8 @@ msgid "Used to identify this section. Lowercase letters, numbers, and hyphens on
 msgstr "Bu bölümü tanımlamak için kullanılır. Yalnızca küçük harfler, sayılar ve kısa çizgiler."
 
 #: packages/admin/src/components/DeviceAuthorizePage.tsx:331
-#: packages/admin/src/components/Header.tsx:47
-#: packages/admin/src/components/Header.tsx:108
+#: packages/admin/src/components/Header.tsx:50
+#: packages/admin/src/components/Header.tsx:120
 #: packages/admin/src/components/users/UserList.tsx:97
 msgid "User"
 msgstr "Kullanıcı"
@@ -17160,8 +17169,8 @@ msgstr ""
 msgid "Username"
 msgstr ""
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:223
-#: packages/admin/src/components/Sidebar.tsx:585
+#: packages/admin/src/components/AdminCommandPalette.tsx:224
+#: packages/admin/src/components/Sidebar.tsx:582
 #: packages/admin/src/components/users/UserList.tsx:64
 #: packages/admin/src/router.tsx:3601
 msgid "Users"
@@ -17304,8 +17313,8 @@ msgstr ""
 msgid "View setup"
 msgstr "Kurulumu görüntüle"
 
-#: packages/admin/src/components/Header.tsx:83
-#: packages/admin/src/components/Header.tsx:86
+#: packages/admin/src/components/Header.tsx:95
+#: packages/admin/src/components/Header.tsx:98
 msgid "View Site"
 msgstr "Siteyi Görüntüle"
 
@@ -17401,7 +17410,7 @@ msgstr "{0}'te bir WordPress sitesine bağlanamadık. Bu, sitenin WordPress olma
 msgid "We'll check what import options are available for your site."
 msgstr "Siteniz için hangi içe aktarma seçeneklerinin mevcut olduğunu kontrol edeceğiz."
 
-#: packages/admin/src/components/LoginPage.tsx:220
+#: packages/admin/src/components/LoginPage.tsx:223
 msgid "We'll send you a link to sign in without a password."
 msgstr "Şifre olmadan oturum açabilmeniz için size bir bağlantı göndereceğiz."
 
@@ -17428,21 +17437,13 @@ msgstr "Web sitesi"
 msgid "Website URL"
 msgstr "Web sitesi URL'si"
 
-#: packages/admin/src/components/WelcomeModal.tsx:106
+#: packages/admin/src/components/WelcomeModal.tsx:104
 msgid "Welcome to {siteName}, {firstName}!"
 msgstr ""
 
-#: packages/admin/src/components/WelcomeModal.tsx:107
+#: packages/admin/src/components/WelcomeModal.tsx:105
 msgid "Welcome to {siteName}!"
 msgstr ""
-
-#: packages/admin/src/components/WelcomeModal.tsx:110
-msgid "Welcome to EmDash, {firstName}!"
-msgstr "EmDash, {firstName}'e hoş geldiniz!"
-
-#: packages/admin/src/components/WelcomeModal.tsx:110
-msgid "Welcome to EmDash!"
-msgstr "EmDash'e hoş geldiniz!"
 
 #: packages/admin/src/components/RelationForm.tsx:362
 msgid "What each side is called. These name the fields bound to this relationship."
@@ -17594,11 +17595,11 @@ msgstr "Widget başlığı"
 msgid "Widget updated"
 msgstr "Widget güncellendi"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:181
+#: packages/admin/src/components/AdminCommandPalette.tsx:182
 #: packages/admin/src/components/PluginManager.tsx:508
 #: packages/admin/src/components/settings/transfer/labels.ts:31
 #: packages/admin/src/components/settings/transfer/labels.ts:91
-#: packages/admin/src/components/Sidebar.tsx:536
+#: packages/admin/src/components/Sidebar.tsx:533
 #: packages/admin/src/components/Widgets.tsx:456
 #: packages/admin/src/components/WordPressImport.tsx:1226
 #: packages/admin/src/router.tsx:3564
@@ -17850,8 +17851,8 @@ msgid "You've been invited to {siteName}"
 msgstr "{siteName} sitesine davet edildiniz"
 
 #: packages/admin/src/locales/emails.ts:54
-msgid "You've been invited to join {siteName}."
-msgstr "{siteName} sitesine katılmaya davet edildiniz."
+msgid "You've been invited to join {siteName}. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:54
 msgid "You've been invited!"

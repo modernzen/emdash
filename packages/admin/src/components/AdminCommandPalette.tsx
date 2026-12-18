@@ -17,6 +17,7 @@ import { useNavigate } from "@tanstack/react-router";
 import * as React from "react";
 import { useHotkeys } from "react-hotkeys-hook";
 
+import { isDeveloperAdminPath, resolveAdminBranding } from "../branding/modern-zen.js";
 import { apiFetch, type AdminManifest } from "../lib/api/client.js";
 import { useCurrentUser } from "../lib/api/current-user";
 import { ADMIN_NAV_ICONS, getCollectionNavIcon, resolveNavIcon } from "./admin-navigation-icons.js";
@@ -33,7 +34,7 @@ type CommandPaletteManifest = {
 		{ label: string; labelSingular?: string; icon?: string; hidden?: boolean }
 	>;
 	plugins: AdminManifest["plugins"];
-	admin?: { hiddenNavItems?: string[] };
+	admin?: AdminManifest["admin"];
 };
 
 // Role levels (matching @emdash-cms/auth)
@@ -290,8 +291,12 @@ export function buildNavItems(
 	}
 
 	const hidden = manifest.admin?.hiddenNavItems ?? [];
+	const clientMode = resolveAdminBranding(manifest.admin).clientMode;
 	return items.filter(
-		(item) => (!item.minRole || userRole >= item.minRole) && !hidden.includes(item.id),
+		(item) =>
+			(!item.minRole || userRole >= item.minRole) &&
+			!hidden.includes(item.id) &&
+			!(clientMode && isDeveloperAdminPath(item.to)),
 	);
 }
 

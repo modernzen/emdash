@@ -4,9 +4,11 @@ import { SignOut, Shield, Gear, ArrowSquareOut, EyeSlash } from "@phosphor-icons
 import { Link } from "@tanstack/react-router";
 import * as React from "react";
 
+import { useAdminBranding } from "../lib/admin-branding-context.js";
 import { apiFetch } from "../lib/api/client";
 import { useCurrentUser } from "../lib/api/current-user";
 import { AdminBreadcrumbs } from "./AdminBreadcrumbs.js";
+import { BrandIcon } from "./Logo.js";
 import { Sidebar } from "./Sidebar";
 import { ThemeToggle } from "./ThemeToggle";
 import { UserAvatar } from "./UserAvatar.js";
@@ -43,6 +45,7 @@ export function Header({ staging = false, basePath }: { staging?: boolean; baseP
 	const [userMenuOpen, setUserMenuOpen] = React.useState(false);
 
 	const { data: user } = useCurrentUser();
+	const branding = useAdminBranding();
 
 	const displayName = user?.name || user?.email || t`User`;
 
@@ -59,6 +62,15 @@ export function Header({ staging = false, basePath }: { staging?: boolean; baseP
 		<header className="sticky top-0 z-10 flex h-[58px] items-center gap-3 border-b bg-kumo-elevated px-4 md:ps-6">
 			{/* The desktop trigger lives in the sidebar footer; mobile keeps it here so the closed sheet can reopen. */}
 			<Sidebar.Trigger className="shrink-0 cursor-pointer md:hidden rtl:rotate-180" />
+			<Link to="/" className="flex min-w-0 items-center gap-2 md:hidden">
+				<BrandIcon
+					logoUrl={branding.logoUrl}
+					siteName={branding.siteName}
+					className="size-5 shrink-0"
+					decorative
+				/>
+				<span className="truncate text-sm font-semibold">{branding.siteName}</span>
+			</Link>
 
 			<div className="flex min-w-0 flex-1 items-center">
 				<AdminBreadcrumbs />

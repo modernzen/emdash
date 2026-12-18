@@ -6,6 +6,7 @@ import type { Element } from "@emdash-cms/blocks";
 import { i18n } from "@lingui/core";
 import { msg } from "@lingui/core/macro";
 
+import type { AdminBranding } from "../../branding/modern-zen.js";
 import type { EditorDraftAccessDeclaration } from "../sandboxed-editor-extensions.js";
 
 export const API_BASE = "/_emdash/api";
@@ -358,16 +359,9 @@ export interface AdminManifest {
 	};
 	/**
 	 * Admin branding overrides for white-labeling.
-	 * Set via the `admin` config in `astro.config.mjs`.
+	 * Set via the `admin` config in `astro.config.mjs`, usually through `modernZenAdmin()`.
 	 */
-	admin?: {
-		logo?: string;
-		siteName?: string;
-		footerLabel?: string | false;
-		/** Built-in navigation entries hidden from the sidebar and command palette. */
-		hiddenNavItems?: string[];
-		favicon?: string;
-	};
+	admin?: AdminBranding;
 }
 
 /**

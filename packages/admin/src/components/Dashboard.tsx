@@ -6,6 +6,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import * as React from "react";
 
+import { resolveAdminBranding } from "../branding/modern-zen.js";
 import type { AdminManifest } from "../lib/api";
 import { useCurrentUser } from "../lib/api/current-user.js";
 import type { CollectionStats, DashboardStats, RecentItem } from "../lib/api/dashboard";
@@ -70,19 +71,22 @@ export function Dashboard({ manifest }: DashboardProps) {
 	});
 	const hasDashboardData = stats !== undefined;
 	const showDashboardData = !isError || hasDashboardData;
+	const clientMode = resolveAdminBranding(manifest.admin).clientMode;
 	const widgets = dashboardWidgets(manifest);
 	const mainWidgets = widgets.filter((widget) => widget.size !== "third");
 	const sideWidgets = widgets.filter((widget) => widget.size === "third");
 
 	return (
 		<div className="space-y-6">
-			{manifest.marketplace && (user?.role ?? 0) >= ROLE_ADMIN && <MarketplaceMigrationBanner />}
+			{manifest.marketplace && !clientMode && (user?.role ?? 0) >= ROLE_ADMIN && (
+				<MarketplaceMigrationBanner />
+			)}
 			<div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
 				<h1 className="shrink-0 text-2xl font-semibold leading-tight">{t`Dashboard`}</h1>
 				<QuickActions manifest={manifest} />
 			</div>
 
-			<CoreUpdateBanner />
+			{!clientMode && <CoreUpdateBanner />}
 
 			{isError && <DashboardDataError />}
 

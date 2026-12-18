@@ -1,0 +1,53 @@
+---
+import { Image } from "emdash/ui";
+
+import Base from "../layouts/Base.astro";
+import { loadPractice, practiceView } from "../lib/load-content";
+
+const practiceResult = await loadPractice();
+if (practiceResult.error) throw practiceResult.error;
+if (Astro.cache?.enabled) Astro.cache.set(practiceResult.cacheHint);
+
+const practice = practiceResult.entry;
+const view = practiceView(practice?.data);
+const portrait = practice?.data.portrait;
+const initials = view.founderName
+	.split(/\s+/)
+	.slice(0, 2)
+	.map((part) => part[0])
+	.join("")
+	.toUpperCase();
+---
+
+<Base title="About" description={view.founderStory}>
+	<section class="section wrap">
+		<div class="split">
+			<div class="portrait" {...practice?.edit.portrait}>
+				{
+					portrait?.src ? (
+						<Image image={portrait} alt={portrait.alt || view.founderName} />
+					) : (
+						<p class="monogram" aria-hidden="true">
+							{initials || "HL"}
+						</p>
+					)
+				}
+			</div>
+			<div>
+				<p class="eyebrow">About</p>
+				<h1 {...practice?.edit.founder_name}>{view.founderName}</h1>
+				<p class="lede" {...practice?.edit.founder_story}>{view.founderStory}</p>
+			</div>
+		</div>
+		<div class="pillars" {...practice?.edit.pillars}>
+			{
+				view.pillars.map((pillar) => (
+					<article>
+						<h2>{pillar.title}</h2>
+						<p>{pillar.body}</p>
+					</article>
+				))
+			}
+		</div>
+	</section>
+</Base>

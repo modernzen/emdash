@@ -17,9 +17,13 @@ describe("getInviteEmailStrings", () => {
 		const strings = await getInviteEmailStrings("en", "Acme");
 
 		expect(strings.subject).toBe("You've been invited to Acme");
-		expect(strings.textIntro).toBe("You've been invited to join Acme.");
+		expect(strings.textIntro).toBe(
+			"You've been invited to join Acme. Need help? Contact Modern Zen Support at https://modernzen.co.",
+		);
 		expect(strings.buttonLabel).toBe("Accept Invite");
-		expect(strings.expiryNote).toBe("This link expires in 7 days.");
+		expect(strings.expiryNote).toBe(
+			"This link expires in 7 days. Need help? Contact Modern Zen Support at https://modernzen.co.",
+		);
 	});
 
 	test("falls back to English for an unknown locale", async () => {
@@ -45,7 +49,7 @@ describe("getMagicLinkEmailStrings", () => {
 		expect(strings.subject).toBe("Sign in to Acme");
 		expect(strings.textLinkInstruction).toBe("Click this link to sign in to Acme:");
 		expect(strings.ignoreNote).toBe(
-			"If you didn't request this, you can safely ignore this email.",
+			"If you didn't request this, you can safely ignore this email. Need help? Contact Modern Zen Support at https://modernzen.co.",
 		);
 	});
 });

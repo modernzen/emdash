@@ -16,6 +16,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Link, RouterProvider, type LinkProps } from "@tanstack/react-router";
 import * as React from "react";
 
+import { AdminBrandingEffects } from "./components/AdminBrandingEffects";
 import { ThemeProvider } from "./components/ThemeProvider";
 import { AdminBrandingProvider, type AdminBranding } from "./lib/admin-branding-context";
 import { refetchCurrentUserOnForbidden } from "./lib/api/current-user";
@@ -179,6 +180,7 @@ export function AdminApp({
 					<KumoTranslationsProvider>
 						<Toasty>
 							<AdminBrandingProvider adminBranding={adminBranding}>
+								<AdminBrandingEffects />
 								<AuthProviderProvider authProviders={authProviders}>
 									<PluginAdminProvider pluginAdmins={pluginAdmins}>
 										<QueryClientProvider client={queryClient}>

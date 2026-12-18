@@ -402,6 +402,20 @@ describe("buildNavGroups", () => {
 
 	const posts = { posts: { label: "Posts" } };
 
+	it("hides the plugin manager and registry in client mode", () => {
+		const groups = build({
+			manifest: {
+				registry: { aggregatorUrl: "https://registry.example" },
+				admin: { clientMode: true },
+			},
+		});
+		const adminIds = itemIds(group(groups, "admin")) ?? [];
+		expect(adminIds).not.toContain("/plugins-manager");
+		expect(adminIds).not.toContain("/plugins/registry");
+		expect(adminIds).toContain("/settings");
+		expect(adminIds).toContain("/content-types");
+	});
+
 	it("translates the Admin heading separately from the Admin role", () => {
 		const catalan = setupI18n({
 			locale: "ca",

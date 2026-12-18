@@ -69,6 +69,6 @@ describe("InviteAcceptPage", () => {
 
 	it("falls back to the stock EmDash mark when no admin branding is configured", async () => {
 		const screen = await render(<InviteAcceptPage />);
-		await expect.element(screen.getByRole("img", { name: "EmDash" })).toBeInTheDocument();
+		await expect.element(screen.getByRole("img", { name: "Modern Zen CMS" })).toBeInTheDocument();
 	});
 });

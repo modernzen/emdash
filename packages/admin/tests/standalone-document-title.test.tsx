@@ -35,10 +35,10 @@ describe("standalone browser titles", () => {
 		await expect.poll(() => document.title).toBe("Setup · New Brand");
 	});
 
-	it("uses EmDash when no branding is configured", async () => {
+	it("uses Modern Zen CMS when no branding is configured", async () => {
 		const router = createAdminRouter(createTestQueryClient());
 		await router.navigate({ to: "/login" });
 		await render(<RouterProvider router={router} />);
-		await expect.poll(() => document.title).toBe("Log in · EmDash");
+		await expect.poll(() => document.title).toBe("Log in · Modern Zen CMS");
 	});
 });

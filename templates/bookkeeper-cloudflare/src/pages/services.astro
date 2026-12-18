@@ -1,0 +1,50 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadPractice, loadServices, practiceView, serviceCards } from "../lib/load-content";
+
+const [practiceResult, servicesResult] = await Promise.all([loadPractice(), loadServices()]);
+if (practiceResult.error) throw practiceResult.error;
+if (servicesResult.error) throw servicesResult.error;
+if (Astro.cache?.enabled) {
+	Astro.cache.set(practiceResult.cacheHint);
+	Astro.cache.set(servicesResult.cacheHint);
+}
+
+const practice = practiceResult.entry;
+const view = practiceView(practice?.data);
+const services = serviceCards(servicesResult.entries);
+const schema = {
+	"@context": "https://schema.org",
+	"@type": "AccountingService",
+	name: view.businessName,
+	description: view.tagline,
+	url: new URL("/services", Astro.url.origin).toString(),
+	serviceType: services.map((service) => service.title),
+	provider: { "@type": "Organization", name: view.businessName },
+};
+---
+
+<Base title="Services" description={view.tagline} jsonLd={schema}>
+	<section class="section wrap">
+		<p class="eyebrow">{view.businessName}</p>
+		<h1>Services</h1>
+		<p class="lede">Setup, catch-up, and a monthly close. Each one is scoped before the work starts.</p>
+		<div class="grid cards">
+			{
+				services.map((service) => (
+					<article class="card">
+						<h2 {...service.edit?.title}>{service.title}</h2>
+						<p {...service.edit?.summary}>{service.summary}</p>
+						{service.details && <p {...service.edit?.details}>{service.details}</p>}
+					</article>
+				))
+			}
+		</div>
+	</section>
+	<section class="section wrap">
+		<aside class="callout">
+			<h2>What this practice does not do</h2>
+			<p {...practice?.edit.exclusions}>{view.exclusions}</p>
+		</aside>
+	</section>
+</Base>

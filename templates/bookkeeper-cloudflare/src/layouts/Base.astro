@@ -1,0 +1,106 @@
+---
+import { getMenuWithCacheHint, getSiteSettingsWithCacheHint } from "emdash";
+import { createPublicPageContext } from "emdash/page";
+import { EmDashBodyEnd, EmDashBodyStart, EmDashHead } from "emdash/ui";
+import { Font } from "astro:assets";
+
+import { jsonLd as serializeJsonLd } from "../lib/copy";
+import { client } from "../lib/load-content";
+import "../styles/tokens.css";
+import "../styles/theme.css";
+
+interface Props {
+	title: string;
+	description?: string | null;
+	jsonLd?: unknown;
+	content?: { collection: string; id: string; slug?: string | null };
+}
+
+const { title, description, jsonLd, content } = Astro.props;
+const [settingsResult, menuResult] = await Promise.all([
+	getSiteSettingsWithCacheHint(),
+	getMenuWithCacheHint("primary"),
+]);
+if (Astro.cache?.enabled) {
+	Astro.cache.set(settingsResult.cacheHint);
+	Astro.cache.set(menuResult.cacheHint);
+}
+
+const siteTitle = settingsResult.data?.title?.trim() || client.businessName;
+const fullTitle = title === siteTitle ? siteTitle : `${title} — ${siteTitle}`;
+const pageDescription = description || settingsResult.data?.tagline || client.tagline;
+const menuItems = menuResult.data?.items?.length
+	? menuResult.data.items
+	: [
+			{ label: "Home", url: "/", cssClasses: "" },
+			{ label: "Services", url: "/services", cssClasses: "" },
+			{ label: "About", url: "/about", cssClasses: "" },
+			{ label: "FAQ", url: "/faq", cssClasses: "" },
+			{ label: "Request a quote", url: "/request-a-quote", cssClasses: "button" },
+		];
+const year = new Date().getFullYear();
+const json = jsonLd ? serializeJsonLd(jsonLd) : "";
+
+const pageCtx = createPublicPageContext({
+	Astro,
+	kind: content ? "content" : "custom",
+	pageType: "website",
+	title: fullTitle,
+	pageTitle: title,
+	description: pageDescription,
+	canonical: new URL(Astro.url.pathname, Astro.url.origin).toString(),
+	content,
+	siteName: siteTitle,
+});
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{fullTitle}</title>
+		<meta name="description" content={pageDescription} />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<Font cssVariable="--font-sans" />
+		<Font cssVariable="--font-serif" />
+		{json && <script is:inline type="application/ld+json" set:html={json} />}
+		<EmDashHead page={pageCtx} />
+	</head>
+	<body>
+		<EmDashBodyStart page={pageCtx} />
+		<a class="skip" href="#content">Skip to content</a>
+		<header class="site-header">
+			<div class="wrap site-header__bar">
+				<a class="wordmark" href="/">{siteTitle}</a>
+				<details class="nav">
+					<summary>Menu</summary>
+					<nav class="nav__links" aria-label="Primary">
+						{
+							menuItems.map((item) =>
+								item.url ? (
+									<a
+										href={item.url}
+										class={item.cssClasses?.split(/\s+/).includes("button") ? "button" : undefined}
+									>
+										{item.label}
+									</a>
+								) : null,
+							)
+						}
+					</nav>
+				</details>
+			</div>
+		</header>
+		<main id="content">
+			<slot />
+		</main>
+		<footer class="site-footer">
+			<div class="wrap">
+				<p>{siteTitle}</p>
+				<p>© {year}</p>
+			</div>
+		</footer>
+		<EmDashBodyEnd page={pageCtx} />
+	</body>
+</html>

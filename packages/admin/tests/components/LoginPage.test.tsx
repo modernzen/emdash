@@ -171,13 +171,16 @@ describe("LoginPage", () => {
 		expect(screen.getByRole("img", { name: "EmDash" }).query()).toBeNull();
 	});
 
-	it("falls back to the stock EmDash mark when no admin branding is configured", async () => {
+	it("falls back to the Modern Zen mark and support link when no admin branding is configured", async () => {
 		const screen = await render(
 			<QueryWrapper>
 				<LoginPage />
 			</QueryWrapper>,
 		);
-		await expect.element(screen.getByRole("img", { name: "EmDash" })).toBeInTheDocument();
+		await expect.element(screen.getByRole("img", { name: "Modern Zen CMS" })).toBeInTheDocument();
+		const support = screen.getByTestId("admin-support-link");
+		await expect.element(support).toHaveAttribute("href", "https://modernzen.co");
+		await expect.element(support).toHaveTextContent("Need help? Contact Modern Zen Support");
 	});
 
 	it("falls back to neutral help text for providers without a loginHelp export", async () => {

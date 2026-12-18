@@ -1,47 +1,38 @@
 /**
  * Admin Branding Context
  *
- * Provides the configured admin white-label branding (custom logo, site name)
- * to pre-authentication pages (LoginPage, SignupPage, InviteAcceptPage) and
- * the authenticated SPA shell alike.
- *
- * The branding is read server-side from `admin.astro` (which has direct,
- * per-request access to `Astro.locals.emdash.config.admin` — no API round
- * trip) and passed down as a prop through `AdminWrapper` -> `AdminApp`, then
- * exposed here via context. This mirrors how `authProviders` reaches the
- * same pre-auth pages, and avoids a logo flash: the branding is present in
- * the initial render, not fetched asynchronously after mount.
+ * Provides white-label branding to pre-authentication pages and the
+ * authenticated shell. The server passes `admin` config from `admin.astro`.
+ * Missing fields fall back to the Modern Zen defaults in `branding/modern-zen.ts`.
  */
 
 import * as React from "react";
 import { createContext, useContext } from "react";
 
-/** Configured admin white-label overrides (see `admin` in astro.config.mjs). */
-export interface AdminBranding {
-	/** URL or path to a custom logo image for the admin UI. */
-	logo?: string;
-	/** Custom name displayed in place of "EmDash". */
-	siteName?: string;
-}
+import {
+	resolveAdminBranding,
+	type AdminBranding,
+	type ResolvedAdminBranding,
+} from "../branding/modern-zen.js";
 
-const AdminBrandingContext = createContext<AdminBranding>({});
+export type { AdminBranding, ResolvedAdminBranding };
+
+const DEFAULT_BRANDING = resolveAdminBranding();
+
+const AdminBrandingContext = createContext<ResolvedAdminBranding>(DEFAULT_BRANDING);
 
 export interface AdminBrandingProviderProps {
 	children: React.ReactNode;
-	adminBranding: AdminBranding;
+	adminBranding?: Partial<AdminBranding> | null;
 }
 
-/**
- * Provider that makes the configured admin branding available to all
- * descendants, including pages rendered before authentication.
- */
+/** Provider that resolves Modern Zen defaults with the site's overrides. */
 export function AdminBrandingProvider({ children, adminBranding }: AdminBrandingProviderProps) {
-	return (
-		<AdminBrandingContext.Provider value={adminBranding}>{children}</AdminBrandingContext.Provider>
-	);
+	const value = React.useMemo(() => resolveAdminBranding(adminBranding), [adminBranding]);
+	return <AdminBrandingContext.Provider value={value}>{children}</AdminBrandingContext.Provider>;
 }
 
-/** Get the configured admin branding (empty object when not configured). */
-export function useAdminBranding(): AdminBranding {
+/** Resolved admin branding. Modern Zen defaults apply when a field is unset. */
+export function useAdminBranding(): ResolvedAdminBranding {
 	return useContext(AdminBrandingContext);
 }

@@ -76,6 +76,7 @@ export default defineConfig({
 		"src/internal/editorial-editor.ts",
 		"src/internal/user-avatar.ts",
 		"src/slugify.ts",
+		"src/branding/modern-zen.ts",
 	],
 	format: ["esm"],
 	dts: true,

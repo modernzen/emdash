@@ -9,6 +9,7 @@ import { useQuery } from "@tanstack/react-query";
 import { Link, useLocation } from "@tanstack/react-router";
 import * as React from "react";
 
+import { resolveAdminBranding, type AdminBranding } from "../branding/modern-zen.js";
 import { navPathId, resolveNav, type LayoutNavGroup } from "../lib/admin-layout.js";
 import { formatAdminVersion } from "../lib/admin-version.js";
 import { useAdminLayout } from "../lib/api/admin-layout.js";
@@ -37,6 +38,7 @@ import {
 } from "./admin-navigation-icons.js";
 import { BrandIcon } from "./Logo.js";
 import { RouterLinkButton } from "./RouterLinkButton.js";
+import { SupportLink } from "./SupportLink.js";
 
 // Re-export for Shell.tsx and Header.tsx
 export { KumoSidebar as Sidebar, useSidebar };
@@ -137,13 +139,7 @@ export interface SidebarNavProps {
 		registry?: {
 			aggregatorUrl: string;
 		};
-		admin?: {
-			logo?: string;
-			siteName?: string;
-			footerLabel?: string | false;
-			favicon?: string;
-			hiddenNavItems?: string[];
-		};
+		admin?: AdminBranding;
 	};
 }
 
@@ -471,6 +467,7 @@ const NAV_GROUP_LABELS: Record<NavGroupKey, MessageDescriptor | null> = {
  */
 export function buildNavGroups(input: NavBuildInput): NavGroup[] {
 	const { manifest, pluginAdmins, role, translate, routeLocale } = input;
+	const clientMode = resolveAdminBranding(manifest.admin).clientMode;
 
 	const topItems: NavItem[] = [
 		{ to: "/", label: translate(msg`Dashboard`), icon: ADMIN_NAV_ICONS.dashboard },
@@ -583,15 +580,19 @@ export function buildNavGroups(input: NavBuildInput): NavGroup[] {
 		},
 		{ ...BYLINE_SCHEMA_NAV_ITEM, label: translate(msg`Byline Schema`) },
 		{ to: "/users", label: translate(msg`Users`), icon: Users, minRole: ROLE_ADMIN },
-		{
-			to: "/plugins-manager",
-			label: translate(msg`Plugins`),
-			icon: ADMIN_NAV_ICONS.plugins,
-			minRole: ROLE_ADMIN,
-		},
+		...(clientMode
+			? []
+			: [
+					{
+						to: "/plugins-manager",
+						label: translate(msg`Plugins`),
+						icon: ADMIN_NAV_ICONS.plugins,
+						minRole: ROLE_ADMIN,
+					},
+				]),
 	];
 
-	if (manifest.registry) {
+	if (manifest.registry && !clientMode) {
 		adminItems.push({
 			to: "/plugins/registry",
 			label: translate(msg`Registry`),
@@ -677,6 +678,7 @@ export function SidebarNav({ manifest }: SidebarNavProps) {
 	const routeLocale =
 		new URL(location.href, "http://emdash.local").searchParams.get("locale") ?? undefined;
 	const pluginAdmins = usePluginAdmins();
+	const branding = resolveAdminBranding(manifest.admin);
 	const layout = useAdminLayout();
 
 	const { data: user } = useCurrentUser();
@@ -746,16 +748,21 @@ export function SidebarNav({ manifest }: SidebarNavProps) {
 					className="flex w-[calc(var(--sidebar-width)-1.75rem)] shrink-0 items-center gap-2 overflow-hidden py-1 ps-2.5 group-data-[state=collapsed]/sidebar:-translate-x-[3px] rtl:group-data-[state=collapsed]/sidebar:translate-x-[3px]"
 				>
 					<BrandIcon
-						logoUrl={manifest.admin?.logo}
-						siteName={manifest.admin?.siteName}
+						logoUrl={branding.logoUrl}
+						siteName={branding.siteName}
 						className="size-5 shrink-0"
-						aria-hidden="true"
+						decorative
 					/>
 					<span className="grid min-w-0 flex-1 grid-cols-[1fr] transition-[grid-template-columns] duration-(--sidebar-animation-duration) ease-(--sidebar-easing) motion-reduce:transition-none group-data-[state=collapsed]/sidebar:grid-cols-[0fr]">
 						<span className="min-w-0 overflow-hidden">
 							<span className="block w-[calc(var(--sidebar-width)-4.5rem)] truncate font-semibold">
-								{manifest.admin?.siteName || "EmDash"}
+								{branding.siteName}
 							</span>
+							{branding.clientName ? (
+								<span className="block w-[calc(var(--sidebar-width)-4.5rem)] truncate text-[11px] font-normal text-kumo-subtle">
+									{branding.productName}
+								</span>
+							) : null}
 						</span>
 					</span>
 				</Link>
@@ -774,16 +781,19 @@ export function SidebarNav({ manifest }: SidebarNavProps) {
 			</KumoSidebar.Content>
 
 			<KumoSidebar.Footer className="gap-0">
-				<KumoSidebar.Trigger className="rtl:rotate-180" />
-				<div className="min-w-0 flex-1 overflow-hidden">
-					<p
-						data-testid="admin-version"
-						className="w-40 overflow-hidden truncate ps-2 text-[11px] text-kumo-subtle"
-					>
-						{formatAdminVersion(manifest.version, manifest.commit, manifest.admin?.footerLabel)}
-					</p>
+				<SupportLink className="mb-1 w-full truncate px-2 text-start text-[11px] text-kumo-subtle underline-offset-2 hover:underline group-data-[state=collapsed]/sidebar:hidden" />
+				<div className="flex w-full items-center gap-0">
+					<KumoSidebar.Trigger className="rtl:rotate-180" />
+					<div className="min-w-0 flex-1 overflow-hidden">
+						<p
+							data-testid="admin-version"
+							className="w-40 overflow-hidden truncate ps-2 text-[11px] text-kumo-subtle"
+						>
+							{formatAdminVersion(manifest.version, manifest.commit, branding.footerLabel)}
+						</p>
+					</div>
+					<CustomizeSidebarLink />
 				</div>
-				<CustomizeSidebarLink />
 			</KumoSidebar.Footer>
 		</KumoSidebar>
 	);

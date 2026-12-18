@@ -1,0 +1,92 @@
+{
+	"businessName": "Harbor Ledger",
+	"tagline": "Monthly bookkeeping for small businesses that want the books closed, explained, and on time.",
+	"hero": {
+		"headline": "Books you can read without a translator.",
+		"subheadline": "Harbor Ledger sets up, catches up, and keeps the monthly close for service businesses. You get a short note with the numbers, not a folder of mystery files."
+	},
+	"trust": [
+		"Monthly close you can read",
+		"QuickBooks Online and Xero",
+		"A real person on the account"
+	],
+	"steps": [
+		{
+			"title": "Tell us about the books",
+			"body": "Share the software, the accounts, and how far behind things are. A short call is enough to see the shape of the work."
+		},
+		{
+			"title": "We tidy the backlog",
+			"body": "Setup and catch-up come first. We reconcile what is there, list what is missing, and leave you a clean starting month."
+		},
+		{
+			"title": "You get a monthly close",
+			"body": "Each month we close the books and send a plain-language note: what changed, what to watch, and what can wait."
+		}
+	],
+	"cta": {
+		"headline": "Ready for a calm month-end?",
+		"body": "Tell us about the business. We will reply with what the work includes, what it does not, and a quote."
+	},
+	"exclusions": "Harbor Ledger does not prepare sales tax returns and does not file seller's permit paperwork. If a return or a permit is part of what you need, we will say so before you hire us and point you to a tax preparer for that piece.",
+	"founder": {
+		"name": "Rowan Hale",
+		"story": "Rowan Hale started Harbor Ledger after a decade closing the books for shops, studios, and consultancies. The practice is small on purpose. Every client gets a named bookkeeper, a monthly close, and an answer in plain language. The example portrait is empty so you can add your own photo in the admin."
+	},
+	"pillars": [
+		{
+			"title": "Close the month",
+			"body": "The books are finished on a date you can put on a calendar, with reconciliations done and questions written down."
+		},
+		{
+			"title": "Say what it means",
+			"body": "The numbers come with a short note. Profit, cash, and the one thing to look at before the next month."
+		},
+		{
+			"title": "Stay in scope",
+			"body": "Bookkeeping is the work. Sales tax returns and seller's permits are not. That line is written down so nobody is surprised."
+		}
+	],
+	"services": [
+		{
+			"slug": "bookkeeping-setup",
+			"title": "Bookkeeping setup",
+			"summary": "A clean chart of accounts, connected bank feeds, and a first month you can trust.",
+			"details": "We set up QuickBooks Online or Xero, connect the accounts you actually use, and agree the categories before the first close. You leave with a starting month and a short list of what we still need from you."
+		},
+		{
+			"slug": "cleanup-catch-up",
+			"title": "Cleanup and catch-up",
+			"summary": "A backlog of months, put back in order, with a written list of what was wrong.",
+			"details": "Catch-up covers the months that never got closed. We reconcile what the bank shows, recategorize the obvious mistakes, and write down anything that still needs a receipt or a decision. The quote depends on how many months and how many accounts."
+		},
+		{
+			"slug": "monthly-bookkeeping",
+			"title": "Monthly bookkeeping",
+			"summary": "A close every month, with reports and a note you can forward to your tax preparer.",
+			"details": "Each month we categorize transactions, reconcile bank and credit card accounts, and send a profit and loss, a balance sheet, and a short note. Questions that need you are listed in one place."
+		}
+	],
+	"faqs": [
+		{
+			"slug": "what-do-you-need",
+			"question": "What do you need to get started?",
+			"answer": "Access to the bookkeeping file, or a decision to start a new one, plus the bank and credit card accounts that should be in the books. A list of loans and sales channels helps. You do not need everything tidy first."
+		},
+		{
+			"slug": "which-software",
+			"question": "Which software do you work in?",
+			"answer": "QuickBooks Online and Xero are the usual files. Spreadsheets can be the source for a catch-up, and we will say if a move into one of those two is the cleaner path."
+		},
+		{
+			"slug": "sales-tax",
+			"question": "Do you file sales tax or a seller's permit?",
+			"answer": "No. Harbor Ledger does not prepare sales tax returns and does not file seller's permit paperwork. We can keep the books those filings rely on, and we will tell you when a tax preparer should take that part."
+		},
+		{
+			"slug": "how-pricing-works",
+			"question": "How do you price the work?",
+			"answer": "The quote follows the services you need, how many accounts we reconcile, and the monthly transaction volume. Catch-up is priced by the size of the backlog. Monthly bookkeeping is a flat month once the file is clean."
+		}
+	]
+}
