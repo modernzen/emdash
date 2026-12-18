@@ -25,6 +25,51 @@ function requiredString(value, label) {
 }
 
 /**
+ * @param {unknown} value
+ * @returns {value is Record<string, unknown>}
+ */
+function isRecord(value) {
+	return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+/**
+ * @param {unknown} value
+ * @param {string} label
+ * @returns {Record<string, unknown>}
+ */
+function requireRecord(value, label) {
+	if (!isRecord(value)) throw new Error(`${label} must be an object`);
+	return value;
+}
+
+/**
+ * @param {unknown} value
+ * @param {string} label
+ * @returns {unknown[]}
+ */
+function requireList(value, label) {
+	if (!Array.isArray(value) || value.length === 0) {
+		throw new Error(`${label} must be a non-empty array`);
+	}
+	return value;
+}
+
+/**
+ * @param {unknown} value
+ * @param {string} label
+ * @returns {Record<string, unknown>[]}
+ */
+function requireRecordList(value, label) {
+	const items = requireList(value, label);
+	const records = [];
+	for (const item of items) {
+		if (!isRecord(item)) throw new Error(`${label} must contain objects`);
+		records.push(item);
+	}
+	return records;
+}
+
+/**
  * @param {string} title
  * @param {string} body
  */
@@ -62,26 +107,17 @@ export function buildSeed(client) {
 	if (typeof client !== "object" || client === null) {
 		throw new Error("Client seed must be an object");
 	}
-	const source = /** @type {Record<string, unknown>} */ (client);
+	const source = requireRecord(client, "Client seed");
 	const businessName = requiredString(source.businessName, "businessName");
 	const tagline = requiredString(source.tagline, "tagline");
-	const hero = /** @type {Record<string, unknown>} */ (source.hero);
-	const founder = /** @type {Record<string, unknown>} */ (source.founder);
-	const cta = /** @type {Record<string, unknown>} */ (source.cta);
-	const trust = /** @type {unknown[]} */ (source.trust);
-	const steps = /** @type {Record<string, unknown>[]} */ (source.steps);
-	const pillars = /** @type {Record<string, unknown>[]} */ (source.pillars);
-	const services = /** @type {Record<string, unknown>[]} */ (source.services);
-	const faqs = /** @type {Record<string, unknown>[]} */ (source.faqs);
-
-	if (!Array.isArray(trust) || trust.length === 0)
-		throw new Error("trust must be a non-empty array");
-	if (!Array.isArray(steps) || steps.length === 0)
-		throw new Error("steps must be a non-empty array");
-	if (!Array.isArray(services) || services.length === 0) {
-		throw new Error("services must be a non-empty array");
-	}
-	if (!Array.isArray(faqs) || faqs.length === 0) throw new Error("faqs must be a non-empty array");
+	const hero = requireRecord(source.hero, "hero");
+	const founder = requireRecord(source.founder, "founder");
+	const cta = requireRecord(source.cta, "cta");
+	const trust = requireList(source.trust, "trust");
+	const steps = requireRecordList(source.steps, "steps");
+	const pillars = requireRecordList(source.pillars, "pillars");
+	const services = requireRecordList(source.services, "services");
+	const faqs = requireRecordList(source.faqs, "faqs");
 
 	return {
 		$schema: "https://emdashcms.com/seed.schema.json",
