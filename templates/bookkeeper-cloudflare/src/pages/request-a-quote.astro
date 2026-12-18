@@ -1,0 +1,158 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadServices, serviceCards } from "../lib/load-content";
+
+const servicesResult = await loadServices();
+if (servicesResult.error) throw servicesResult.error;
+if (Astro.cache?.enabled) Astro.cache.set(servicesResult.cacheHint);
+const services = serviceCards(servicesResult.entries);
+const accountCounts = ["1", "2–5", "6–15", "16+"];
+const volumes = ["Under $25k", "$25k–$100k", "$100k–$500k", "$500k+"];
+const software = ["QuickBooks Online", "Xero", "Wave", "Spreadsheets", "Other"];
+---
+
+<Base
+	title="Request a quote"
+	description="Tell us about the business, the books, and the services you need."
+>
+	<section class="section wrap">
+		<p class="eyebrow">Request a quote</p>
+		<h1>Tell us about the books.</h1>
+		<p class="lede">
+			This takes a few minutes on a phone. We reply with what the work includes and a quote. We do not file sales tax or seller's permits.
+		</p>
+		<form class="quote-form" data-quote-form novalidate>
+			<div class="error-summary" data-quote-summary hidden></div>
+			<p class="form-note" data-quote-success hidden role="status"></p>
+			<div class="fields two">
+				<label>
+					Name
+					<input name="name" autocomplete="name" required />
+				</label>
+				<label>
+					Email
+					<input name="email" type="email" autocomplete="email" required />
+				</label>
+			</div>
+			<label>
+				Business name
+				<input name="businessName" autocomplete="organization" required />
+			</label>
+			<label>
+				What does the business do?
+				<textarea name="businessDescription" required minlength="10"></textarea>
+			</label>
+			<div class="fields two">
+				<label>
+					Do you collect sales tax?
+					<select name="salesTax" required>
+						<option value="">Choose one</option>
+						<option value="yes">Yes</option>
+						<option value="no">No</option>
+						<option value="unsure">Not sure</option>
+					</select>
+				</label>
+				<label>
+					Do you need a seller's permit?
+					<select name="sellersPermit" required>
+						<option value="">Choose one</option>
+						<option value="yes">Yes</option>
+						<option value="no">No</option>
+						<option value="unsure">Not sure</option>
+					</select>
+				</label>
+			</div>
+			<fieldset class="checks">
+				<legend class="legend">Services needed</legend>
+				{
+					services.map((service) => (
+						<label>
+							<input type="checkbox" name="services" value={service.title} />
+							{service.title}
+						</label>
+					))
+				}
+			</fieldset>
+			<div class="fields two">
+				<label>
+					Accounts to reconcile
+					<select name="accountCount" required>
+						<option value="">Choose one</option>
+						{accountCounts.map((count) => <option value={count}>{count}</option>)}
+					</select>
+				</label>
+				<label>
+					Monthly volume
+					<select name="monthlyVolume" required>
+						<option value="">Choose one</option>
+						{volumes.map((volume) => <option value={volume}>{volume}</option>)}
+					</select>
+				</label>
+			</div>
+			<label>
+				Software you use
+				<select name="software" required>
+					<option value="">Choose one</option>
+					{software.map((name) => <option value={name}>{name}</option>)}
+				</select>
+			</label>
+			<label>
+				Notes
+				<textarea name="notes"></textarea>
+			</label>
+			<label class="honeypot">
+				Company website
+				<input name="companyWebsite" tabindex="-1" autocomplete="off" />
+			</label>
+			<button class="btn btn-primary" type="submit">Send quote request</button>
+		</form>
+	</section>
+</Base>
+
+<script>
+	const form = document.querySelector<HTMLFormElement>("[data-quote-form]");
+	const summary = document.querySelector<HTMLElement>("[data-quote-summary]");
+	const success = document.querySelector<HTMLElement>("[data-quote-success]");
+
+	form?.addEventListener("submit", async (event) => {
+		event.preventDefault();
+		if (!form || !summary || !success) return;
+		const data = new FormData(form);
+		const services = data.getAll("services").map(String);
+		const payload = {
+			name: String(data.get("name") ?? ""),
+			email: String(data.get("email") ?? ""),
+			businessName: String(data.get("businessName") ?? ""),
+			businessDescription: String(data.get("businessDescription") ?? ""),
+			salesTax: String(data.get("salesTax") ?? ""),
+			sellersPermit: String(data.get("sellersPermit") ?? ""),
+			services,
+			accountCount: String(data.get("accountCount") ?? ""),
+			monthlyVolume: String(data.get("monthlyVolume") ?? ""),
+			software: String(data.get("software") ?? ""),
+			notes: String(data.get("notes") ?? ""),
+			companyWebsite: String(data.get("companyWebsite") ?? ""),
+		};
+		summary.hidden = true;
+		success.hidden = true;
+		const response = await fetch("/api/quote", {
+			method: "POST",
+			headers: { "content-type": "application/json", accept: "application/json" },
+			body: JSON.stringify(payload),
+		});
+		const body = (await response.json()) as {
+			ok?: boolean;
+			message?: string;
+			errors?: Record<string, string>;
+		};
+		if (!response.ok || !body.ok) {
+			const messages = Object.values(body.errors ?? {});
+			summary.hidden = false;
+			summary.textContent = messages[0] ?? "Check the form and try again.";
+			return;
+		}
+		success.hidden = false;
+		success.textContent = body.message ?? "Thanks. We'll email a confirmation.";
+		form.reset();
+	});
+</script>

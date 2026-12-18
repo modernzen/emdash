@@ -458,7 +458,7 @@ const baseRootRoute = createRootRouteWithContext<RouterContext>()({
 function BaseRootComponent() {
 	const { t } = useLingui();
 	const { siteName } = useAdminBranding();
-	const siteLabel = siteName?.trim() || "EmDash";
+	const siteLabel = siteName.trim();
 	const standaloneTitle = useMatches({
 		select: (matches) =>
 			matches.some((match) => match.routeId === "/_admin")

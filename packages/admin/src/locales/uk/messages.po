@@ -439,12 +439,12 @@ msgid "{0, plural, one {field} other {fields}}"
 msgstr "{0, plural, one {власне поле} few {власні поля} many {власних полів} other {власного поля}}"
 
 #. placeholder {0}: stats.mediaCount
-#: packages/admin/src/components/Dashboard.tsx:524
+#: packages/admin/src/components/Dashboard.tsx:528
 msgid "{0, plural, one {Media file} other {Media files}}"
 msgstr "{0, plural, one {Медіафайл} few {Медіафайли} many {Медіафайлів} other {Медіафайлів}}"
 
 #. placeholder {0}: policyRejected - policyRejections.length
-#: packages/admin/src/components/Dashboard.tsx:300
+#: packages/admin/src/components/Dashboard.tsx:304
 msgid "{0, plural, one {One more entry is not shown.} other {# more entries are not shown.}}"
 msgstr "{0, plural, =1 {Ще один запис не показано.} one {Ще # запис не показано.} few {Ще # записи не показано.} many {Ще # записів не показано.} other {Ще # запису не показано.}}"
 
@@ -469,7 +469,7 @@ msgid "{0, plural, one {Show the # person here} other {Show the # people here}}"
 msgstr "{0, plural, one {Показати, хто тут: # людина} few {Показати, хто тут: # людини} many {Показати, хто тут: # людей} other {Показати, хто тут: # людини}}"
 
 #. placeholder {0}: stats.userCount
-#: packages/admin/src/components/Dashboard.tsx:532
+#: packages/admin/src/components/Dashboard.tsx:536
 msgid "{0, plural, one {User} other {Users}}"
 msgstr "{0, plural, one {Користувач} few {Користувачі} many {Користувачів} other {Користувачів}}"
 
@@ -741,7 +741,7 @@ msgstr "{hidden, plural, one {Ще # запис — {date}} few {Ще # запи
 msgid "{hidden, plural, one {+# more} other {+# more}}"
 msgstr "{hidden, plural, one {Ще #} few {Ще #} many {Ще #} other {Ще #}}"
 
-#: packages/admin/src/components/Dashboard.tsx:677
+#: packages/admin/src/components/Dashboard.tsx:681
 msgid "{hiddenCount, plural, one {Show # more collection} other {Show # more collections}}"
 msgstr ""
 
@@ -749,7 +749,7 @@ msgstr ""
 msgid "{hiddenCount, plural, one {Show # more} other {Show # more}}"
 msgstr "{hiddenCount, plural, one {Показати ще #} few {Показати ще #} many {Показати ще #} other {Показати ще #}}"
 
-#: packages/admin/src/components/Dashboard.tsx:287
+#: packages/admin/src/components/Dashboard.tsx:291
 msgid "{hiddenRejectionCount, plural, one {Show # more entry} other {Show # more entries}}"
 msgstr ""
 
@@ -973,11 +973,11 @@ msgstr "{origin} перенаправляє на {target}. Введіть нат
 msgid "{others, plural, one {# other person} other {# other people}}"
 msgstr "{others, plural, one {ще # людина} few {ще # людини} many {ще # людей} other {ще # людини}}"
 
-#: packages/admin/src/components/Dashboard.tsx:221
+#: packages/admin/src/components/Dashboard.tsx:225
 msgid "{overdueCount, plural, one {One scheduled item is overdue and the scheduler heartbeat is stale. Run `npx emdash doctor` and verify the deployed Cron Trigger.} other {# scheduled items are overdue and the scheduler heartbeat is stale. Run `npx emdash doctor` and verify the deployed Cron Trigger.}}"
 msgstr "{overdueCount, plural, one {# запланований запис не опубліковано вчасно, а планувальник давно не надсилав сигналу активності. Запустіть `npx emdash doctor` і перевірте розгорнутий Cron Trigger.} few {# заплановані записи не опубліковано вчасно, а планувальник давно не надсилав сигналу активності. Запустіть `npx emdash doctor` і перевірте розгорнутий Cron Trigger.} many {# запланованих записів не опубліковано вчасно, а планувальник давно не надсилав сигналу активності. Запустіть `npx emdash doctor` і перевірте розгорнутий Cron Trigger.} other {# запланованого запису не опубліковано вчасно, а планувальник давно не надсилав сигналу активності. Запустіть `npx emdash doctor` і перевірте розгорнутий Cron Trigger.}}"
 
-#: packages/admin/src/components/Dashboard.tsx:216
+#: packages/admin/src/components/Dashboard.tsx:220
 msgid "{overdueCount, plural, one {One scheduled item is overdue, but no scheduler run has completed. Run `npx emdash doctor` and verify the deployed Cron Trigger.} other {# scheduled items are overdue, but no scheduler run has completed. Run `npx emdash doctor` and verify the deployed Cron Trigger.}}"
 msgstr "{overdueCount, plural, one {# запланований запис не опубліковано вчасно, але жоден запуск планувальника ще не завершився. Запустіть `npx emdash doctor` і перевірте розгорнутий Cron Trigger.} few {# заплановані записи не опубліковано вчасно, але жоден запуск планувальника ще не завершився. Запустіть `npx emdash doctor` і перевірте розгорнутий Cron Trigger.} many {# запланованих записів не опубліковано вчасно, але жоден запуск планувальника ще не завершився. Запустіть `npx emdash doctor` і перевірте розгорнутий Cron Trigger.} other {# запланованого запису не опубліковано вчасно, але жоден запуск планувальника ще не завершився. Запустіть `npx emdash doctor` і перевірте розгорнутий Cron Trigger.}}"
 
@@ -1003,7 +1003,7 @@ msgstr "Налаштування {pluginName}"
 msgid "{plural} go live now; draft edits stay unpublished."
 msgstr "{plural} з'являться на сайті одразу; зміни в чернетках залишаться неопублікованими."
 
-#: packages/admin/src/components/Dashboard.tsx:235
+#: packages/admin/src/components/Dashboard.tsx:239
 msgid "{policyRejected, plural, one {Open the affected entry, fix the reason shown, and schedule it again. A successful schedule or publish clears this notice.} other {Open the affected entries, fix the reasons shown, and schedule them again. A successful schedule or publish clears each notice.}}"
 msgstr "{policyRejected, plural, =1 {Відкрийте цей запис, усуньте вказану причину й заплануйте його знову. Сповіщення зникне після успішного планування чи публікації.} one {Відкрийте ці записи, усуньте вказані причини й заплануйте їх знову. Кожне сповіщення зникне після успішного планування чи публікації.} few {Відкрийте ці записи, усуньте вказані причини й заплануйте їх знову. Кожне сповіщення зникне після успішного планування чи публікації.} many {Відкрийте ці записи, усуньте вказані причини й заплануйте їх знову. Кожне сповіщення зникне після успішного планування чи публікації.} other {Відкрийте ці записи, усуньте вказані причини й заплануйте їх знову. Кожне сповіщення зникне після успішного планування чи публікації.}}"
 
@@ -1085,13 +1085,13 @@ msgstr "{selectedCount, plural, =1 {Відвідувачі не побачать
 msgid "{sent, plural, one {Emailed # user} other {Emailed # users}}"
 msgstr "{sent, plural, one {Лист надіслано # користувачу} few {Листи надіслано # користувачам} many {Листи надіслано # користувачам} other {Листи надіслано # користувача}}"
 
-#: packages/admin/src/locales/emails.ts:71
+#: packages/admin/src/locales/emails.ts:80
 msgid "{siteName} has moved to {siteHost}"
 msgstr "Сайт {siteName} переїхав на {siteHost}"
 
-#: packages/admin/src/locales/emails.ts:72
-msgid "{siteName} is now at {siteHost}. Sign in there from now on."
-msgstr "Сайт {siteName} тепер доступний за адресою {siteHost}. Відтепер входьте за цією адресою."
+#: packages/admin/src/locales/emails.ts:81
+msgid "{siteName} is now at {siteHost}. Sign in there from now on. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/calendar/CalendarToolbar.tsx:107
 msgid "{siteZone} · Your time: {viewerZone}"
@@ -1137,11 +1137,11 @@ msgstr "{toFix, plural, one {# проблема} few {# проблеми} many {
 msgid "{total, plural, one {# item} other {# items}}"
 msgstr "{total, plural, one {# елемент} few {# елементи} many {# елементів} other {# елементів}}"
 
-#: packages/admin/src/components/Dashboard.tsx:508
+#: packages/admin/src/components/Dashboard.tsx:512
 msgid "{totalDrafts, plural, one {Draft} other {Drafts}}"
 msgstr "{totalDrafts, plural, one {Чернетка} few {Чернетки} many {Чернеток} other {Чернеток}}"
 
-#: packages/admin/src/components/Dashboard.tsx:514
+#: packages/admin/src/components/Dashboard.tsx:518
 msgid "{totalScheduled, plural, one {Scheduled} other {Scheduled}}"
 msgstr "{totalScheduled, plural, one {Заплановано} few {Заплановано} many {Заплановано} other {Заплановано}}"
 
@@ -1479,7 +1479,7 @@ msgid "Accept invitation"
 msgstr "Прийняття запрошення"
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:245
-#: packages/admin/src/locales/emails.ts:57
+#: packages/admin/src/locales/emails.ts:60
 msgid "Accept Invite"
 msgstr "Прийняти запрошення"
 
@@ -1946,12 +1946,12 @@ msgstr "admin"
 msgid "Admin"
 msgstr "Адмін"
 
-#: packages/admin/src/components/Sidebar.tsx:461
+#: packages/admin/src/components/Sidebar.tsx:457
 msgctxt "navigation group"
 msgid "Admin"
 msgstr ""
 
-#: packages/admin/src/components/Sidebar.tsx:742
+#: packages/admin/src/components/Sidebar.tsx:744
 msgid "Admin navigation"
 msgstr "Навігація адмін-панелі"
 
@@ -2501,7 +2501,7 @@ msgstr "Аудіо"
 msgid "Authentication error: {0}"
 msgstr "Помилка автентифікації: {0}"
 
-#: packages/admin/src/components/LoginPage.tsx:200
+#: packages/admin/src/components/LoginPage.tsx:203
 msgid "Authentication error: {error}"
 msgstr "Помилка автентифікації: {error}"
 
@@ -2670,9 +2670,9 @@ msgid "Back to editing."
 msgstr "Ви повернулися до редагування."
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:177
-#: packages/admin/src/components/LoginPage.tsx:120
-#: packages/admin/src/components/LoginPage.tsx:157
-#: packages/admin/src/components/LoginPage.tsx:332
+#: packages/admin/src/components/LoginPage.tsx:121
+#: packages/admin/src/components/LoginPage.tsx:158
+#: packages/admin/src/components/LoginPage.tsx:338
 #: packages/admin/src/components/MagicLinkConfirmPage.tsx:92
 #: packages/admin/src/components/SignupPage.tsx:307
 msgid "Back to login"
@@ -2912,7 +2912,7 @@ msgstr "Поля підпису"
 msgid "Byline schema"
 msgstr "Схема підпису"
 
-#: packages/admin/src/components/Sidebar.tsx:584
+#: packages/admin/src/components/Sidebar.tsx:581
 #: packages/admin/src/router.tsx:3634
 msgid "Byline Schema"
 msgstr "Схема підпису"
@@ -2926,7 +2926,7 @@ msgstr "Підпис оновлено"
 #: packages/admin/src/components/ContentSettingsPanel.tsx:1219
 #: packages/admin/src/components/settings/transfer/labels.ts:19
 #: packages/admin/src/components/settings/transfer/labels.ts:79
-#: packages/admin/src/components/Sidebar.tsx:550
+#: packages/admin/src/components/Sidebar.tsx:547
 #: packages/admin/src/lib/editor-sections.ts:34
 #: packages/admin/src/router.tsx:3623
 #: packages/admin/src/routes/bylines.tsx:302
@@ -2945,9 +2945,9 @@ msgstr "C#"
 msgid "C++"
 msgstr "C++"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:142
+#: packages/admin/src/components/AdminCommandPalette.tsx:143
 #: packages/admin/src/components/ContentTypeEditor.tsx:586
-#: packages/admin/src/components/Sidebar.tsx:479
+#: packages/admin/src/components/Sidebar.tsx:476
 #: packages/admin/src/router.tsx:610
 #: packages/admin/src/routes/calendar.tsx:286
 msgid "Calendar"
@@ -3084,7 +3084,7 @@ msgstr "Підписи / Субтитри"
 msgid "Capture is being prepared. Keep editing paused until setup is complete."
 msgstr "Готується відстеження змін. Не відновлюйте редагування до завершення налаштування."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:205
+#: packages/admin/src/components/AdminCommandPalette.tsx:206
 #: packages/admin/src/components/Widgets.tsx:151
 msgid "Categories"
 msgstr "Категорії"
@@ -3301,7 +3301,7 @@ msgstr "Перегляньте журнали сервера, а потім по
 msgid "Check your connection and try again."
 msgstr "Перевірте з'єднання та спробуйте ще раз."
 
-#: packages/admin/src/components/LoginPage.tsx:102
+#: packages/admin/src/components/LoginPage.tsx:103
 #: packages/admin/src/components/SignupPage.tsx:151
 #: packages/admin/src/components/SignupPage.tsx:427
 msgid "Check your email"
@@ -3549,11 +3549,11 @@ msgstr "Очистити збережене значення поля {fieldKey}
 msgid "Cleared {label}"
 msgstr "Очищено поле {label}"
 
-#: packages/admin/src/locales/emails.ts:56
+#: packages/admin/src/locales/emails.ts:59
 msgid "Click the button below to create your account:"
 msgstr "Натисніть кнопку нижче, щоб створити обліковий запис:"
 
-#: packages/admin/src/locales/emails.ts:64
+#: packages/admin/src/locales/emails.ts:70
 msgid "Click the button below to sign in:"
 msgstr "Натисніть кнопку нижче, щоб увійти:"
 
@@ -3561,15 +3561,15 @@ msgstr "Натисніть кнопку нижче, щоб увійти:"
 msgid "Click the link in the email to continue setting up your account."
 msgstr "Перейдіть за посиланням у листі, щоб продовжити налаштування облікового запису."
 
-#: packages/admin/src/components/LoginPage.tsx:115
+#: packages/admin/src/components/LoginPage.tsx:116
 msgid "Click the link in the email to sign in."
 msgstr "Перейдіть за посиланням у листі, щоб увійти."
 
-#: packages/admin/src/locales/emails.ts:55
+#: packages/admin/src/locales/emails.ts:58
 msgid "Click this link to create your account:"
 msgstr "Перейдіть за цим посиланням, щоб створити обліковий запис:"
 
-#: packages/admin/src/locales/emails.ts:63
+#: packages/admin/src/locales/emails.ts:69
 msgid "Click this link to sign in to {siteName}:"
 msgstr "Перейдіть за цим посиланням, щоб увійти на сайт {siteName}:"
 
@@ -3830,7 +3830,7 @@ msgstr ""
 #: packages/admin/src/components/editorial/MarginComments.tsx:479
 #: packages/admin/src/components/settings/transfer/labels.ts:34
 #: packages/admin/src/components/settings/transfer/labels.ts:88
-#: packages/admin/src/components/Sidebar.tsx:514
+#: packages/admin/src/components/Sidebar.tsx:511
 #: packages/admin/src/router.tsx:3051
 msgid "Comments"
 msgstr "Коментарі"
@@ -3961,12 +3961,12 @@ msgstr "Пов'язує"
 msgid "content"
 msgstr "вміст"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:402
+#: packages/admin/src/components/AdminCommandPalette.tsx:407
 #: packages/admin/src/components/comments/CommentDetail.tsx:106
 #: packages/admin/src/components/comments/CommentInbox.tsx:359
-#: packages/admin/src/components/Dashboard.tsx:634
+#: packages/admin/src/components/Dashboard.tsx:638
 #: packages/admin/src/components/SectionEditor.tsx:197
-#: packages/admin/src/components/Sidebar.tsx:459
+#: packages/admin/src/components/Sidebar.tsx:455
 #: packages/admin/src/components/Widgets.tsx:986
 #: packages/admin/src/router.tsx:622
 msgid "Content"
@@ -4050,9 +4050,9 @@ msgstr "Вміст для імпорту"
 msgid "Content types"
 msgstr "Типи вмісту"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:197
+#: packages/admin/src/components/AdminCommandPalette.tsx:198
 #: packages/admin/src/components/ContentTypeList.tsx:148
-#: packages/admin/src/components/Sidebar.tsx:580
+#: packages/admin/src/components/Sidebar.tsx:577
 #: packages/admin/src/router.tsx:3642
 msgid "Content Types"
 msgstr "Типи вмісту"
@@ -4106,7 +4106,7 @@ msgid "Continue to import"
 msgstr "Перейти до імпорту"
 
 #. placeholder {0}: activeProviderEntry.label
-#: packages/admin/src/components/LoginPage.tsx:225
+#: packages/admin/src/components/LoginPage.tsx:228
 msgid "Continue with {0}."
 msgstr "Продовжте вхід через {0}."
 
@@ -4216,7 +4216,7 @@ msgstr "Не вдалося вставити секцію"
 msgid "Could not load {pluralLower}."
 msgstr "Не вдалося завантажити {pluralLower}."
 
-#: packages/admin/src/components/Dashboard.tsx:396
+#: packages/admin/src/components/Dashboard.tsx:400
 msgid "Could not load dashboard data"
 msgstr "Не вдалося завантажити дані панелі"
 
@@ -4729,7 +4729,7 @@ msgid "Custom Taxonomies"
 msgstr "Власні таксономії"
 
 #: packages/admin/src/components/ContentEditor.tsx:3497
-#: packages/admin/src/components/Sidebar.tsx:797
+#: packages/admin/src/components/Sidebar.tsx:807
 msgid "Customize sidebar"
 msgstr "Налаштувати бічну панель"
 
@@ -4743,11 +4743,11 @@ msgstr "Щоденні автоматичні резервні копії"
 msgid "Dark mode variant"
 msgstr "Варіант для темного режиму"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:135
+#: packages/admin/src/components/AdminCommandPalette.tsx:136
 #: packages/admin/src/components/ContentTypeList.tsx:413
-#: packages/admin/src/components/Dashboard.tsx:81
-#: packages/admin/src/components/Shell.tsx:91
-#: packages/admin/src/components/Sidebar.tsx:476
+#: packages/admin/src/components/Dashboard.tsx:85
+#: packages/admin/src/components/Shell.tsx:96
+#: packages/admin/src/components/Sidebar.tsx:473
 #: packages/admin/src/router.tsx:592
 msgid "Dashboard"
 msgstr "Панель керування"
@@ -5340,7 +5340,7 @@ msgid "Discarding..."
 msgstr "Відкидання змін..."
 
 #: packages/admin/src/components/CoreUpdateBanner.tsx:76
-#: packages/admin/src/components/Dashboard.tsx:279
+#: packages/admin/src/components/Dashboard.tsx:283
 #: packages/admin/src/components/editor/ImageUploadExtension.ts:117
 #: packages/admin/src/components/editorial/MarginComments.tsx:543
 #: packages/admin/src/components/settings/ApiTokenSettings.tsx:282
@@ -5352,7 +5352,7 @@ msgstr "Закрити"
 msgid "Dismiss completed {0}"
 msgstr "Прибрати завершений файл {0}"
 
-#: packages/admin/src/components/Dashboard.tsx:380
+#: packages/admin/src/components/Dashboard.tsx:384
 msgid "Dismiss import suggestion"
 msgstr "Закрити пропозицію імпорту"
 
@@ -5444,7 +5444,7 @@ msgstr "Домен видалено"
 msgid "Domain updated"
 msgstr "Домен оновлено"
 
-#: packages/admin/src/components/LoginPage.tsx:347
+#: packages/admin/src/components/LoginPage.tsx:353
 msgid "Don't have an account? <0>Sign up</0>"
 msgstr "Немає облікового запису? <0>Зареєструватися</0>"
 
@@ -5552,7 +5552,7 @@ msgid "draft, published, or archived"
 msgstr "чернетка, опубліковано або заархівовано"
 
 #: packages/admin/src/components/ContentTypeEditor.tsx:93
-#: packages/admin/src/components/Dashboard.tsx:666
+#: packages/admin/src/components/Dashboard.tsx:670
 msgid "Drafts"
 msgstr "Чернетки"
 
@@ -5692,7 +5692,7 @@ msgstr "Найраніша збережена версія"
 #: packages/admin/src/components/Redirects.tsx:530
 #: packages/admin/src/components/RelationList.tsx:230
 #: packages/admin/src/components/Sections.tsx:513
-#: packages/admin/src/components/Shell.tsx:132
+#: packages/admin/src/components/Shell.tsx:137
 #: packages/admin/src/components/TaxonomyManager.tsx:403
 #: packages/admin/src/components/TranslationsPanel.tsx:95
 #: packages/admin/src/routes/byline-schema.tsx:427
@@ -5975,7 +5975,7 @@ msgstr "em1.…"
 msgid "Email"
 msgstr "Email"
 
-#: packages/admin/src/components/LoginPage.tsx:130
+#: packages/admin/src/components/LoginPage.tsx:131
 #: packages/admin/src/components/SignupPage.tsx:87
 #: packages/admin/src/components/users/InviteUserModal.tsx:183
 msgid "Email address"
@@ -6881,7 +6881,7 @@ msgstr "Не вдалося вимкнути користувача"
 msgid "Failed to discard draft"
 msgstr "Не вдалося відкинути зміни чернетки"
 
-#: packages/admin/src/components/Dashboard.tsx:309
+#: packages/admin/src/components/Dashboard.tsx:313
 #: packages/admin/src/lib/api/dashboard.ts:76
 msgid "Failed to dismiss scheduled publication rejection"
 msgstr "Не вдалося закрити сповіщення про відхилену заплановану публікацію"
@@ -6939,7 +6939,7 @@ msgstr "Не вдалося отримати дозволені домени"
 msgid "Failed to fetch API tokens"
 msgstr "Не вдалося отримати API-токени"
 
-#: packages/admin/src/lib/api/client.ts:410
+#: packages/admin/src/lib/api/client.ts:404
 msgid "Failed to fetch auth mode"
 msgstr "Не вдалося отримати режим автентифікації"
 
@@ -7013,7 +7013,7 @@ msgstr "Не вдалося отримати терміни запису"
 msgid "Failed to fetch fields"
 msgstr "Не вдалося отримати поля"
 
-#: packages/admin/src/lib/api/client.ts:393
+#: packages/admin/src/lib/api/client.ts:387
 msgid "Failed to fetch manifest"
 msgstr "Не вдалося отримати маніфест"
 
@@ -7510,8 +7510,8 @@ msgstr "Не вдалося зберегти розташування бічни
 msgid "Failed to schedule content"
 msgstr "Не вдалося запланувати публікацію вмісту"
 
-#: packages/admin/src/components/LoginPage.tsx:71
-#: packages/admin/src/components/LoginPage.tsx:76
+#: packages/admin/src/components/LoginPage.tsx:72
+#: packages/admin/src/components/LoginPage.tsx:77
 msgid "Failed to send magic link"
 msgstr "Не вдалося надіслати посилання для входу"
 
@@ -8061,7 +8061,7 @@ msgstr "Загальні налаштування"
 msgid "Genres"
 msgstr "Жанри"
 
-#: packages/admin/src/components/WelcomeModal.tsx:150
+#: packages/admin/src/components/WelcomeModal.tsx:144
 msgid "Get Started"
 msgstr "Почати"
 
@@ -8106,7 +8106,7 @@ msgstr ""
 msgid "Go to Dashboard"
 msgstr "Перейти до панелі"
 
-#: packages/admin/src/locales/emails.ts:74
+#: packages/admin/src/locales/emails.ts:86
 msgid "Go to sign-in"
 msgstr "Перейти до входу"
 
@@ -8259,8 +8259,8 @@ msgstr "hero, banner, cta"
 msgid "Hidden from search engines"
 msgstr "Прихований від пошукових систем"
 
-#: packages/admin/src/components/Header.tsx:70
-#: packages/admin/src/components/Header.tsx:74
+#: packages/admin/src/components/Header.tsx:82
+#: packages/admin/src/components/Header.tsx:86
 msgid "Hidden from search engines until you go live"
 msgstr "Сайт прихований від пошукових систем, доки ви його не запустите"
 
@@ -8300,7 +8300,7 @@ msgstr "Приховати токен"
 msgid "visualEditing.hideToolbar"
 msgstr "Сховати панель інструментів"
 
-#: packages/admin/src/components/Shell.tsx:132
+#: packages/admin/src/components/Shell.tsx:137
 msgid "Hide toolbar"
 msgstr "Сховати панель інструментів"
 
@@ -8441,7 +8441,7 @@ msgstr "Іконку розмито через перевірку зображе
 msgid "ID"
 msgstr "ID"
 
-#: packages/admin/src/components/LoginPage.tsx:104
+#: packages/admin/src/components/LoginPage.tsx:105
 msgid "If an account exists for <0>{email}</0>, we've sent a sign-in link."
 msgstr "Якщо обліковий запис для <0>{email}</0> існує, ми надіслали посилання для входу."
 
@@ -8449,9 +8449,9 @@ msgstr "Якщо обліковий запис для <0>{email}</0> існує,
 msgid "If the site can't be reached from the internet yet, for example on localhost or behind a login, you can use the address without the check."
 msgstr "Якщо сайт ще недоступний з інтернету (наприклад, працює на localhost або відкривається лише після входу), можна використати адресу без перевірки."
 
-#: packages/admin/src/locales/emails.ts:67
-msgid "If you didn't request this, you can safely ignore this email."
-msgstr "Якщо ви не робили цього запиту, просто проігноруйте цей лист."
+#: packages/admin/src/locales/emails.ts:73
+msgid "If you didn't request this, you can safely ignore this email. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/editor/BlockMenu.tsx:51
 #: packages/admin/src/components/PortableTextEditor.tsx:633
@@ -8559,9 +8559,9 @@ msgstr "Неявний TLS"
 msgid "Implicit TLS (port 465)"
 msgstr "Неявний TLS (порт 465)"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:239
+#: packages/admin/src/components/AdminCommandPalette.tsx:240
 #: packages/admin/src/components/settings/transfer/ImportSection.tsx:210
-#: packages/admin/src/components/Sidebar.tsx:606
+#: packages/admin/src/components/Sidebar.tsx:607
 #: packages/admin/src/components/WordPressImport.tsx:793
 msgid "Import"
 msgstr "Імпорт"
@@ -8571,7 +8571,7 @@ msgstr "Імпорт"
 msgid "Import {0}"
 msgstr "Імпорт {0}"
 
-#: packages/admin/src/components/Dashboard.tsx:372
+#: packages/admin/src/components/Dashboard.tsx:376
 msgid "Import a site package"
 msgstr "Імпортувати пакет сайту"
 
@@ -9163,7 +9163,7 @@ msgid "Landscape"
 msgstr "Горизонтальне"
 
 #: packages/admin/src/components/editor/CodeBlockNode.tsx:286
-#: packages/admin/src/components/LoginPage.tsx:360
+#: packages/admin/src/components/LoginPage.tsx:370
 #: packages/admin/src/components/Settings.tsx:155
 #: packages/admin/src/components/Settings.tsx:169
 msgid "Language"
@@ -9643,7 +9643,7 @@ msgstr "Заблоковано, оскільки це поле має збере
 msgid "Log in"
 msgstr "Вхід"
 
-#: packages/admin/src/components/Header.tsx:136
+#: packages/admin/src/components/Header.tsx:148
 msgid "Log out"
 msgstr "Вийти"
 
@@ -9683,7 +9683,7 @@ msgstr "Основна бібліотека"
 msgid "Main Sidebar"
 msgstr "Головна бічна панель"
 
-#: packages/admin/src/components/Sidebar.tsx:460
+#: packages/admin/src/components/Sidebar.tsx:456
 msgid "Manage"
 msgstr "Керування"
 
@@ -9821,7 +9821,7 @@ msgstr "MDX"
 #: packages/admin/src/components/Settings.tsx:75
 #: packages/admin/src/components/settings/transfer/labels.ts:17
 #: packages/admin/src/components/settings/transfer/labels.ts:84
-#: packages/admin/src/components/Sidebar.tsx:501
+#: packages/admin/src/components/Sidebar.tsx:498
 #: packages/admin/src/components/WordPressImport.tsx:807
 #: packages/admin/src/components/WordPressImport.tsx:1214
 #: packages/admin/src/components/WordPressImport.tsx:1407
@@ -9865,7 +9865,7 @@ msgstr "Медіафайли з цієї папки повернуться до 
 msgid "visualEditing.mediaLibrary"
 msgstr "Медіатека"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:166
+#: packages/admin/src/components/AdminCommandPalette.tsx:167
 #: packages/admin/src/components/MediaLibrary.tsx:780
 msgid "Media Library"
 msgstr "Медіатека"
@@ -9979,10 +9979,10 @@ msgstr "Порядок меню оновлено."
 msgid "Menu renamed"
 msgstr "Меню перейменовано"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:173
+#: packages/admin/src/components/AdminCommandPalette.tsx:174
 #: packages/admin/src/components/MenuList.tsx:159
 #: packages/admin/src/components/settings/transfer/labels.ts:28
-#: packages/admin/src/components/Sidebar.tsx:522
+#: packages/admin/src/components/Sidebar.tsx:519
 #: packages/admin/src/components/WordPressImport.tsx:1218
 #: packages/admin/src/router.tsx:3530
 msgid "Menus"
@@ -10083,7 +10083,7 @@ msgstr "За місяцями"
 msgid "Monthly/yearly archives"
 msgstr "Щомісячні/річні архіви"
 
-#: packages/admin/src/components/Dashboard.tsx:442
+#: packages/admin/src/components/Dashboard.tsx:446
 msgid "More"
 msgstr ""
 
@@ -10315,7 +10315,7 @@ msgstr "{label}: переміщення на позицію {0} з {1}."
 msgid "Moving {label} was cancelled."
 msgstr "{label}: переміщення скасовано."
 
-#: packages/admin/src/components/Dashboard.tsx:362
+#: packages/admin/src/components/Dashboard.tsx:366
 msgid "Moving from another EmDash site?"
 msgstr "Переносите вміст з іншого сайту EmDash?"
 
@@ -10369,7 +10369,7 @@ msgstr "Назвіть секцію, а потім додайте її вміс�
 msgid "Navigate"
 msgstr "Навігація"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:364
+#: packages/admin/src/components/AdminCommandPalette.tsx:369
 #: packages/admin/src/components/ContentTypeEditor.tsx:580
 #: packages/admin/src/components/settings/SidebarsSettings.tsx:109
 msgid "Navigation"
@@ -10378,6 +10378,10 @@ msgstr "Навігація"
 #: packages/admin/src/components/settings/SidebarsSettings.tsx:64
 msgid "Navigation reset"
 msgstr "Навігацію скинуто"
+
+#: packages/admin/src/components/SupportLink.tsx:17
+msgid "Need help? Contact {supportLabel}"
+msgstr ""
 
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:458
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:462
@@ -10443,7 +10447,7 @@ msgstr "Новий тип вмісту"
 msgid "New domain"
 msgstr "Новий домен"
 
-#: packages/admin/src/components/Dashboard.tsx:450
+#: packages/admin/src/components/Dashboard.tsx:454
 msgid "New entry"
 msgstr ""
 
@@ -10482,7 +10486,7 @@ msgstr "Новий багаторазовий профіль"
 msgid "New section"
 msgstr "Нова секція"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:503
+#: packages/admin/src/components/AdminCommandPalette.tsx:508
 msgid "new tab"
 msgstr "нова вкладка"
 
@@ -10628,7 +10632,7 @@ msgstr "Ще немає підписів"
 msgid "No changes"
 msgstr "Без змін"
 
-#: packages/admin/src/components/Dashboard.tsx:639
+#: packages/admin/src/components/Dashboard.tsx:643
 msgid "No collections configured"
 msgstr "Колекції не налаштовано"
 
@@ -10692,7 +10696,7 @@ msgstr "Email-провайдер не налаштовано. Поділітьс
 msgid "No EmDash users found"
 msgstr "Користувачів EmDash не знайдено"
 
-#: packages/admin/src/components/Dashboard.tsx:658
+#: packages/admin/src/components/Dashboard.tsx:662
 msgid "No entries"
 msgstr ""
 
@@ -10893,7 +10897,7 @@ msgstr "Немає плагінів, що відповідають \"{debouncedQ
 msgid "No public URL available"
 msgstr "Публічний URL недоступний"
 
-#: packages/admin/src/components/Dashboard.tsx:733
+#: packages/admin/src/components/Dashboard.tsx:737
 msgid "No recent activity"
 msgstr "Немає недавньої активності"
 
@@ -10932,7 +10936,7 @@ msgstr "Немає результатів для \"{activeSearch}\""
 msgid "No results for \"{debouncedQuery}\". Try a different search term."
 msgstr "Немає результатів для \"{debouncedQuery}\". Спробуйте інший пошуковий запит."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:489
+#: packages/admin/src/components/AdminCommandPalette.tsx:494
 #: packages/admin/src/components/Settings.tsx:179
 msgid "No results found"
 msgstr "Результатів не знайдено"
@@ -11222,7 +11226,7 @@ msgstr "Відкрити налаштування"
 msgid "Open the dashboard"
 msgstr "Відкрити панель керування"
 
-#: packages/admin/src/locales/emails.ts:73
+#: packages/admin/src/locales/emails.ts:85
 msgid "Open the sign-in page at the new address:"
 msgstr "Відкрийте сторінку входу за новою адресою:"
 
@@ -11289,7 +11293,7 @@ msgid "or connect by URL"
 msgstr "або підключити за URL"
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:102
-#: packages/admin/src/components/LoginPage.tsx:282
+#: packages/admin/src/components/LoginPage.tsx:288
 #: packages/admin/src/components/SetupWizard.tsx:370
 msgid "Or continue with"
 msgstr "Або продовжити з"
@@ -11366,7 +11370,7 @@ msgstr "Прострочено · {lateness}"
 msgid "Overrides the page title in search engine results"
 msgstr "Замінює заголовок сторінки в результатах пошуку"
 
-#: packages/admin/src/components/Dashboard.tsx:541
+#: packages/admin/src/components/Dashboard.tsx:545
 msgid "Overview"
 msgstr ""
 
@@ -11486,7 +11490,7 @@ msgstr "Ключі доступу ({0})"
 msgid "Passkeys are a secure, passwordless way to sign in to your account. You can register multiple passkeys for different devices."
 msgstr "Ключі доступу — безпечний спосіб входити в обліковий запис без пароля. Можна зареєструвати кілька ключів доступу для різних пристроїв."
 
-#: packages/admin/src/locales/emails.ts:75
+#: packages/admin/src/locales/emails.ts:87
 msgid "Passkeys from the old address don't work there. Sign in with an email link, then add a passkey in Security settings."
 msgstr "Ключі доступу, створені для старої адреси, на новій не працюють. Увійдіть за посиланням для входу, надісланим на email, а потім додайте ключ доступу в налаштуваннях безпеки."
 
@@ -11697,7 +11701,7 @@ msgstr "Плагін \"{id}\" не знайдено в маркетплейсі"
 msgid "Plugin \"{pluginId}\" not found"
 msgstr "Плагін \"{pluginId}\" не знайдено"
 
-#: packages/admin/src/lib/api/client.ts:93
+#: packages/admin/src/lib/api/client.ts:94
 msgid "Plugin {pluginId} rejected the save: {reason}"
 msgstr "Плагін {pluginId} відхилив збереження: {reason}"
 
@@ -11748,6 +11752,10 @@ msgstr "Помилка плагіна ({0})"
 #: packages/admin/src/lib/api/marketplace.ts:120
 msgid "Plugin installation requires explicit consent"
 msgstr "Встановлення плагіна потребує явної згоди"
+
+#: packages/admin/src/components/Shell.tsx:217
+msgid "Plugin installs and the developer registry are turned off for this site."
+msgstr ""
 
 #: packages/admin/src/router.tsx:3444
 msgid "Plugin Marketplace"
@@ -11836,11 +11844,11 @@ msgstr "Плагін оновлено"
 msgid "Plugin widget error"
 msgstr "Помилка віджета плагіна"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:231
+#: packages/admin/src/components/AdminCommandPalette.tsx:232
 #: packages/admin/src/components/PluginManager.tsx:186
 #: packages/admin/src/components/PluginManager.tsx:195
 #: packages/admin/src/components/PluginManager.tsx:205
-#: packages/admin/src/components/Sidebar.tsx:462
+#: packages/admin/src/components/Sidebar.tsx:458
 #: packages/admin/src/components/Sidebar.tsx:588
 #: packages/admin/src/router.tsx:3386
 msgid "Plugins"
@@ -12092,7 +12100,7 @@ msgstr "Опубліковано"
 #: packages/admin/src/components/ContentList.tsx:1086
 #: packages/admin/src/components/ContentStatusBadge.tsx:59
 #: packages/admin/src/components/ContentTypeEditor.tsx:666
-#: packages/admin/src/components/Dashboard.tsx:664
+#: packages/admin/src/components/Dashboard.tsx:668
 #: packages/admin/src/components/revisions/RevisionList.tsx:268
 #: packages/admin/src/components/revisions/RevisionViewBar.tsx:164
 #: packages/admin/src/router.tsx:1992
@@ -12284,7 +12292,7 @@ msgstr "Перебудова пошуку й кешів"
 msgid "Receipt digest"
 msgstr "Контрольна сума звіту"
 
-#: packages/admin/src/components/Dashboard.tsx:728
+#: packages/admin/src/components/Dashboard.tsx:732
 msgid "Recent Activity"
 msgstr "Остання активність"
 
@@ -12338,7 +12346,7 @@ msgstr "Перенаправлення на вхід..."
 #: packages/admin/src/components/Redirects.tsx:747
 #: packages/admin/src/components/settings/transfer/labels.ts:33
 #: packages/admin/src/components/settings/transfer/labels.ts:90
-#: packages/admin/src/components/Sidebar.tsx:529
+#: packages/admin/src/components/Sidebar.tsx:526
 #: packages/admin/src/router.tsx:3572
 msgid "Redirects"
 msgstr "Перенаправлення"
@@ -12382,7 +12390,7 @@ msgstr "Оновити статус"
 msgid "Refresh status before continuing."
 msgstr "Оновіть статус, перш ніж продовжити."
 
-#: packages/admin/src/components/Dashboard.tsx:397
+#: packages/admin/src/components/Dashboard.tsx:401
 msgid "Refresh the page or try again."
 msgstr "Оновіть сторінку або спробуйте ще раз."
 
@@ -12409,7 +12417,7 @@ msgstr "Реєстрацію скасовано або час очікуванн
 
 #: packages/admin/src/components/PluginManager.tsx:223
 #: packages/admin/src/components/PluginManager.tsx:477
-#: packages/admin/src/components/Sidebar.tsx:597
+#: packages/admin/src/components/Sidebar.tsx:598
 #: packages/admin/src/router.tsx:3401
 msgid "Registry"
 msgstr "Реєстр"
@@ -12867,7 +12875,7 @@ msgstr "Репозиторій"
 msgid "Request a new link"
 msgstr "Запросити нове посилання"
 
-#: packages/admin/src/lib/api/client.ts:381
+#: packages/admin/src/lib/api/client.ts:375
 msgid "Request failed"
 msgstr "Запит не вдався"
 
@@ -13495,7 +13503,7 @@ msgstr "Заплановано"
 msgid "Scheduled changes"
 msgstr "Заплановані зміни"
 
-#: packages/admin/src/components/Dashboard.tsx:234
+#: packages/admin/src/components/Dashboard.tsx:238
 msgid "Scheduled content was not published"
 msgstr "Запланований вміст не опубліковано"
 
@@ -13513,7 +13521,7 @@ msgstr "Заплановано на {0}"
 msgid "Scheduled publication"
 msgstr "Запланована публікація"
 
-#: packages/admin/src/components/Dashboard.tsx:317
+#: packages/admin/src/components/Dashboard.tsx:321
 msgid "Scheduled publishing needs attention"
 msgstr "Планування публікацій потребує уваги"
 
@@ -13704,7 +13712,7 @@ msgstr "Шукати або створити {label}…"
 msgid "Search or type a URL"
 msgstr "Знайдіть вміст або введіть URL"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:462
+#: packages/admin/src/components/AdminCommandPalette.tsx:467
 msgid "Search pages and content..."
 msgstr "Шукати сторінки та вміст..."
 
@@ -13806,11 +13814,11 @@ msgstr "Секцію не знайдено"
 msgid "Section title"
 msgstr "Назва секції"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:189
+#: packages/admin/src/components/AdminCommandPalette.tsx:190
 #: packages/admin/src/components/Sections.tsx:218
 #: packages/admin/src/components/settings/transfer/labels.ts:32
 #: packages/admin/src/components/settings/transfer/labels.ts:93
-#: packages/admin/src/components/Sidebar.tsx:543
+#: packages/admin/src/components/Sidebar.tsx:540
 #: packages/admin/src/router.tsx:3579
 msgid "Sections"
 msgstr "Секції"
@@ -13864,8 +13872,8 @@ msgstr "Контакти з питань безпеки"
 msgid "Security error. Make sure you're on a secure connection."
 msgstr "Помилка безпеки. Переконайтеся, що ви використовуєте безпечне з'єднання."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:263
-#: packages/admin/src/components/Header.tsx:120
+#: packages/admin/src/components/AdminCommandPalette.tsx:264
+#: packages/admin/src/components/Header.tsx:132
 #: packages/admin/src/components/Settings.tsx:86
 #: packages/admin/src/components/settings/SecuritySettings.tsx:93
 #: packages/admin/src/components/settings/SecuritySettings.tsx:115
@@ -14107,7 +14115,7 @@ msgstr "Надіслати листи"
 msgid "Send Invite"
 msgstr "Надіслати запрошення"
 
-#: packages/admin/src/components/LoginPage.tsx:153
+#: packages/admin/src/components/LoginPage.tsx:154
 msgid "Send magic link"
 msgstr "Надіслати посилання для входу"
 
@@ -14135,7 +14143,7 @@ msgstr "Email відправника (необов'язково)"
 msgid "Sender name (optional)"
 msgstr "Ім'я відправника (необов'язково)"
 
-#: packages/admin/src/components/LoginPage.tsx:153
+#: packages/admin/src/components/LoginPage.tsx:154
 #: packages/admin/src/components/settings/EmailSettings.tsx:410
 #: packages/admin/src/components/settings/GeneralSettings.tsx:662
 #: packages/admin/src/components/SignupPage.tsx:109
@@ -14235,13 +14243,13 @@ msgstr "Налаштовується"
 msgid "Setting up..."
 msgstr "Налаштування..."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:247
+#: packages/admin/src/components/AdminCommandPalette.tsx:248
 #: packages/admin/src/components/ContentEditor.tsx:3394
 #: packages/admin/src/components/ContentTypeEditor.tsx:485
-#: packages/admin/src/components/Header.tsx:128
+#: packages/admin/src/components/Header.tsx:140
 #: packages/admin/src/components/PluginManager.tsx:560
 #: packages/admin/src/components/Settings.tsx:47
-#: packages/admin/src/components/Sidebar.tsx:611
+#: packages/admin/src/components/Sidebar.tsx:612
 #: packages/admin/src/components/WordPressImport.tsx:1878
 #: packages/admin/src/router.tsx:3221
 msgid "Settings"
@@ -14379,8 +14387,9 @@ msgstr "Показує кнопку для створення нового за�
 msgid "Sidebars"
 msgstr "Бічні панелі"
 
+#: packages/admin/src/components/LoginPage.tsx:256
 #: packages/admin/src/components/SignupPage.tsx:466
-#: packages/admin/src/locales/emails.ts:65
+#: packages/admin/src/locales/emails.ts:71
 #: packages/auth-atproto/src/admin.tsx:112
 #: packages/auth-atproto/src/admin.tsx:201
 msgid "Sign in"
@@ -14395,32 +14404,28 @@ msgstr "Увійти"
 msgid "Sign in instead"
 msgstr "Увійти замість цього"
 
-#: packages/admin/src/locales/emails.ts:62
+#: packages/admin/src/locales/emails.ts:68
 msgid "Sign in to {siteName}"
 msgstr "Вхід на сайт {siteName}"
 
-#: packages/admin/src/components/LoginPage.tsx:253
-msgid "Sign in to your site"
-msgstr "Увійдіть на свій сайт"
-
 #. placeholder {0}: activeProviderEntry.label ?? activeProvider
 #. placeholder {0}: provider.label
-#: packages/admin/src/components/LoginPage.tsx:252
+#: packages/admin/src/components/LoginPage.tsx:255
 #: packages/admin/src/components/SetupWizard.tsx:328
 msgid "Sign in with {0}"
 msgstr "Увійти через {0}"
 
-#: packages/admin/src/components/LoginPage.tsx:250
+#: packages/admin/src/components/LoginPage.tsx:253
 #: packages/admin/src/components/MagicLinkConfirmPage.tsx:63
 msgid "Sign in with email"
 msgstr "Увійти через email"
 
-#: packages/admin/src/components/LoginPage.tsx:311
+#: packages/admin/src/components/LoginPage.tsx:317
 msgid "Sign in with email link"
 msgstr "Увійти через посилання на email"
 
 #: packages/admin/src/components/auth/PasskeyLogin.tsx:134
-#: packages/admin/src/components/LoginPage.tsx:273
+#: packages/admin/src/components/LoginPage.tsx:279
 msgid "Sign in with Passkey"
 msgstr "Увійти з ключем доступу"
 
@@ -14534,7 +14539,7 @@ msgstr "Назва сайту та слоган"
 msgid "Site title is required"
 msgstr "Назва сайту обов'язкова"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:255
+#: packages/admin/src/components/AdminCommandPalette.tsx:256
 msgid "Site Transfer"
 msgstr "Перенесення сайту"
 
@@ -14806,7 +14811,7 @@ msgstr "Квадрат (1:1)"
 msgid "Stable identifier for your site, such as primary or footer."
 msgstr "Незмінний ідентифікатор для сайту, наприклад primary або footer."
 
-#: packages/admin/src/components/Header.tsx:52
+#: packages/admin/src/components/Header.tsx:55
 #: packages/admin/src/components/settings/GeneralSettings.tsx:114
 msgid "Staging"
 msgstr "Тестовий режим"
@@ -14887,7 +14892,7 @@ msgstr "Статус"
 msgid "Status code"
 msgstr "Код статусу"
 
-#: packages/admin/src/components/Dashboard.tsx:800
+#: packages/admin/src/components/Dashboard.tsx:804
 msgid "Status: {status}"
 msgstr "Статус: {status}"
 
@@ -15038,7 +15043,7 @@ msgstr "Таблиці не можна вставляти в списки чи �
 msgid "Tagline"
 msgstr "Слоган"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:214
+#: packages/admin/src/components/AdminCommandPalette.tsx:215
 #: packages/admin/src/components/Widgets.tsx:159
 msgid "Tags"
 msgstr "Теги"
@@ -15381,7 +15386,7 @@ msgstr "Останній експорт не вдався"
 msgid "The latest media request failed. Showing the previous page."
 msgstr "Не вдалося виконати останній запит до медіатеки. Показано попередню сторінку."
 
-#: packages/admin/src/components/LoginPage.tsx:116
+#: packages/admin/src/components/LoginPage.tsx:117
 #: packages/admin/src/components/SignupPage.tsx:159
 msgid "The link will expire in 15 minutes."
 msgstr "Посилання діє 15 хвилин."
@@ -15942,7 +15947,7 @@ msgstr ""
 msgid "This link can't be used. Enter a web address, such as https://example.com."
 msgstr "Це посилання не можна використати. Введіть веб-адресу, наприклад https://example.com."
 
-#: packages/admin/src/locales/emails.ts:66
+#: packages/admin/src/locales/emails.ts:72
 msgid "This link expires in 15 minutes."
 msgstr "Посилання діє 15 хвилин."
 
@@ -15950,9 +15955,9 @@ msgstr "Посилання діє 15 хвилин."
 msgid "This link expires in 7 days and can only be used once."
 msgstr "Посилання діє 7 днів і може бути використане лише один раз."
 
-#: packages/admin/src/locales/emails.ts:58
-msgid "This link expires in 7 days."
-msgstr "Посилання діє 7 днів."
+#: packages/admin/src/locales/emails.ts:61
+msgid "This link expires in 7 days. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/WordPressImport.tsx:987
 msgid "This may take a while for large exports."
@@ -15982,6 +15987,10 @@ msgstr "Цей пакет потребує функцій, яких ця вер�
 #: packages/admin/src/components/settings/transfer/labels.ts:189
 msgid "This package was made by a newer or different version of EmDash."
 msgstr "Цей пакет створено новішою або іншою версією EmDash."
+
+#: packages/admin/src/components/Shell.tsx:215
+msgid "This page is hidden"
+msgstr ""
 
 #: packages/admin/src/components/auth/PasskeyRegistration.tsx:429
 msgid "This passkey is already registered on this device."
@@ -16106,7 +16115,7 @@ msgstr "Імпорт у цей сайт неможливий"
 msgid "This site has no content yet, so it can receive an import. Choose a .emdash package file. It is checked in your browser and uploaded in parts; nothing on this site changes until you review and confirm the import."
 msgstr "На цьому сайті ще немає вмісту, тож у нього можна імпортувати. Оберіть файл пакета .emdash. Його буде перевірено у вашому браузері й завантажено частинами; на сайті нічого не зміниться, доки ви не переглянете й не підтвердите імпорт."
 
-#: packages/admin/src/components/Dashboard.tsx:363
+#: packages/admin/src/components/Dashboard.tsx:367
 msgid "This site has no content yet, so you can import a .emdash package exported from another EmDash site."
 msgstr "На цьому сайті ще немає вмісту, тож можна імпортувати пакет .emdash, експортований з іншого сайту EmDash."
 
@@ -16227,7 +16236,7 @@ msgstr "Заголовок (підказка)"
 msgid "Title Separator"
 msgstr "Роздільник заголовка"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:507
+#: packages/admin/src/components/AdminCommandPalette.tsx:512
 msgid "to close"
 msgstr "щоб закрити"
 
@@ -16239,7 +16248,7 @@ msgstr "Щоб перенести сайт на іншу інсталяцію Em
 msgid "To pick up an item, press Space or Enter. Use the up and down arrow keys to move it, then press Space or Enter to drop it, or Escape to cancel. Alt with the up or down arrow moves it one place right away."
 msgstr "Щоб взяти елемент, натисніть пробіл або Enter. Переміщуйте його клавішами зі стрілками вгору й униз, а потім натисніть пробіл або Enter, щоб відпустити, або Escape, щоб скасувати. Alt зі стрілкою вгору чи вниз одразу переміщує елемент на одну позицію."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:497
+#: packages/admin/src/components/AdminCommandPalette.tsx:502
 msgid "to select"
 msgstr "щоб вибрати"
 
@@ -16715,7 +16724,7 @@ msgid "Until {0}"
 msgstr "До {0}"
 
 #: packages/admin/src/components/BlockListField.tsx:401
-#: packages/admin/src/components/Dashboard.tsx:742
+#: packages/admin/src/components/Dashboard.tsx:746
 #: packages/admin/src/components/MediaUsedIn.tsx:320
 msgid "Untitled"
 msgstr "Без назви"
@@ -16887,7 +16896,7 @@ msgstr "Завантажте файли сюди або перемістіть �
 msgid "Upload images, videos, and documents to keep reusable assets in one place."
 msgstr "Завантажуйте зображення, відео та документи, щоб тримати багаторазові ресурси в одному місці."
 
-#: packages/admin/src/components/Dashboard.tsx:479
+#: packages/admin/src/components/Dashboard.tsx:483
 msgid "Upload Media"
 msgstr "Завантажити медіа"
 
@@ -17089,7 +17098,7 @@ msgstr "Використати URL"
 msgid "Use your device's biometric authentication, security key, or PIN to sign in."
 msgstr "Увійдіть за допомогою біометрії, ключа безпеки або PIN-коду на пристрої."
 
-#: packages/admin/src/components/LoginPage.tsx:227
+#: packages/admin/src/components/LoginPage.tsx:230
 msgid "Use your registered passkey to sign in securely."
 msgstr "Увійдіть безпечно за допомогою зареєстрованого ключа доступу."
 
@@ -17124,8 +17133,8 @@ msgid "Used to identify this section. Lowercase letters, numbers, and hyphens on
 msgstr "Ідентифікатор цієї секції. Лише малі літери, цифри та дефіси."
 
 #: packages/admin/src/components/DeviceAuthorizePage.tsx:331
-#: packages/admin/src/components/Header.tsx:47
-#: packages/admin/src/components/Header.tsx:108
+#: packages/admin/src/components/Header.tsx:50
+#: packages/admin/src/components/Header.tsx:120
 #: packages/admin/src/components/users/UserList.tsx:97
 msgid "User"
 msgstr "Користувач"
@@ -17160,8 +17169,8 @@ msgstr "Користувача не знайдено: {id}"
 msgid "Username"
 msgstr "Ім'я користувача"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:223
-#: packages/admin/src/components/Sidebar.tsx:585
+#: packages/admin/src/components/AdminCommandPalette.tsx:224
+#: packages/admin/src/components/Sidebar.tsx:582
 #: packages/admin/src/components/users/UserList.tsx:64
 #: packages/admin/src/router.tsx:3601
 msgid "Users"
@@ -17304,8 +17313,8 @@ msgstr "Переглянути на сайті"
 msgid "View setup"
 msgstr "Переглянути налаштування"
 
-#: packages/admin/src/components/Header.tsx:83
-#: packages/admin/src/components/Header.tsx:86
+#: packages/admin/src/components/Header.tsx:95
+#: packages/admin/src/components/Header.tsx:98
 msgid "View Site"
 msgstr "Переглянути сайт"
 
@@ -17401,7 +17410,7 @@ msgstr "Не вдалося підключитися до сайту WordPress �
 msgid "We'll check what import options are available for your site."
 msgstr "Перевіримо, які варіанти імпорту доступні для вашого сайту."
 
-#: packages/admin/src/components/LoginPage.tsx:220
+#: packages/admin/src/components/LoginPage.tsx:223
 msgid "We'll send you a link to sign in without a password."
 msgstr "Ми надішлемо посилання для входу без пароля."
 
@@ -17428,21 +17437,13 @@ msgstr "Вебсайт"
 msgid "Website URL"
 msgstr "URL вебсайту"
 
-#: packages/admin/src/components/WelcomeModal.tsx:106
+#: packages/admin/src/components/WelcomeModal.tsx:104
 msgid "Welcome to {siteName}, {firstName}!"
 msgstr "{siteName} вітає вас, {firstName}!"
 
-#: packages/admin/src/components/WelcomeModal.tsx:107
+#: packages/admin/src/components/WelcomeModal.tsx:105
 msgid "Welcome to {siteName}!"
 msgstr "{siteName} вітає вас!"
-
-#: packages/admin/src/components/WelcomeModal.tsx:110
-msgid "Welcome to EmDash, {firstName}!"
-msgstr "Ласкаво просимо до EmDash, {firstName}!"
-
-#: packages/admin/src/components/WelcomeModal.tsx:110
-msgid "Welcome to EmDash!"
-msgstr "Ласкаво просимо до EmDash!"
 
 #: packages/admin/src/components/RelationForm.tsx:362
 msgid "What each side is called. These name the fields bound to this relationship."
@@ -17594,11 +17595,11 @@ msgstr "Заголовок віджета"
 msgid "Widget updated"
 msgstr "Віджет оновлено"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:181
+#: packages/admin/src/components/AdminCommandPalette.tsx:182
 #: packages/admin/src/components/PluginManager.tsx:508
 #: packages/admin/src/components/settings/transfer/labels.ts:31
 #: packages/admin/src/components/settings/transfer/labels.ts:91
-#: packages/admin/src/components/Sidebar.tsx:536
+#: packages/admin/src/components/Sidebar.tsx:533
 #: packages/admin/src/components/Widgets.tsx:456
 #: packages/admin/src/components/WordPressImport.tsx:1226
 #: packages/admin/src/router.tsx:3564
@@ -17850,8 +17851,8 @@ msgid "You've been invited to {siteName}"
 msgstr "Вас запрошено на сайт {siteName}"
 
 #: packages/admin/src/locales/emails.ts:54
-msgid "You've been invited to join {siteName}."
-msgstr "Вас запрошено приєднатися до сайту {siteName}."
+msgid "You've been invited to join {siteName}. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:54
 msgid "You've been invited!"

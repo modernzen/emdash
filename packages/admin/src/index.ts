@@ -50,8 +50,16 @@ export {
 	type AuthProviders,
 } from "./lib/auth-provider-context";
 
-// Admin branding context (for accessing configured white-label logo/site name)
-export type { AdminBranding } from "./lib/admin-branding-context";
+// Admin branding. Import runtime helpers from "@emdash-cms/admin/branding"
+// in astro.config so the config file does not load the React admin bundle.
+export type { AdminBranding, ResolvedAdminBranding } from "./branding/modern-zen";
+export {
+	MODERN_ZEN_DEFAULTS,
+	MODERN_ZEN_FAVICON,
+	modernZenAdmin,
+	resolveAdminBranding,
+	isDeveloperAdminPath,
+} from "./branding/modern-zen";
 
 // Locales
 export {

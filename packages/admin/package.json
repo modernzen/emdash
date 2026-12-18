@@ -34,6 +34,10 @@
       "default": "./dist/locales/emails.js"
     },
     "./locales/*": "./dist/locales/*",
+    "./branding": {
+      "types": "./dist/branding/modern-zen.d.ts",
+      "default": "./dist/branding/modern-zen.js"
+    },
     "./slugify": {
       "types": "./dist/slugify.d.ts",
       "default": "./dist/slugify.js"

@@ -26,7 +26,7 @@ const resolvedDir = getLocaleDir(resolvedLocale);
 const messages = await loadMessages(resolvedLocale);
 
 const adminConfig = Astro.locals.emdash?.config?.admin;
-const pageTitle = adminConfig?.siteName ? `${adminConfig.siteName} Admin` : "EmDash Admin";
+const pageTitle = adminConfig?.siteName ? `${adminConfig.siteName} Admin` : "Modern Zen CMS";
 
 // The admin shell must never be stored by a shared cache. Without an explicit
 // Cache-Control, caches fall back to RFC 9111 heuristic freshness — e.g.
@@ -139,14 +139,16 @@ const faviconType = adminConfig?.favicon ? undefined : siteFaviconType;
 				</style>
 				<div class="loader-inner">
 					<div class="spinner"></div>
-					<p>{adminConfig?.siteName ? `Loading ${adminConfig.siteName}...` : "Loading EmDash..."}</p>
+					<p>
+						{adminConfig?.siteName ? `Loading ${adminConfig.siteName}...` : "Loading Modern Zen CMS..."}
+					</p>
 				</div>
 			</div>
 			<AdminWrapper
 				client:only="react"
 				locale={resolvedLocale}
 				messages={messages}
-				adminBranding={{ logo: adminConfig?.logo, siteName: adminConfig?.siteName }}
+				adminBranding={adminConfig}
 			/>
 		</div>
 	</body>

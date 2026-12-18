@@ -4,6 +4,7 @@ import { useLingui } from "@lingui/react/macro";
 import { useLocation, useMatches } from "@tanstack/react-router";
 import * as React from "react";
 
+import { isDeveloperAdminPath, resolveAdminBranding } from "../branding/modern-zen.js";
 import type { AdminManifest } from "../lib/api/client.js";
 import { useCurrentUser } from "../lib/api/current-user";
 import type { BreadcrumbRouteMeta } from "../lib/breadcrumb-trail.js";
@@ -21,6 +22,7 @@ import {
 	resolvePluginPageLabel,
 	declaredLabelTranslator,
 } from "./Sidebar";
+import { SupportLink } from "./SupportLink.js";
 import { WelcomeModal } from "./WelcomeModal";
 
 declare module "@tanstack/react-router" {
@@ -82,6 +84,9 @@ export function Shell({ children, manifest }: ShellProps) {
 		select: (matches) => matches.some((match) => match.staticData.fullBleed),
 	});
 
+	const branding = resolveAdminBranding(manifest.admin);
+	const pathname = useLocation({ select: (location) => location.pathname });
+	const developerHidden = branding.clientMode && isDeveloperAdminPath(pathname);
 	const match = useMatches({ select: (matches) => matches.at(-1) });
 	const routeLocale = useLocation({
 		select: (location) =>
@@ -166,7 +171,7 @@ export function Shell({ children, manifest }: ShellProps) {
 				<BreadcrumbProvider pageKey={match?.pathname ?? "/"}>
 					<div className="flex flex-1 flex-col overflow-hidden">
 						<Header staging={manifest.staging} basePath={manifest.basePath} />
-						{manifest.registryConfigurationError && (
+						{manifest.registryConfigurationError && !branding.clientMode && (
 							<div className="space-y-3 px-6 pt-6">
 								<RegistryConfigurationBanner error={manifest.registryConfigurationError} />
 							</div>
@@ -181,7 +186,7 @@ export function Shell({ children, manifest }: ShellProps) {
 									: "flex-1 overflow-y-auto bg-kumo-elevated p-6"
 							}
 						>
-							{children}
+							{developerHidden ? <DeveloperSurfaceHidden /> : children}
 						</main>
 					</div>
 				</BreadcrumbProvider>
@@ -200,5 +205,20 @@ export function Shell({ children, manifest }: ShellProps) {
 				<AdminCommandPalette manifest={manifest} />
 			</Sidebar.Provider>
 		</AdminDocumentTitle>
+	);
+}
+
+function DeveloperSurfaceHidden() {
+	const { t } = useLingui();
+	return (
+		<div className="mx-auto grid max-w-md gap-3 py-16 text-center">
+			<h1 className="text-xl font-semibold">{t`This page is hidden`}</h1>
+			<p className="text-pretty text-kumo-subtle">
+				{t`Plugin installs and the developer registry are turned off for this site.`}
+			</p>
+			<p>
+				<SupportLink className="text-kumo-link underline-offset-2 hover:underline" />
+			</p>
+		</div>
 	);
 }

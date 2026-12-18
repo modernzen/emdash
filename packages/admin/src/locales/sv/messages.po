@@ -439,12 +439,12 @@ msgid "{0, plural, one {field} other {fields}}"
 msgstr "{0, plural, one {fält} other {fält}}"
 
 #. placeholder {0}: stats.mediaCount
-#: packages/admin/src/components/Dashboard.tsx:524
+#: packages/admin/src/components/Dashboard.tsx:528
 msgid "{0, plural, one {Media file} other {Media files}}"
 msgstr "{0, plural, one {Mediefil} other {Mediefiler}}"
 
 #. placeholder {0}: policyRejected - policyRejections.length
-#: packages/admin/src/components/Dashboard.tsx:300
+#: packages/admin/src/components/Dashboard.tsx:304
 msgid "{0, plural, one {One more entry is not shown.} other {# more entries are not shown.}}"
 msgstr "{0, plural, one {En post till visas inte.} other {# poster till visas inte.}}"
 
@@ -469,7 +469,7 @@ msgid "{0, plural, one {Show the # person here} other {Show the # people here}}"
 msgstr "{0, plural, one {Visa # person här} other {Visa de # personerna här}}"
 
 #. placeholder {0}: stats.userCount
-#: packages/admin/src/components/Dashboard.tsx:532
+#: packages/admin/src/components/Dashboard.tsx:536
 msgid "{0, plural, one {User} other {Users}}"
 msgstr "{0, plural, one {Användare} other {Användare}}"
 
@@ -741,7 +741,7 @@ msgstr "{hidden, plural, one {{date}: # post till} other {{date}: # poster till}
 msgid "{hidden, plural, one {+# more} other {+# more}}"
 msgstr "{hidden, plural, one {+# till} other {+# till}}"
 
-#: packages/admin/src/components/Dashboard.tsx:677
+#: packages/admin/src/components/Dashboard.tsx:681
 msgid "{hiddenCount, plural, one {Show # more collection} other {Show # more collections}}"
 msgstr ""
 
@@ -749,7 +749,7 @@ msgstr ""
 msgid "{hiddenCount, plural, one {Show # more} other {Show # more}}"
 msgstr "{hiddenCount, plural, one {Visa # till} other {Visa # till}}"
 
-#: packages/admin/src/components/Dashboard.tsx:287
+#: packages/admin/src/components/Dashboard.tsx:291
 msgid "{hiddenRejectionCount, plural, one {Show # more entry} other {Show # more entries}}"
 msgstr ""
 
@@ -973,11 +973,11 @@ msgstr "{origin} omdirigerar till {target}. Ange den adressen i stället."
 msgid "{others, plural, one {# other person} other {# other people}}"
 msgstr "{others, plural, one {# person till} other {# personer till}}"
 
-#: packages/admin/src/components/Dashboard.tsx:221
+#: packages/admin/src/components/Dashboard.tsx:225
 msgid "{overdueCount, plural, one {One scheduled item is overdue and the scheduler heartbeat is stale. Run `npx emdash doctor` and verify the deployed Cron Trigger.} other {# scheduled items are overdue and the scheduler heartbeat is stale. Run `npx emdash doctor` and verify the deployed Cron Trigger.}}"
 msgstr "{overdueCount, plural, one {En schemalagd publicering är försenad och schemaläggaren har inte gett något livstecken på länge. Kör `npx emdash doctor` och kontrollera din driftsatta Cron Trigger.} other {# schemalagda publiceringar är försenade och schemaläggaren har inte gett något livstecken på länge. Kör `npx emdash doctor` och kontrollera din driftsatta Cron Trigger.}}"
 
-#: packages/admin/src/components/Dashboard.tsx:216
+#: packages/admin/src/components/Dashboard.tsx:220
 msgid "{overdueCount, plural, one {One scheduled item is overdue, but no scheduler run has completed. Run `npx emdash doctor` and verify the deployed Cron Trigger.} other {# scheduled items are overdue, but no scheduler run has completed. Run `npx emdash doctor` and verify the deployed Cron Trigger.}}"
 msgstr "{overdueCount, plural, one {En schemalagd publicering är försenad men schemaläggaren har inte slutfört någon körning. Kör `npx emdash doctor` och kontrollera din driftsatta Cron Trigger.} other {# schemalagda publiceringar är försenade men schemaläggaren har inte slutfört någon körning. Kör `npx emdash doctor` och kontrollera din driftsatta Cron Trigger.}}"
 
@@ -1003,7 +1003,7 @@ msgstr "Inställningar för {pluginName}"
 msgid "{plural} go live now; draft edits stay unpublished."
 msgstr "{plural} publiceras direkt. Ändringar i utkast förblir opublicerade."
 
-#: packages/admin/src/components/Dashboard.tsx:235
+#: packages/admin/src/components/Dashboard.tsx:239
 msgid "{policyRejected, plural, one {Open the affected entry, fix the reason shown, and schedule it again. A successful schedule or publish clears this notice.} other {Open the affected entries, fix the reasons shown, and schedule them again. A successful schedule or publish clears each notice.}}"
 msgstr "{policyRejected, plural, one {Öppna posten det gäller, åtgärda orsaken som visas och schemalägg den igen. Meddelandet försvinner när posten schemaläggs eller publiceras.} other {Öppna posterna det gäller, åtgärda orsakerna som visas och schemalägg dem igen. Varje meddelande försvinner när posten schemaläggs eller publiceras.}}"
 
@@ -1085,13 +1085,13 @@ msgstr ""
 msgid "{sent, plural, one {Emailed # user} other {Emailed # users}}"
 msgstr "{sent, plural, one {E-post skickad till # användare} other {E-post skickad till # användare}}"
 
-#: packages/admin/src/locales/emails.ts:71
+#: packages/admin/src/locales/emails.ts:80
 msgid "{siteName} has moved to {siteHost}"
 msgstr "{siteName} har flyttat till {siteHost}"
 
-#: packages/admin/src/locales/emails.ts:72
-msgid "{siteName} is now at {siteHost}. Sign in there from now on."
-msgstr "{siteName} finns nu på {siteHost}. Logga in där i fortsättningen."
+#: packages/admin/src/locales/emails.ts:81
+msgid "{siteName} is now at {siteHost}. Sign in there from now on. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/calendar/CalendarToolbar.tsx:107
 msgid "{siteZone} · Your time: {viewerZone}"
@@ -1137,11 +1137,11 @@ msgstr "{toFix, plural, one {# att åtgärda} other {# att åtgärda}}"
 msgid "{total, plural, one {# item} other {# items}}"
 msgstr "{total, plural, one {# objekt} other {# objekt}}"
 
-#: packages/admin/src/components/Dashboard.tsx:508
+#: packages/admin/src/components/Dashboard.tsx:512
 msgid "{totalDrafts, plural, one {Draft} other {Drafts}}"
 msgstr "{totalDrafts, plural, one {Utkast} other {Utkast}}"
 
-#: packages/admin/src/components/Dashboard.tsx:514
+#: packages/admin/src/components/Dashboard.tsx:518
 msgid "{totalScheduled, plural, one {Scheduled} other {Scheduled}}"
 msgstr "{totalScheduled, plural, one {Schemalagd} other {Schemalagda}}"
 
@@ -1479,7 +1479,7 @@ msgid "Accept invitation"
 msgstr "Acceptera inbjudan"
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:245
-#: packages/admin/src/locales/emails.ts:57
+#: packages/admin/src/locales/emails.ts:60
 msgid "Accept Invite"
 msgstr "Acceptera inbjudan"
 
@@ -1946,12 +1946,12 @@ msgstr "admin"
 msgid "Admin"
 msgstr "Administratör"
 
-#: packages/admin/src/components/Sidebar.tsx:461
+#: packages/admin/src/components/Sidebar.tsx:457
 msgctxt "navigation group"
 msgid "Admin"
 msgstr ""
 
-#: packages/admin/src/components/Sidebar.tsx:742
+#: packages/admin/src/components/Sidebar.tsx:744
 msgid "Admin navigation"
 msgstr "Administrationsnavigering"
 
@@ -2501,7 +2501,7 @@ msgstr "Ljud"
 msgid "Authentication error: {0}"
 msgstr "Autentiseringsfel: {0}"
 
-#: packages/admin/src/components/LoginPage.tsx:200
+#: packages/admin/src/components/LoginPage.tsx:203
 msgid "Authentication error: {error}"
 msgstr "Autentiseringsfel: {error}"
 
@@ -2670,9 +2670,9 @@ msgid "Back to editing."
 msgstr "Tillbaka i redigeringen."
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:177
-#: packages/admin/src/components/LoginPage.tsx:120
-#: packages/admin/src/components/LoginPage.tsx:157
-#: packages/admin/src/components/LoginPage.tsx:332
+#: packages/admin/src/components/LoginPage.tsx:121
+#: packages/admin/src/components/LoginPage.tsx:158
+#: packages/admin/src/components/LoginPage.tsx:338
 #: packages/admin/src/components/MagicLinkConfirmPage.tsx:92
 #: packages/admin/src/components/SignupPage.tsx:307
 msgid "Back to login"
@@ -2912,7 +2912,7 @@ msgstr "Skribentfält"
 msgid "Byline schema"
 msgstr "Skribentschema"
 
-#: packages/admin/src/components/Sidebar.tsx:584
+#: packages/admin/src/components/Sidebar.tsx:581
 #: packages/admin/src/router.tsx:3634
 msgid "Byline Schema"
 msgstr "Skribentschema"
@@ -2926,7 +2926,7 @@ msgstr "Skribenten har uppdaterats"
 #: packages/admin/src/components/ContentSettingsPanel.tsx:1219
 #: packages/admin/src/components/settings/transfer/labels.ts:19
 #: packages/admin/src/components/settings/transfer/labels.ts:79
-#: packages/admin/src/components/Sidebar.tsx:550
+#: packages/admin/src/components/Sidebar.tsx:547
 #: packages/admin/src/lib/editor-sections.ts:34
 #: packages/admin/src/router.tsx:3623
 #: packages/admin/src/routes/bylines.tsx:302
@@ -2945,9 +2945,9 @@ msgstr "C#"
 msgid "C++"
 msgstr "C++"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:142
+#: packages/admin/src/components/AdminCommandPalette.tsx:143
 #: packages/admin/src/components/ContentTypeEditor.tsx:586
-#: packages/admin/src/components/Sidebar.tsx:479
+#: packages/admin/src/components/Sidebar.tsx:476
 #: packages/admin/src/router.tsx:610
 #: packages/admin/src/routes/calendar.tsx:286
 msgid "Calendar"
@@ -3084,7 +3084,7 @@ msgstr "Bildtexter/undertexter"
 msgid "Capture is being prepared. Keep editing paused until setup is complete."
 msgstr "Insamlingen förbereds. Låt redigeringen vara pausad tills konfigurationen är klar."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:205
+#: packages/admin/src/components/AdminCommandPalette.tsx:206
 #: packages/admin/src/components/Widgets.tsx:151
 msgid "Categories"
 msgstr "Kategorier"
@@ -3301,7 +3301,7 @@ msgstr "Kontrollera serverloggarna och använd sedan återställnings-API:t för
 msgid "Check your connection and try again."
 msgstr "Kontrollera anslutningen och försök igen."
 
-#: packages/admin/src/components/LoginPage.tsx:102
+#: packages/admin/src/components/LoginPage.tsx:103
 #: packages/admin/src/components/SignupPage.tsx:151
 #: packages/admin/src/components/SignupPage.tsx:427
 msgid "Check your email"
@@ -3549,11 +3549,11 @@ msgstr "Rensa lagrat värde för {fieldKey}"
 msgid "Cleared {label}"
 msgstr "Rensade {label}"
 
-#: packages/admin/src/locales/emails.ts:56
+#: packages/admin/src/locales/emails.ts:59
 msgid "Click the button below to create your account:"
 msgstr "Klicka på knappen nedan för att skapa ditt konto:"
 
-#: packages/admin/src/locales/emails.ts:64
+#: packages/admin/src/locales/emails.ts:70
 msgid "Click the button below to sign in:"
 msgstr "Klicka på knappen nedan för att logga in:"
 
@@ -3561,15 +3561,15 @@ msgstr "Klicka på knappen nedan för att logga in:"
 msgid "Click the link in the email to continue setting up your account."
 msgstr "Klicka på länken i e-postmeddelandet för att fortsätta konfigurera ditt konto."
 
-#: packages/admin/src/components/LoginPage.tsx:115
+#: packages/admin/src/components/LoginPage.tsx:116
 msgid "Click the link in the email to sign in."
 msgstr "Klicka på länken i e-postmeddelandet för att logga in."
 
-#: packages/admin/src/locales/emails.ts:55
+#: packages/admin/src/locales/emails.ts:58
 msgid "Click this link to create your account:"
 msgstr "Klicka på den här länken för att skapa ditt konto:"
 
-#: packages/admin/src/locales/emails.ts:63
+#: packages/admin/src/locales/emails.ts:69
 msgid "Click this link to sign in to {siteName}:"
 msgstr "Klicka på den här länken för att logga in på {siteName}:"
 
@@ -3830,7 +3830,7 @@ msgstr ""
 #: packages/admin/src/components/editorial/MarginComments.tsx:479
 #: packages/admin/src/components/settings/transfer/labels.ts:34
 #: packages/admin/src/components/settings/transfer/labels.ts:88
-#: packages/admin/src/components/Sidebar.tsx:514
+#: packages/admin/src/components/Sidebar.tsx:511
 #: packages/admin/src/router.tsx:3051
 msgid "Comments"
 msgstr "Kommentarer"
@@ -3961,12 +3961,12 @@ msgstr "Kopplar ihop"
 msgid "content"
 msgstr "innehåll"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:402
+#: packages/admin/src/components/AdminCommandPalette.tsx:407
 #: packages/admin/src/components/comments/CommentDetail.tsx:106
 #: packages/admin/src/components/comments/CommentInbox.tsx:359
-#: packages/admin/src/components/Dashboard.tsx:634
+#: packages/admin/src/components/Dashboard.tsx:638
 #: packages/admin/src/components/SectionEditor.tsx:197
-#: packages/admin/src/components/Sidebar.tsx:459
+#: packages/admin/src/components/Sidebar.tsx:455
 #: packages/admin/src/components/Widgets.tsx:986
 #: packages/admin/src/router.tsx:622
 msgid "Content"
@@ -4050,9 +4050,9 @@ msgstr "Innehåll att importera"
 msgid "Content types"
 msgstr "Innehållstyper"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:197
+#: packages/admin/src/components/AdminCommandPalette.tsx:198
 #: packages/admin/src/components/ContentTypeList.tsx:148
-#: packages/admin/src/components/Sidebar.tsx:580
+#: packages/admin/src/components/Sidebar.tsx:577
 #: packages/admin/src/router.tsx:3642
 msgid "Content Types"
 msgstr "Innehållstyper"
@@ -4106,7 +4106,7 @@ msgid "Continue to import"
 msgstr "Fortsätt till importen"
 
 #. placeholder {0}: activeProviderEntry.label
-#: packages/admin/src/components/LoginPage.tsx:225
+#: packages/admin/src/components/LoginPage.tsx:228
 msgid "Continue with {0}."
 msgstr "Fortsätt med {0}."
 
@@ -4216,7 +4216,7 @@ msgstr "Kunde inte infoga sektionen"
 msgid "Could not load {pluralLower}."
 msgstr "Kunde inte läsa in {pluralLower}."
 
-#: packages/admin/src/components/Dashboard.tsx:396
+#: packages/admin/src/components/Dashboard.tsx:400
 msgid "Could not load dashboard data"
 msgstr "Kunde inte läsa in översiktsdata"
 
@@ -4729,7 +4729,7 @@ msgid "Custom Taxonomies"
 msgstr "Anpassade taxonomier"
 
 #: packages/admin/src/components/ContentEditor.tsx:3497
-#: packages/admin/src/components/Sidebar.tsx:797
+#: packages/admin/src/components/Sidebar.tsx:807
 msgid "Customize sidebar"
 msgstr "Anpassa sidofältet"
 
@@ -4743,11 +4743,11 @@ msgstr "Dagliga automatiska säkerhetskopior"
 msgid "Dark mode variant"
 msgstr "Variant för mörkt läge"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:135
+#: packages/admin/src/components/AdminCommandPalette.tsx:136
 #: packages/admin/src/components/ContentTypeList.tsx:413
-#: packages/admin/src/components/Dashboard.tsx:81
-#: packages/admin/src/components/Shell.tsx:91
-#: packages/admin/src/components/Sidebar.tsx:476
+#: packages/admin/src/components/Dashboard.tsx:85
+#: packages/admin/src/components/Shell.tsx:96
+#: packages/admin/src/components/Sidebar.tsx:473
 #: packages/admin/src/router.tsx:592
 msgid "Dashboard"
 msgstr "Översikt"
@@ -5340,7 +5340,7 @@ msgid "Discarding..."
 msgstr "Kasserar …"
 
 #: packages/admin/src/components/CoreUpdateBanner.tsx:76
-#: packages/admin/src/components/Dashboard.tsx:279
+#: packages/admin/src/components/Dashboard.tsx:283
 #: packages/admin/src/components/editor/ImageUploadExtension.ts:117
 #: packages/admin/src/components/editorial/MarginComments.tsx:543
 #: packages/admin/src/components/settings/ApiTokenSettings.tsx:282
@@ -5352,7 +5352,7 @@ msgstr "Stäng"
 msgid "Dismiss completed {0}"
 msgstr "Ta bort slutförd {0} från listan"
 
-#: packages/admin/src/components/Dashboard.tsx:380
+#: packages/admin/src/components/Dashboard.tsx:384
 msgid "Dismiss import suggestion"
 msgstr "Stäng importförslaget"
 
@@ -5444,7 +5444,7 @@ msgstr "Domänen togs bort"
 msgid "Domain updated"
 msgstr "Domänen uppdaterades"
 
-#: packages/admin/src/components/LoginPage.tsx:347
+#: packages/admin/src/components/LoginPage.tsx:353
 msgid "Don't have an account? <0>Sign up</0>"
 msgstr "Har du inget konto? <0>Registrera dig</0>"
 
@@ -5552,7 +5552,7 @@ msgid "draft, published, or archived"
 msgstr "utkast, publicerad eller arkiverad"
 
 #: packages/admin/src/components/ContentTypeEditor.tsx:93
-#: packages/admin/src/components/Dashboard.tsx:666
+#: packages/admin/src/components/Dashboard.tsx:670
 msgid "Drafts"
 msgstr "Utkast"
 
@@ -5692,7 +5692,7 @@ msgstr "Äldsta sparade versionen"
 #: packages/admin/src/components/Redirects.tsx:530
 #: packages/admin/src/components/RelationList.tsx:230
 #: packages/admin/src/components/Sections.tsx:513
-#: packages/admin/src/components/Shell.tsx:132
+#: packages/admin/src/components/Shell.tsx:137
 #: packages/admin/src/components/TaxonomyManager.tsx:403
 #: packages/admin/src/components/TranslationsPanel.tsx:95
 #: packages/admin/src/routes/byline-schema.tsx:427
@@ -5975,7 +5975,7 @@ msgstr "em1.…"
 msgid "Email"
 msgstr "E-post"
 
-#: packages/admin/src/components/LoginPage.tsx:130
+#: packages/admin/src/components/LoginPage.tsx:131
 #: packages/admin/src/components/SignupPage.tsx:87
 #: packages/admin/src/components/users/InviteUserModal.tsx:183
 msgid "Email address"
@@ -6881,7 +6881,7 @@ msgstr "Det gick inte att inaktivera användaren"
 msgid "Failed to discard draft"
 msgstr "Det gick inte att kassera utkastet"
 
-#: packages/admin/src/components/Dashboard.tsx:309
+#: packages/admin/src/components/Dashboard.tsx:313
 #: packages/admin/src/lib/api/dashboard.ts:76
 msgid "Failed to dismiss scheduled publication rejection"
 msgstr "Det gick inte att stänga meddelandet om stoppad schemalagd publicering"
@@ -6939,7 +6939,7 @@ msgstr "Det gick inte att hämta tillåtna domäner"
 msgid "Failed to fetch API tokens"
 msgstr "Det gick inte att hämta API-tokens"
 
-#: packages/admin/src/lib/api/client.ts:410
+#: packages/admin/src/lib/api/client.ts:404
 msgid "Failed to fetch auth mode"
 msgstr "Det gick inte att hämta autentiseringsläge"
 
@@ -7013,7 +7013,7 @@ msgstr "Det gick inte att hämta termer för posten"
 msgid "Failed to fetch fields"
 msgstr "Det gick inte att hämta fält"
 
-#: packages/admin/src/lib/api/client.ts:393
+#: packages/admin/src/lib/api/client.ts:387
 msgid "Failed to fetch manifest"
 msgstr "Det gick inte att hämta manifestet"
 
@@ -7510,8 +7510,8 @@ msgstr "Det gick inte att spara sidofältens layout"
 msgid "Failed to schedule content"
 msgstr "Det gick inte att schemalägga innehållet"
 
-#: packages/admin/src/components/LoginPage.tsx:71
-#: packages/admin/src/components/LoginPage.tsx:76
+#: packages/admin/src/components/LoginPage.tsx:72
+#: packages/admin/src/components/LoginPage.tsx:77
 msgid "Failed to send magic link"
 msgstr "Det gick inte att skicka magisk länk"
 
@@ -8061,7 +8061,7 @@ msgstr "Allmänna inställningar"
 msgid "Genres"
 msgstr "Genrer"
 
-#: packages/admin/src/components/WelcomeModal.tsx:150
+#: packages/admin/src/components/WelcomeModal.tsx:144
 msgid "Get Started"
 msgstr "Kom igång"
 
@@ -8106,7 +8106,7 @@ msgstr ""
 msgid "Go to Dashboard"
 msgstr "Gå till översikten"
 
-#: packages/admin/src/locales/emails.ts:74
+#: packages/admin/src/locales/emails.ts:86
 msgid "Go to sign-in"
 msgstr "Gå till inloggningen"
 
@@ -8259,8 +8259,8 @@ msgstr "hero, banner, cta"
 msgid "Hidden from search engines"
 msgstr "Dold för sökmotorer"
 
-#: packages/admin/src/components/Header.tsx:70
-#: packages/admin/src/components/Header.tsx:74
+#: packages/admin/src/components/Header.tsx:82
+#: packages/admin/src/components/Header.tsx:86
 msgid "Hidden from search engines until you go live"
 msgstr "Dold för sökmotorer tills du går live"
 
@@ -8300,7 +8300,7 @@ msgstr "Dölj token"
 msgid "visualEditing.hideToolbar"
 msgstr "Dölj verktygsfältet"
 
-#: packages/admin/src/components/Shell.tsx:132
+#: packages/admin/src/components/Shell.tsx:137
 msgid "Hide toolbar"
 msgstr "Dölj verktygsfältet"
 
@@ -8441,7 +8441,7 @@ msgstr "Ikonen är suddig på grund av bildgranskning"
 msgid "ID"
 msgstr "ID"
 
-#: packages/admin/src/components/LoginPage.tsx:104
+#: packages/admin/src/components/LoginPage.tsx:105
 msgid "If an account exists for <0>{email}</0>, we've sent a sign-in link."
 msgstr "Om det finns ett konto för <0>{email}</0> har vi skickat en inloggningslänk."
 
@@ -8449,9 +8449,9 @@ msgstr "Om det finns ett konto för <0>{email}</0> har vi skickat en inloggnings
 msgid "If the site can't be reached from the internet yet, for example on localhost or behind a login, you can use the address without the check."
 msgstr "Om webbplatsen inte kan nås från internet ännu, till exempel på localhost eller bakom en inloggning, kan du använda adressen utan kontrollen."
 
-#: packages/admin/src/locales/emails.ts:67
-msgid "If you didn't request this, you can safely ignore this email."
-msgstr "Om du inte har begärt det kan du bortse från det här e-postmeddelandet."
+#: packages/admin/src/locales/emails.ts:73
+msgid "If you didn't request this, you can safely ignore this email. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/editor/BlockMenu.tsx:51
 #: packages/admin/src/components/PortableTextEditor.tsx:633
@@ -8559,9 +8559,9 @@ msgstr "Implicit TLS"
 msgid "Implicit TLS (port 465)"
 msgstr "Implicit TLS (port 465)"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:239
+#: packages/admin/src/components/AdminCommandPalette.tsx:240
 #: packages/admin/src/components/settings/transfer/ImportSection.tsx:210
-#: packages/admin/src/components/Sidebar.tsx:606
+#: packages/admin/src/components/Sidebar.tsx:607
 #: packages/admin/src/components/WordPressImport.tsx:793
 msgid "Import"
 msgstr "Importera"
@@ -8571,7 +8571,7 @@ msgstr "Importera"
 msgid "Import {0}"
 msgstr "Importera {0}"
 
-#: packages/admin/src/components/Dashboard.tsx:372
+#: packages/admin/src/components/Dashboard.tsx:376
 msgid "Import a site package"
 msgstr "Importera ett webbplatspaket"
 
@@ -9163,7 +9163,7 @@ msgid "Landscape"
 msgstr "Liggande"
 
 #: packages/admin/src/components/editor/CodeBlockNode.tsx:286
-#: packages/admin/src/components/LoginPage.tsx:360
+#: packages/admin/src/components/LoginPage.tsx:370
 #: packages/admin/src/components/Settings.tsx:155
 #: packages/admin/src/components/Settings.tsx:169
 msgid "Language"
@@ -9643,7 +9643,7 @@ msgstr "Låst eftersom fältet har lagrade värden. Ta bort värdena (eller fäl
 msgid "Log in"
 msgstr "Logga in"
 
-#: packages/admin/src/components/Header.tsx:136
+#: packages/admin/src/components/Header.tsx:148
 msgid "Log out"
 msgstr "Logga ut"
 
@@ -9683,7 +9683,7 @@ msgstr "Huvudbibliotek"
 msgid "Main Sidebar"
 msgstr "Huvudsidofält"
 
-#: packages/admin/src/components/Sidebar.tsx:460
+#: packages/admin/src/components/Sidebar.tsx:456
 msgid "Manage"
 msgstr "Hantera"
 
@@ -9821,7 +9821,7 @@ msgstr "MDX"
 #: packages/admin/src/components/Settings.tsx:75
 #: packages/admin/src/components/settings/transfer/labels.ts:17
 #: packages/admin/src/components/settings/transfer/labels.ts:84
-#: packages/admin/src/components/Sidebar.tsx:501
+#: packages/admin/src/components/Sidebar.tsx:498
 #: packages/admin/src/components/WordPressImport.tsx:807
 #: packages/admin/src/components/WordPressImport.tsx:1214
 #: packages/admin/src/components/WordPressImport.tsx:1407
@@ -9865,7 +9865,7 @@ msgstr "Media i den här mappen flyttas tillbaka till huvudbiblioteket. Inga fil
 msgid "visualEditing.mediaLibrary"
 msgstr "Mediebibliotek"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:166
+#: packages/admin/src/components/AdminCommandPalette.tsx:167
 #: packages/admin/src/components/MediaLibrary.tsx:780
 msgid "Media Library"
 msgstr "Mediebibliotek"
@@ -9979,10 +9979,10 @@ msgstr "Menyordningen har uppdaterats."
 msgid "Menu renamed"
 msgstr "Menyn har fått nytt namn"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:173
+#: packages/admin/src/components/AdminCommandPalette.tsx:174
 #: packages/admin/src/components/MenuList.tsx:159
 #: packages/admin/src/components/settings/transfer/labels.ts:28
-#: packages/admin/src/components/Sidebar.tsx:522
+#: packages/admin/src/components/Sidebar.tsx:519
 #: packages/admin/src/components/WordPressImport.tsx:1218
 #: packages/admin/src/router.tsx:3530
 msgid "Menus"
@@ -10083,7 +10083,7 @@ msgstr "Månadsvis"
 msgid "Monthly/yearly archives"
 msgstr "Månads-/årsarkiv"
 
-#: packages/admin/src/components/Dashboard.tsx:442
+#: packages/admin/src/components/Dashboard.tsx:446
 msgid "More"
 msgstr ""
 
@@ -10315,7 +10315,7 @@ msgstr "Flyttar {label} till position {0} av {1}."
 msgid "Moving {label} was cancelled."
 msgstr "Flytten av {label} avbröts."
 
-#: packages/admin/src/components/Dashboard.tsx:362
+#: packages/admin/src/components/Dashboard.tsx:366
 msgid "Moving from another EmDash site?"
 msgstr "Flyttar du från en annan EmDash-webbplats?"
 
@@ -10369,7 +10369,7 @@ msgstr "Namnge sektionen och lägg sedan till innehållet i redigeraren."
 msgid "Navigate"
 msgstr "Navigera"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:364
+#: packages/admin/src/components/AdminCommandPalette.tsx:369
 #: packages/admin/src/components/ContentTypeEditor.tsx:580
 #: packages/admin/src/components/settings/SidebarsSettings.tsx:109
 msgid "Navigation"
@@ -10378,6 +10378,10 @@ msgstr "Navigering"
 #: packages/admin/src/components/settings/SidebarsSettings.tsx:64
 msgid "Navigation reset"
 msgstr "Navigeringen har återställts"
+
+#: packages/admin/src/components/SupportLink.tsx:17
+msgid "Need help? Contact {supportLabel}"
+msgstr ""
 
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:458
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:462
@@ -10443,7 +10447,7 @@ msgstr "Ny innehållstyp"
 msgid "New domain"
 msgstr "Ny domän"
 
-#: packages/admin/src/components/Dashboard.tsx:450
+#: packages/admin/src/components/Dashboard.tsx:454
 msgid "New entry"
 msgstr ""
 
@@ -10482,7 +10486,7 @@ msgstr "Ny återanvändbar profil"
 msgid "New section"
 msgstr "Ny sektion"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:503
+#: packages/admin/src/components/AdminCommandPalette.tsx:508
 msgid "new tab"
 msgstr "ny flik"
 
@@ -10628,7 +10632,7 @@ msgstr "Inga skribenter ännu"
 msgid "No changes"
 msgstr "Inga ändringar"
 
-#: packages/admin/src/components/Dashboard.tsx:639
+#: packages/admin/src/components/Dashboard.tsx:643
 msgid "No collections configured"
 msgstr "Inga samlingar konfigurerade"
 
@@ -10692,7 +10696,7 @@ msgstr "Ingen e-postleverantör konfigurerad. Dela länken manuellt."
 msgid "No EmDash users found"
 msgstr "Inga EmDash-användare hittades"
 
-#: packages/admin/src/components/Dashboard.tsx:658
+#: packages/admin/src/components/Dashboard.tsx:662
 msgid "No entries"
 msgstr ""
 
@@ -10893,7 +10897,7 @@ msgstr "Inga tillägg matchar ”{debouncedQuery}”."
 msgid "No public URL available"
 msgstr "Ingen offentlig URL tillgänglig"
 
-#: packages/admin/src/components/Dashboard.tsx:733
+#: packages/admin/src/components/Dashboard.tsx:737
 msgid "No recent activity"
 msgstr "Ingen senaste aktivitet"
 
@@ -10932,7 +10936,7 @@ msgstr "Inga resultat för ”{activeSearch}”"
 msgid "No results for \"{debouncedQuery}\". Try a different search term."
 msgstr "Inga resultat för ”{debouncedQuery}”. Försök med ett annat sökord."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:489
+#: packages/admin/src/components/AdminCommandPalette.tsx:494
 #: packages/admin/src/components/Settings.tsx:179
 msgid "No results found"
 msgstr "Inga resultat hittades"
@@ -11222,7 +11226,7 @@ msgstr "Öppna konfigurationen"
 msgid "Open the dashboard"
 msgstr "Öppna översikten"
 
-#: packages/admin/src/locales/emails.ts:73
+#: packages/admin/src/locales/emails.ts:85
 msgid "Open the sign-in page at the new address:"
 msgstr "Öppna inloggningssidan på den nya adressen:"
 
@@ -11289,7 +11293,7 @@ msgid "or connect by URL"
 msgstr "eller anslut via URL"
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:102
-#: packages/admin/src/components/LoginPage.tsx:282
+#: packages/admin/src/components/LoginPage.tsx:288
 #: packages/admin/src/components/SetupWizard.tsx:370
 msgid "Or continue with"
 msgstr "Eller fortsätt med"
@@ -11366,7 +11370,7 @@ msgstr "Försenad · {lateness}"
 msgid "Overrides the page title in search engine results"
 msgstr "Åsidosätter sidtiteln i sökmotorresultat"
 
-#: packages/admin/src/components/Dashboard.tsx:541
+#: packages/admin/src/components/Dashboard.tsx:545
 msgid "Overview"
 msgstr ""
 
@@ -11486,7 +11490,7 @@ msgstr "Passkeys ({0})"
 msgid "Passkeys are a secure, passwordless way to sign in to your account. You can register multiple passkeys for different devices."
 msgstr "Passkeys är ett säkert, lösenordsfritt sätt att logga in på ditt konto. Du kan registrera flera passkeys för olika enheter."
 
-#: packages/admin/src/locales/emails.ts:75
+#: packages/admin/src/locales/emails.ts:87
 msgid "Passkeys from the old address don't work there. Sign in with an email link, then add a passkey in Security settings."
 msgstr "Passkeys från den gamla adressen fungerar inte där. Logga in med en e-postlänk och lägg sedan till en passkey i säkerhetsinställningarna."
 
@@ -11697,7 +11701,7 @@ msgstr "Tillägget ”{id}” hittades inte på marknadsplatsen"
 msgid "Plugin \"{pluginId}\" not found"
 msgstr "Tillägget ”{pluginId}” hittades inte"
 
-#: packages/admin/src/lib/api/client.ts:93
+#: packages/admin/src/lib/api/client.ts:94
 msgid "Plugin {pluginId} rejected the save: {reason}"
 msgstr "Tillägget {pluginId} stoppade sparandet: {reason}"
 
@@ -11748,6 +11752,10 @@ msgstr "Tilläggsfel ({0})"
 #: packages/admin/src/lib/api/marketplace.ts:120
 msgid "Plugin installation requires explicit consent"
 msgstr "Installation av tillägg kräver uttryckligt samtycke"
+
+#: packages/admin/src/components/Shell.tsx:217
+msgid "Plugin installs and the developer registry are turned off for this site."
+msgstr ""
 
 #: packages/admin/src/router.tsx:3444
 msgid "Plugin Marketplace"
@@ -11836,11 +11844,11 @@ msgstr "Tillägg uppdaterat"
 msgid "Plugin widget error"
 msgstr "Fel i tilläggswidget"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:231
+#: packages/admin/src/components/AdminCommandPalette.tsx:232
 #: packages/admin/src/components/PluginManager.tsx:186
 #: packages/admin/src/components/PluginManager.tsx:195
 #: packages/admin/src/components/PluginManager.tsx:205
-#: packages/admin/src/components/Sidebar.tsx:462
+#: packages/admin/src/components/Sidebar.tsx:458
 #: packages/admin/src/components/Sidebar.tsx:588
 #: packages/admin/src/router.tsx:3386
 msgid "Plugins"
@@ -12092,7 +12100,7 @@ msgstr "Publicerad"
 #: packages/admin/src/components/ContentList.tsx:1086
 #: packages/admin/src/components/ContentStatusBadge.tsx:59
 #: packages/admin/src/components/ContentTypeEditor.tsx:666
-#: packages/admin/src/components/Dashboard.tsx:664
+#: packages/admin/src/components/Dashboard.tsx:668
 #: packages/admin/src/components/revisions/RevisionList.tsx:268
 #: packages/admin/src/components/revisions/RevisionViewBar.tsx:164
 #: packages/admin/src/router.tsx:1992
@@ -12284,7 +12292,7 @@ msgstr "Bygger om sökindex och cacheminnen"
 msgid "Receipt digest"
 msgstr "Kvittots kontrollsumma"
 
-#: packages/admin/src/components/Dashboard.tsx:728
+#: packages/admin/src/components/Dashboard.tsx:732
 msgid "Recent Activity"
 msgstr "Senaste aktivitet"
 
@@ -12338,7 +12346,7 @@ msgstr "Omdirigerar till inloggning …"
 #: packages/admin/src/components/Redirects.tsx:747
 #: packages/admin/src/components/settings/transfer/labels.ts:33
 #: packages/admin/src/components/settings/transfer/labels.ts:90
-#: packages/admin/src/components/Sidebar.tsx:529
+#: packages/admin/src/components/Sidebar.tsx:526
 #: packages/admin/src/router.tsx:3572
 msgid "Redirects"
 msgstr "Omdirigeringar"
@@ -12382,7 +12390,7 @@ msgstr "Uppdatera status"
 msgid "Refresh status before continuing."
 msgstr "Uppdatera statusen innan du fortsätter."
 
-#: packages/admin/src/components/Dashboard.tsx:397
+#: packages/admin/src/components/Dashboard.tsx:401
 msgid "Refresh the page or try again."
 msgstr "Uppdatera sidan eller försök igen."
 
@@ -12409,7 +12417,7 @@ msgstr "Registreringen avbröts eller tog för lång tid. Försök igen."
 
 #: packages/admin/src/components/PluginManager.tsx:223
 #: packages/admin/src/components/PluginManager.tsx:477
-#: packages/admin/src/components/Sidebar.tsx:597
+#: packages/admin/src/components/Sidebar.tsx:598
 #: packages/admin/src/router.tsx:3401
 msgid "Registry"
 msgstr "Register"
@@ -12867,7 +12875,7 @@ msgstr "Kodarkiv"
 msgid "Request a new link"
 msgstr "Begär en ny länk"
 
-#: packages/admin/src/lib/api/client.ts:381
+#: packages/admin/src/lib/api/client.ts:375
 msgid "Request failed"
 msgstr "Begäran misslyckades"
 
@@ -13495,7 +13503,7 @@ msgstr "Schemalagd"
 msgid "Scheduled changes"
 msgstr "Schemalagda ändringar"
 
-#: packages/admin/src/components/Dashboard.tsx:234
+#: packages/admin/src/components/Dashboard.tsx:238
 msgid "Scheduled content was not published"
 msgstr "Schemalagt innehåll publicerades inte"
 
@@ -13513,7 +13521,7 @@ msgstr "Schemalagd till {0}"
 msgid "Scheduled publication"
 msgstr "Schemalagd publicering"
 
-#: packages/admin/src/components/Dashboard.tsx:317
+#: packages/admin/src/components/Dashboard.tsx:321
 msgid "Scheduled publishing needs attention"
 msgstr "Schemalagd publicering behöver åtgärdas"
 
@@ -13704,7 +13712,7 @@ msgstr "Sök eller skapa {label} …"
 msgid "Search or type a URL"
 msgstr "Sök eller skriv en URL"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:462
+#: packages/admin/src/components/AdminCommandPalette.tsx:467
 msgid "Search pages and content..."
 msgstr "Sök i sidor och innehåll …"
 
@@ -13806,11 +13814,11 @@ msgstr "Sektionen hittades inte"
 msgid "Section title"
 msgstr "Sektionstitel"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:189
+#: packages/admin/src/components/AdminCommandPalette.tsx:190
 #: packages/admin/src/components/Sections.tsx:218
 #: packages/admin/src/components/settings/transfer/labels.ts:32
 #: packages/admin/src/components/settings/transfer/labels.ts:93
-#: packages/admin/src/components/Sidebar.tsx:543
+#: packages/admin/src/components/Sidebar.tsx:540
 #: packages/admin/src/router.tsx:3579
 msgid "Sections"
 msgstr "Sektioner"
@@ -13864,8 +13872,8 @@ msgstr "Säkerhetskontakter"
 msgid "Security error. Make sure you're on a secure connection."
 msgstr "Säkerhetsfel. Kontrollera att du använder en säker anslutning."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:263
-#: packages/admin/src/components/Header.tsx:120
+#: packages/admin/src/components/AdminCommandPalette.tsx:264
+#: packages/admin/src/components/Header.tsx:132
 #: packages/admin/src/components/Settings.tsx:86
 #: packages/admin/src/components/settings/SecuritySettings.tsx:93
 #: packages/admin/src/components/settings/SecuritySettings.tsx:115
@@ -14107,7 +14115,7 @@ msgstr "Skicka e-post"
 msgid "Send Invite"
 msgstr "Skicka inbjudan"
 
-#: packages/admin/src/components/LoginPage.tsx:153
+#: packages/admin/src/components/LoginPage.tsx:154
 msgid "Send magic link"
 msgstr "Skicka magisk länk"
 
@@ -14135,7 +14143,7 @@ msgstr "Avsändaradress (valfri)"
 msgid "Sender name (optional)"
 msgstr "Avsändarnamn (valfritt)"
 
-#: packages/admin/src/components/LoginPage.tsx:153
+#: packages/admin/src/components/LoginPage.tsx:154
 #: packages/admin/src/components/settings/EmailSettings.tsx:410
 #: packages/admin/src/components/settings/GeneralSettings.tsx:662
 #: packages/admin/src/components/SignupPage.tsx:109
@@ -14235,13 +14243,13 @@ msgstr "Konfigureras"
 msgid "Setting up..."
 msgstr "Konfigurerar …"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:247
+#: packages/admin/src/components/AdminCommandPalette.tsx:248
 #: packages/admin/src/components/ContentEditor.tsx:3394
 #: packages/admin/src/components/ContentTypeEditor.tsx:485
-#: packages/admin/src/components/Header.tsx:128
+#: packages/admin/src/components/Header.tsx:140
 #: packages/admin/src/components/PluginManager.tsx:560
 #: packages/admin/src/components/Settings.tsx:47
-#: packages/admin/src/components/Sidebar.tsx:611
+#: packages/admin/src/components/Sidebar.tsx:612
 #: packages/admin/src/components/WordPressImport.tsx:1878
 #: packages/admin/src/router.tsx:3221
 msgid "Settings"
@@ -14379,8 +14387,9 @@ msgstr "Visar en knapp för att skapa en ny post"
 msgid "Sidebars"
 msgstr "Sidofält"
 
+#: packages/admin/src/components/LoginPage.tsx:256
 #: packages/admin/src/components/SignupPage.tsx:466
-#: packages/admin/src/locales/emails.ts:65
+#: packages/admin/src/locales/emails.ts:71
 #: packages/auth-atproto/src/admin.tsx:112
 #: packages/auth-atproto/src/admin.tsx:201
 msgid "Sign in"
@@ -14395,32 +14404,28 @@ msgstr "Logga in"
 msgid "Sign in instead"
 msgstr "Logga in istället"
 
-#: packages/admin/src/locales/emails.ts:62
+#: packages/admin/src/locales/emails.ts:68
 msgid "Sign in to {siteName}"
 msgstr "Logga in på {siteName}"
 
-#: packages/admin/src/components/LoginPage.tsx:253
-msgid "Sign in to your site"
-msgstr "Logga in på din webbplats"
-
 #. placeholder {0}: activeProviderEntry.label ?? activeProvider
 #. placeholder {0}: provider.label
-#: packages/admin/src/components/LoginPage.tsx:252
+#: packages/admin/src/components/LoginPage.tsx:255
 #: packages/admin/src/components/SetupWizard.tsx:328
 msgid "Sign in with {0}"
 msgstr "Logga in med {0}"
 
-#: packages/admin/src/components/LoginPage.tsx:250
+#: packages/admin/src/components/LoginPage.tsx:253
 #: packages/admin/src/components/MagicLinkConfirmPage.tsx:63
 msgid "Sign in with email"
 msgstr "Logga in med e-post"
 
-#: packages/admin/src/components/LoginPage.tsx:311
+#: packages/admin/src/components/LoginPage.tsx:317
 msgid "Sign in with email link"
 msgstr "Logga in med e-postlänk"
 
 #: packages/admin/src/components/auth/PasskeyLogin.tsx:134
-#: packages/admin/src/components/LoginPage.tsx:273
+#: packages/admin/src/components/LoginPage.tsx:279
 msgid "Sign in with Passkey"
 msgstr "Logga in med passkey"
 
@@ -14534,7 +14539,7 @@ msgstr "Webbplatstitel och slogan"
 msgid "Site title is required"
 msgstr "Webbplatstitel krävs"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:255
+#: packages/admin/src/components/AdminCommandPalette.tsx:256
 msgid "Site Transfer"
 msgstr "Webbplatsflytt"
 
@@ -14806,7 +14811,7 @@ msgstr "Kvadrat (1:1)"
 msgid "Stable identifier for your site, such as primary or footer."
 msgstr "Stabil identifierare för webbplatsen, till exempel primary eller footer."
 
-#: packages/admin/src/components/Header.tsx:52
+#: packages/admin/src/components/Header.tsx:55
 #: packages/admin/src/components/settings/GeneralSettings.tsx:114
 msgid "Staging"
 msgstr "Testläge"
@@ -14887,7 +14892,7 @@ msgstr "Status"
 msgid "Status code"
 msgstr "Statuskod"
 
-#: packages/admin/src/components/Dashboard.tsx:800
+#: packages/admin/src/components/Dashboard.tsx:804
 msgid "Status: {status}"
 msgstr "Status: {status}"
 
@@ -15038,7 +15043,7 @@ msgstr "Tabeller kan inte klistras in i listor eller citat. Klistra in tabellen 
 msgid "Tagline"
 msgstr "Slogan"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:214
+#: packages/admin/src/components/AdminCommandPalette.tsx:215
 #: packages/admin/src/components/Widgets.tsx:159
 msgid "Tags"
 msgstr "Taggar"
@@ -15381,7 +15386,7 @@ msgstr "Den senaste exporten misslyckades"
 msgid "The latest media request failed. Showing the previous page."
 msgstr "Den senaste mediebegäran misslyckades. Visar föregående sida."
 
-#: packages/admin/src/components/LoginPage.tsx:116
+#: packages/admin/src/components/LoginPage.tsx:117
 #: packages/admin/src/components/SignupPage.tsx:159
 msgid "The link will expire in 15 minutes."
 msgstr "Länken går ut om 15 minuter."
@@ -15942,7 +15947,7 @@ msgstr ""
 msgid "This link can't be used. Enter a web address, such as https://example.com."
 msgstr "Länken går inte att använda. Ange en webbadress, till exempel https://example.com."
 
-#: packages/admin/src/locales/emails.ts:66
+#: packages/admin/src/locales/emails.ts:72
 msgid "This link expires in 15 minutes."
 msgstr "Länken går ut om 15 minuter."
 
@@ -15950,9 +15955,9 @@ msgstr "Länken går ut om 15 minuter."
 msgid "This link expires in 7 days and can only be used once."
 msgstr "Länken går ut om 7 dagar och kan bara användas en gång."
 
-#: packages/admin/src/locales/emails.ts:58
-msgid "This link expires in 7 days."
-msgstr "Länken går ut om 7 dagar."
+#: packages/admin/src/locales/emails.ts:61
+msgid "This link expires in 7 days. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/WordPressImport.tsx:987
 msgid "This may take a while for large exports."
@@ -15982,6 +15987,10 @@ msgstr "Det här paketet kräver funktioner som den här versionen av EmDash int
 #: packages/admin/src/components/settings/transfer/labels.ts:189
 msgid "This package was made by a newer or different version of EmDash."
 msgstr "Det här paketet skapades med en nyare eller annan version av EmDash."
+
+#: packages/admin/src/components/Shell.tsx:215
+msgid "This page is hidden"
+msgstr ""
 
 #: packages/admin/src/components/auth/PasskeyRegistration.tsx:429
 msgid "This passkey is already registered on this device."
@@ -16106,7 +16115,7 @@ msgstr "Den här webbplatsen kan inte ta emot en import"
 msgid "This site has no content yet, so it can receive an import. Choose a .emdash package file. It is checked in your browser and uploaded in parts; nothing on this site changes until you review and confirm the import."
 msgstr "Den här webbplatsen har inget innehåll ännu, så den kan ta emot en import. Välj en .emdash-paketfil. Filen kontrolleras i webbläsaren och laddas upp i delar. Inget på webbplatsen ändras förrän du har granskat och bekräftat importen."
 
-#: packages/admin/src/components/Dashboard.tsx:363
+#: packages/admin/src/components/Dashboard.tsx:367
 msgid "This site has no content yet, so you can import a .emdash package exported from another EmDash site."
 msgstr "Webbplatsen har inget innehåll ännu, så du kan importera ett .emdash-paket som exporterats från en annan EmDash-webbplats."
 
@@ -16227,7 +16236,7 @@ msgstr "Titel (verktygstips)"
 msgid "Title Separator"
 msgstr "Titelavgränsare"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:507
+#: packages/admin/src/components/AdminCommandPalette.tsx:512
 msgid "to close"
 msgstr "för att stänga"
 
@@ -16239,7 +16248,7 @@ msgstr "Använd <0>Flytt</0> för att flytta en webbplats till en annan EmDash-i
 msgid "To pick up an item, press Space or Enter. Use the up and down arrow keys to move it, then press Space or Enter to drop it, or Escape to cancel. Alt with the up or down arrow moves it one place right away."
 msgstr "Tryck på blanksteg eller Enter för att plocka upp ett objekt. Flytta det med uppåt- och nedåtpilen och tryck sedan på blanksteg eller Enter för att släppa det eller på Escape för att avbryta. Alt tillsammans med uppåt- eller nedåtpilen flyttar det ett steg direkt."
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:497
+#: packages/admin/src/components/AdminCommandPalette.tsx:502
 msgid "to select"
 msgstr "för att välja"
 
@@ -16715,7 +16724,7 @@ msgid "Until {0}"
 msgstr "Till {0}"
 
 #: packages/admin/src/components/BlockListField.tsx:401
-#: packages/admin/src/components/Dashboard.tsx:742
+#: packages/admin/src/components/Dashboard.tsx:746
 #: packages/admin/src/components/MediaUsedIn.tsx:320
 msgid "Untitled"
 msgstr "Utan titel"
@@ -16887,7 +16896,7 @@ msgstr "Ladda upp filer hit eller flytta media hit från Mediedetaljer."
 msgid "Upload images, videos, and documents to keep reusable assets in one place."
 msgstr "Ladda upp bilder, videor och dokument för att samla återanvändbara mediefiler på ett ställe."
 
-#: packages/admin/src/components/Dashboard.tsx:479
+#: packages/admin/src/components/Dashboard.tsx:483
 msgid "Upload Media"
 msgstr "Ladda upp media"
 
@@ -17089,7 +17098,7 @@ msgstr "Använd URL"
 msgid "Use your device's biometric authentication, security key, or PIN to sign in."
 msgstr "Använd enhetens biometriska autentisering, säkerhetsnyckel eller PIN-kod för att logga in."
 
-#: packages/admin/src/components/LoginPage.tsx:227
+#: packages/admin/src/components/LoginPage.tsx:230
 msgid "Use your registered passkey to sign in securely."
 msgstr "Använd din registrerade passkey för att logga in säkert."
 
@@ -17124,8 +17133,8 @@ msgid "Used to identify this section. Lowercase letters, numbers, and hyphens on
 msgstr "Används för att identifiera sektionen. Endast gemener, siffror och bindestreck."
 
 #: packages/admin/src/components/DeviceAuthorizePage.tsx:331
-#: packages/admin/src/components/Header.tsx:47
-#: packages/admin/src/components/Header.tsx:108
+#: packages/admin/src/components/Header.tsx:50
+#: packages/admin/src/components/Header.tsx:120
 #: packages/admin/src/components/users/UserList.tsx:97
 msgid "User"
 msgstr "Användare"
@@ -17160,8 +17169,8 @@ msgstr "Användaren hittades inte: {id}"
 msgid "Username"
 msgstr "Användarnamn"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:223
-#: packages/admin/src/components/Sidebar.tsx:585
+#: packages/admin/src/components/AdminCommandPalette.tsx:224
+#: packages/admin/src/components/Sidebar.tsx:582
 #: packages/admin/src/components/users/UserList.tsx:64
 #: packages/admin/src/router.tsx:3601
 msgid "Users"
@@ -17304,8 +17313,8 @@ msgstr "Visa publicerad"
 msgid "View setup"
 msgstr "Visa konfigurationen"
 
-#: packages/admin/src/components/Header.tsx:83
-#: packages/admin/src/components/Header.tsx:86
+#: packages/admin/src/components/Header.tsx:95
+#: packages/admin/src/components/Header.tsx:98
 msgid "View Site"
 msgstr "Visa webbplats"
 
@@ -17401,7 +17410,7 @@ msgstr "Vi kunde inte ansluta till en WordPress-webbplats på {0}. Det kan betyd
 msgid "We'll check what import options are available for your site."
 msgstr "Vi kontrollerar vilka importalternativ som är tillgängliga för din webbplats."
 
-#: packages/admin/src/components/LoginPage.tsx:220
+#: packages/admin/src/components/LoginPage.tsx:223
 msgid "We'll send you a link to sign in without a password."
 msgstr "Vi skickar en länk så att du kan logga in utan lösenord."
 
@@ -17428,21 +17437,13 @@ msgstr "Webbplats"
 msgid "Website URL"
 msgstr "Webbplats-URL"
 
-#: packages/admin/src/components/WelcomeModal.tsx:106
+#: packages/admin/src/components/WelcomeModal.tsx:104
 msgid "Welcome to {siteName}, {firstName}!"
 msgstr "Välkommen till {siteName}, {firstName}!"
 
-#: packages/admin/src/components/WelcomeModal.tsx:107
+#: packages/admin/src/components/WelcomeModal.tsx:105
 msgid "Welcome to {siteName}!"
 msgstr "Välkommen till {siteName}!"
-
-#: packages/admin/src/components/WelcomeModal.tsx:110
-msgid "Welcome to EmDash, {firstName}!"
-msgstr "Välkommen till EmDash, {firstName}!"
-
-#: packages/admin/src/components/WelcomeModal.tsx:110
-msgid "Welcome to EmDash!"
-msgstr "Välkommen till EmDash!"
 
 #: packages/admin/src/components/RelationForm.tsx:362
 msgid "What each side is called. These name the fields bound to this relationship."
@@ -17594,11 +17595,11 @@ msgstr "Widgettitel"
 msgid "Widget updated"
 msgstr "Widget uppdaterad"
 
-#: packages/admin/src/components/AdminCommandPalette.tsx:181
+#: packages/admin/src/components/AdminCommandPalette.tsx:182
 #: packages/admin/src/components/PluginManager.tsx:508
 #: packages/admin/src/components/settings/transfer/labels.ts:31
 #: packages/admin/src/components/settings/transfer/labels.ts:91
-#: packages/admin/src/components/Sidebar.tsx:536
+#: packages/admin/src/components/Sidebar.tsx:533
 #: packages/admin/src/components/Widgets.tsx:456
 #: packages/admin/src/components/WordPressImport.tsx:1226
 #: packages/admin/src/router.tsx:3564
@@ -17850,8 +17851,8 @@ msgid "You've been invited to {siteName}"
 msgstr "Du har bjudits in till {siteName}"
 
 #: packages/admin/src/locales/emails.ts:54
-msgid "You've been invited to join {siteName}."
-msgstr "Du har bjudits in att gå med i {siteName}."
+msgid "You've been invited to join {siteName}. Need help? Contact Modern Zen Support at https://modernzen.co."
+msgstr ""
 
 #: packages/admin/src/components/InviteAcceptPage.tsx:54
 msgid "You've been invited!"

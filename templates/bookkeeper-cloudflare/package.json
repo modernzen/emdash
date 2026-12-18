@@ -1,0 +1,35 @@
+{
+	"name": "@emdash-cms/template-bookkeeper-cloudflare",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"description": "Modern Zen bookkeeper site starter for Cloudflare Workers",
+	"emdash": {
+		"seed": "seed/seed.json"
+	},
+	"scripts": {
+		"dev": "astro dev",
+		"build": "astro build",
+		"preview": "astro preview",
+		"deploy": "astro build && wrangler deploy",
+		"typecheck": "astro check",
+		"seed:build": "node scripts/build-seed.mjs",
+		"test": "node --test scripts/build-seed.test.mjs src/lib/quote.test.mjs"
+	},
+	"dependencies": {
+		"@astrojs/cloudflare": "catalog:",
+		"@astrojs/react": "catalog:",
+		"@emdash-cms/admin": "workspace:*",
+		"@emdash-cms/cloudflare": "workspace:*",
+		"astro": "catalog:",
+		"emdash": "workspace:*",
+		"react": "catalog:",
+		"react-dom": "catalog:"
+	},
+	"devDependencies": {
+		"@astrojs/check": "catalog:",
+		"@cloudflare/workers-types": "catalog:",
+		"lightningcss": "catalog:",
+		"wrangler": "catalog:"
+	}
+}

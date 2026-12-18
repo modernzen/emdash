@@ -22,6 +22,7 @@ void test("sync includes the license in the repository and standalone templates"
 			"portfolio-cloudflare",
 			"starter",
 			"starter-cloudflare",
+			"bookkeeper-cloudflare",
 		];
 
 		// Repeat the sync to exercise cleanup of generated template files.

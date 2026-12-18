@@ -1,0 +1,36 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadFaqs, faqItems } from "../lib/load-content";
+
+const faqResult = await loadFaqs();
+if (faqResult.error) throw faqResult.error;
+if (Astro.cache?.enabled) Astro.cache.set(faqResult.cacheHint);
+
+const faqs = faqItems(faqResult.entries);
+const schema = {
+	"@context": "https://schema.org",
+	"@type": "FAQPage",
+	mainEntity: faqs.map((faq) => ({
+		"@type": "Question",
+		name: faq.question,
+		acceptedAnswer: { "@type": "Answer", text: faq.answer },
+	})),
+};
+---
+
+<Base title="FAQ" description="Common questions about monthly bookkeeping, software, and scope." jsonLd={schema}>
+	<section class="section wrap">
+		<p class="eyebrow">FAQ</p>
+		<h1>Questions clients ask first</h1>
+		<div class="faq">
+			{
+				faqs.map((faq) => (
+					<details>
+						<summary {...faq.edit?.question}>{faq.question}</summary>
+						<p {...faq.edit?.answer}>{faq.answer}</p>
+					</details>
+				))
+			}
+		</div>
+	</section>
+</Base>

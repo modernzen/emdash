@@ -30,6 +30,15 @@
  * Overrides kumo CSS custom properties with classic CMS admin values.
  * Applied via data-theme="classic" on <html> so portals inherit too.
  */
+/*
+ * Modern Zen accent. AdminBrandingEffects sets this inline from accentColor.
+ */
+:root,
+[data-theme="classic"] {
+	--color-kumo-brand: #1f6f5b;
+	--mz-brand: #1f6f5b;
+}
+
 [data-theme="classic"]:not([data-mode="dark"]) {
 	/* Surfaces */
 	--color-kumo-canvas: oklch(98.75% 0 0);

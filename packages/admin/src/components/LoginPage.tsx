@@ -27,6 +27,7 @@ import { SUPPORTED_LOCALES } from "../locales/index.js";
 import { useLocale } from "../locales/useLocale.js";
 import { PasskeyLogin } from "./auth/PasskeyLogin";
 import { BrandLogo } from "./Logo.js";
+import { SupportLink } from "./SupportLink.js";
 
 // ============================================================================
 // Types
@@ -169,7 +170,9 @@ export function LoginPage({ redirectUrl = "/_emdash/admin" }: LoginPageProps) {
 	const safeRedirectUrl = sanitizeRedirectUrl(redirectUrl);
 	const { t } = useLingui();
 	const { locale, setLocale } = useLocale();
-	const { logo: brandLogo, siteName: brandSiteName } = useAdminBranding();
+	const branding = useAdminBranding();
+	const brandLogo = branding.logoUrl;
+	const brandSiteName = branding.siteName;
 	const [method, setMethod] = React.useState<LoginMethod>("passkey");
 	const [urlError, setUrlError] = React.useState<string | null>(null);
 	const [activeProvider, setActiveProvider] = React.useState<string | null>(null);
@@ -250,8 +253,11 @@ export function LoginPage({ redirectUrl = "/_emdash/admin" }: LoginPageProps) {
 							? t`Sign in with email`
 							: activeProviderEntry
 								? t`Sign in with ${activeProviderEntry.label ?? activeProvider}`
-								: t`Sign in to your site`}
+								: t`Sign in`}
 					</h1>
+					{branding.clientName && branding.clientName !== branding.productName ? (
+						<p className="mt-1 text-sm text-kumo-subtle">{branding.productName}</p>
+					) : null}
 				</div>
 
 				{/* Error from URL (provider failure) */}
@@ -352,6 +358,10 @@ export function LoginPage({ redirectUrl = "/_emdash/admin" }: LoginPageProps) {
 						</Trans>
 					</p>
 				)}
+
+				<p className="mt-6 text-center text-sm text-kumo-subtle">
+					<SupportLink className="text-kumo-link hover:underline" />
+				</p>
 
 				{/* Language selector — only shown when multiple locales are available */}
 				{SUPPORTED_LOCALES.length > 1 && (

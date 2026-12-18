@@ -147,6 +147,18 @@ export function LogoLockup({ className, ...props }: React.SVGProps<SVGSVGElement
 	);
 }
 
+const DEFAULT_WORDMARK = "Modern Zen CMS";
+
+/** Sage square mark used when a site has not set its own logo. */
+export function ModernZenMark(props: React.SVGProps<SVGSVGElement>) {
+	return (
+		<svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
+			<rect x="1.5" y="1.5" width="29" height="29" rx="8" stroke="currentColor" strokeWidth="2" />
+			<path d="M8 16.5h16" stroke="currentColor" strokeWidth="2.25" strokeLinecap="round" />
+		</svg>
+	);
+}
+
 interface BrandLogoProps {
 	logoUrl?: string;
 	siteName?: string;
@@ -154,35 +166,51 @@ interface BrandLogoProps {
 }
 
 export function BrandLogo({ logoUrl, siteName, className }: BrandLogoProps) {
+	const label = siteName?.trim() || DEFAULT_WORDMARK;
 	if (logoUrl) {
-		return (
-			<img
-				src={logoUrl}
-				alt={siteName || ""}
-				className={className}
-				style={{ objectFit: "contain" }}
-			/>
-		);
+		return <img src={logoUrl} alt={label} className={className} style={{ objectFit: "contain" }} />;
 	}
-	return <LogoLockup className={className} />;
+	return (
+		<span
+			role="img"
+			aria-label={label}
+			className={`inline-flex items-center gap-2 text-kumo-default ${className ?? ""}`}
+		>
+			<ModernZenMark className="h-full w-auto shrink-0" />
+			<span className="truncate text-lg font-semibold tracking-tight" aria-hidden="true">
+				{label}
+			</span>
+		</span>
+	);
 }
 
 interface BrandIconProps {
 	logoUrl?: string;
 	siteName?: string;
 	className?: string;
+	/** Hide the mark from assistive tech when a text wordmark sits beside it. */
+	decorative?: boolean;
 }
 
-export function BrandIcon({ logoUrl, siteName, className }: BrandIconProps) {
+export function BrandIcon({ logoUrl, siteName, className, decorative = false }: BrandIconProps) {
+	const label = siteName?.trim() || DEFAULT_WORDMARK;
 	if (logoUrl) {
 		return (
 			<img
 				src={logoUrl}
-				alt={siteName || ""}
+				alt={decorative ? "" : label}
+				aria-hidden={decorative || undefined}
 				className={className}
 				style={{ objectFit: "contain" }}
 			/>
 		);
 	}
-	return <LogoIcon className={className} />;
+	return (
+		<ModernZenMark
+			className={className}
+			role={decorative ? undefined : "img"}
+			aria-label={decorative ? undefined : label}
+			aria-hidden={decorative || undefined}
+		/>
+	);
 }

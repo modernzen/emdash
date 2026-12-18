@@ -1,0 +1,88 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadPractice, loadServices, practiceView, serviceCards } from "../lib/load-content";
+
+const [practiceResult, servicesResult] = await Promise.all([loadPractice(), loadServices()]);
+if (practiceResult.error) throw practiceResult.error;
+if (servicesResult.error) throw servicesResult.error;
+if (Astro.cache?.enabled) {
+	Astro.cache.set(practiceResult.cacheHint);
+	Astro.cache.set(servicesResult.cacheHint);
+}
+
+const practice = practiceResult.entry;
+const view = practiceView(practice?.data);
+const services = serviceCards(servicesResult.entries).slice(0, 3);
+const schema = {
+	"@context": "https://schema.org",
+	"@type": "AccountingService",
+	name: view.businessName,
+	description: view.tagline,
+	url: Astro.url.origin,
+	serviceType: services.map((service) => service.title),
+	provider: { "@type": "Organization", name: view.businessName },
+};
+---
+
+<Base
+	title={view.businessName}
+	description={view.tagline}
+	jsonLd={schema}
+	content={practice ? { collection: "practice", id: practice.data.id, slug: practice.id } : undefined}
+>
+	<section class="hero wrap">
+		<p class="eyebrow" {...practice?.edit.tagline}>{view.tagline}</p>
+		<h1 {...practice?.edit.hero_headline}>{view.headline}</h1>
+		<p class="lede" {...practice?.edit.hero_subheadline}>{view.subheadline}</p>
+		<div class="actions">
+			<a class="btn btn-primary" href="/request-a-quote">Request a quote</a>
+			<a class="btn btn-secondary" href="/services">See services</a>
+		</div>
+	</section>
+
+	<section class="trust wrap" aria-label="Why clients stay">
+		<ul {...practice?.edit.trust_points}>
+			{view.trust.map((item) => <li>{item}</li>)}
+		</ul>
+	</section>
+
+	<section class="section wrap">
+		<h2>Services</h2>
+		<p class="lede">Three ways to get the books into a month you can close.</p>
+		<div class="grid cards">
+			{
+				services.map((service) => (
+					<article class="card">
+						<h3 {...service.edit?.title}>{service.title}</h3>
+						<p {...service.edit?.summary}>{service.summary}</p>
+					</article>
+				))
+			}
+		</div>
+	</section>
+
+	<section class="section wrap">
+		<h2>How it works</h2>
+		<div class="grid steps" {...practice?.edit.steps}>
+			{
+				view.steps.map((step, index) => (
+					<article class="step">
+						<span class="step__index">{index + 1}</span>
+						<h3>{step.title}</h3>
+						<p>{step.body}</p>
+					</article>
+				))
+			}
+		</div>
+	</section>
+
+	<section class="wrap">
+		<div class="cta-band">
+			<h2 {...practice?.edit.cta_headline}>{view.ctaHeadline}</h2>
+			<p {...practice?.edit.cta_body}>{view.ctaBody}</p>
+			<div class="actions">
+				<a class="btn btn-secondary" href="/request-a-quote">Request a quote</a>
+			</div>
+		</div>
+	</section>
+</Base>

@@ -51,11 +51,17 @@ export interface DomainMoveEmailStrings {
 // placeholder is ICU MessageFormat, interpolated at resolve time.
 const INVITE: Record<keyof InviteEmailStrings, MessageDescriptor> = {
 	subject: msg({ message: "You've been invited to {siteName}" }),
-	textIntro: msg({ message: "You've been invited to join {siteName}." }),
+	textIntro: msg({
+		message:
+			"You've been invited to join {siteName}. Need help? Contact Modern Zen Support at https://modernzen.co.",
+	}),
 	textLinkInstruction: msg({ message: "Click this link to create your account:" }),
 	htmlInstruction: msg({ message: "Click the button below to create your account:" }),
 	buttonLabel: msg({ message: "Accept Invite" }),
-	expiryNote: msg({ message: "This link expires in 7 days." }),
+	expiryNote: msg({
+		message:
+			"This link expires in 7 days. Need help? Contact Modern Zen Support at https://modernzen.co.",
+	}),
 };
 
 const MAGIC_LINK: Record<keyof MagicLinkEmailStrings, MessageDescriptor> = {
@@ -64,12 +70,18 @@ const MAGIC_LINK: Record<keyof MagicLinkEmailStrings, MessageDescriptor> = {
 	htmlInstruction: msg({ message: "Click the button below to sign in:" }),
 	buttonLabel: msg({ message: "Sign in" }),
 	expiryNote: msg({ message: "This link expires in 15 minutes." }),
-	ignoreNote: msg({ message: "If you didn't request this, you can safely ignore this email." }),
+	ignoreNote: msg({
+		message:
+			"If you didn't request this, you can safely ignore this email. Need help? Contact Modern Zen Support at https://modernzen.co.",
+	}),
 };
 
 const DOMAIN_MOVE: Record<keyof DomainMoveEmailStrings, MessageDescriptor> = {
 	subject: msg({ message: "{siteName} has moved to {siteHost}" }),
-	intro: msg({ message: "{siteName} is now at {siteHost}. Sign in there from now on." }),
+	intro: msg({
+		message:
+			"{siteName} is now at {siteHost}. Sign in there from now on. Need help? Contact Modern Zen Support at https://modernzen.co.",
+	}),
 	instruction: msg({ message: "Open the sign-in page at the new address:" }),
 	buttonLabel: msg({ message: "Go to sign-in" }),
 	passkeyNote: msg({
