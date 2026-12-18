@@ -8,6 +8,7 @@
 		{
 			"binding": "DB",
 			"database_name": "bookkeeper-site",
+			// "database_id": "replace-with-the-id-from-wrangler-d1-create",
 		},
 	],
 	"r2_buckets": [

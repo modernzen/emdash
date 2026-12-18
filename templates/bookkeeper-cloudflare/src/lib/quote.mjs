@@ -20,11 +20,18 @@ function setError(errors, field, message) {
 }
 
 /**
+ * @param {unknown} value
+ * @returns {value is Record<string, unknown>}
+ */
+function isRecord(value) {
+	return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+/**
  * @param {unknown} body
  */
 export function validateQuote(body) {
-	const input =
-		typeof body === "object" && body !== null ? /** @type {Record<string, unknown>} */ (body) : {};
+	const input = isRecord(body) ? body : {};
 	/** @type {Record<string, string>} */
 	const errors = {};
 

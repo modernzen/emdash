@@ -14,7 +14,7 @@
 		"deploy": "astro build && wrangler deploy",
 		"typecheck": "astro check",
 		"seed:build": "node scripts/build-seed.mjs",
-		"test": "node --test scripts/build-seed.test.mjs src/lib/quote.test.mjs"
+		"test": "node --test scripts/build-seed.test.mjs src/lib/quote.test.mjs src/lib/crm.test.mjs"
 	},
 	"dependencies": {
 		"@astrojs/cloudflare": "catalog:",
@@ -22,6 +22,9 @@
 		"@emdash-cms/admin": "workspace:*",
 		"@emdash-cms/cloudflare": "workspace:*",
 		"astro": "catalog:",
+		"@cloudflare/kumo": "catalog:",
+		"@lingui/react": "catalog:",
+		"@phosphor-icons/react": "catalog:",
 		"emdash": "workspace:*",
 		"react": "catalog:",
 		"react-dom": "catalog:"
@@ -29,6 +32,8 @@
 	"devDependencies": {
 		"@astrojs/check": "catalog:",
 		"@cloudflare/workers-types": "catalog:",
+		"@types/react": "catalog:",
+		"@types/react-dom": "catalog:",
 		"lightningcss": "catalog:",
 		"wrangler": "catalog:"
 	}

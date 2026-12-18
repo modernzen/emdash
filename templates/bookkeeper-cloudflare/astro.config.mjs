@@ -1,3 +1,5 @@
+import { fileURLToPath } from "node:url";
+
 import cloudflare from "@astrojs/cloudflare";
 import react from "@astrojs/react";
 import { modernZenAdmin } from "@emdash-cms/admin/branding";
@@ -7,6 +9,7 @@ import emdash from "emdash/astro";
 import { Features } from "lightningcss";
 
 import client from "./seed/client.json" with { type: "json" };
+import { bookkeeperCrm } from "./src/crm/descriptor.mjs";
 
 export default defineConfig({
 	output: "server",
@@ -31,6 +34,12 @@ export default defineConfig({
 				clientName: client.businessName,
 				clientMode: true,
 			}),
+			plugins: [
+				bookkeeperCrm({
+					entrypoint: fileURLToPath(new URL("./src/crm/plugin.ts", import.meta.url)),
+					adminEntry: fileURLToPath(new URL("./src/crm/admin.tsx", import.meta.url)),
+				}),
+			],
 		}),
 	],
 	fonts: [
